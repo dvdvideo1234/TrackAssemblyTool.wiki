@@ -5,13 +5,13 @@ You can then apply your desired properties, like `disable physgun` `no-collide` 
 ### API functions list
 For every table, there is a wrapper function that reads the desired data you want:
 
-|......................Instance.creator......................|.Out.|.Description.|
-|------------------------------------------------------------|-----|-------------|
+|................................Instance.creator................................|.Out.|.Description.|
+|--------------------------------------------------------------------------------|-----|-------------|
 |![image][ref-e]:trackasmlibMakePiece(![image][ref-v],![image][ref-a])|![image][ref-e]|Duplicates the given track using the new position and angle|
 |trackasmlibMakePiece(![image][ref-s],![image][ref-v],![image][ref-a],![image][ref-n],![image][ref-s],![image][ref-n],![image][ref-n],![image][ref-n],![image][ref-n])|![image][ref-e]|Creates new track piece wuth position angle, mass, bodygroup code and color by model|
 
-|........................Class.methods.......................|.Out.|.Description.|
-|------------------------------------------------------------|-----|-------------|
+|..................................Class.methods.................................|.Out.|.Description.|
+|--------------------------------------------------------------------------------|-----|-------------|
 |![image][ref-e]:trackasmlibApplyPhysicalAnchor(![image][ref-e],![image][ref-n],![image][ref-n])|![image][ref-e]|Anchors the track entity to a base entity with with additional weld `0/1` and no-collide `0/1` flag options available.|
 |![image][ref-e]:trackasmlibApplyPhysicalSettings(![image][ref-n],![image][ref-n],![image][ref-n],![image][ref-s])|![image][ref-e]|Modifies track entity physical settings with physgun enabled, freeze, gravity toggle and surface material behavior|
 |![image][ref-e]:trackasmlibAttachAdditions(![image][ref-xxx])|![image][ref-n]|Attaches the track entity additoions when available|
