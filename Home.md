@@ -1,5 +1,1 @@
-**Table of Contents**  *generated with [DocToc](http://doctoc.herokuapp.com/)*
-
-- [TrackAssembly](#)
-
-Welcome to the TrackAssemblyTool FAQ all the information regarding the script is here !
+These pages are designed to guide you through the gameplay using the `Trackassembly Tool`
