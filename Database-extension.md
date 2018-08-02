@@ -60,6 +60,8 @@ If you want me to review your custom models/addon, please provide these inserts 
 Whether it is for PIECES, ADDITIONS, PHYSPROPERTIES, these files will be generated with
 the instance prefix also `( cl_*.txt and sv_*.txt )`. **Please provide me the client side file.***
 
+[![](http://img.youtube.com/vi/Pz0_RGwgfaY/0.jpg)](http://www.youtube.com/watch?v=Pz0_RGwgfaY "")
+
 ### How, how can I make a script which synchronizes the database of my track pack?
 You must add your addon to the auto-load pieces list located in `/data/trackassembly/trackasmlib_dsv.txt`
 This registers your `*.txt` files for automatic database insertion during tool script initialization.
