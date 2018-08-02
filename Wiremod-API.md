@@ -1,6 +1,6 @@
 ### Description
-The `Trackassembly Tool` `Expression 2` API is used for a wrapper of the library functions, which handle the track piece snapping, so you can call them inside an `E2` and thus create your own automatically generated layouts. This also can be used when you need to implement track switchers, where you just `snap` desired track piece to the track end you wish to use.
-You can then apply your desired properties, like `disable physgun` `no-collide` and `weld` to make sure the pice is not going anywhere and it is not generating server colisions.
+The `Track assembly tool` `Expression 2` API is used for a wrapper of the library functions, which handle the track piece snapping, so you can call them inside an `E2` and thus create your own automatically generated layouts. This also can be used when you need to implement track switchers, where you just `snap` desired track piece to the track end you wish to use.
+You can then apply your desired properties, like `disable physgun` `no-collide` and `weld` to make sure the pice is not going anywhere and it is not generating server collisions.
 
 ### API functions list
 For every table, there is a wrapper function that reads the desired data you want:
@@ -8,7 +8,14 @@ For every table, there is a wrapper function that reads the desired data you wan
 |................................Instance.creator................................|.Out.|.Description.|
 |--------------------------------------------------------------------------------|-----|-------------|
 |![image][ref-e]:trackasmlibMakePiece(![image][ref-v],![image][ref-a])|![image][ref-e]|Duplicates the given track using the new position and angle|
-|trackasmlibMakePiece(![image][ref-s],![image][ref-v],![image][ref-a],![image][ref-n],![image][ref-s],![image][ref-n],![image][ref-n],![image][ref-n],![image][ref-n])|![image][ref-e]|Creates new track piece wuth position angle, mass, bodygroup code and color by model|
+|![image][ref-e]:trackasmlibMakePiece(![image][ref-v],![image][ref-a],![image][ref-n])|![image][ref-e]|Creates new track piece with position angle, mass by entity|
+|![image][ref-e]:trackasmlibMakePiece(![image][ref-v],![image][ref-a],![image][ref-n],![image][ref-s])|![image][ref-e]|Creates new track piece with position angle, mass and skin code by entity|
+|![image][ref-e]:trackasmlibMakePiece(![image][ref-v],![image][ref-a],![image][ref-n],![image][ref-s],![image][ref-n],![image][ref-n],![image][ref-n],![image][ref-n])|![image][ref-e]|Creates new track piece with position angle, mass, skin code and color by entity|
+|![image][ref-e]:trackasmlibMakePiece(![image][ref-v],![image][ref-a],![image][ref-n],![image][ref-s],![image][ref-v])|![image][ref-e]|Creates new track piece with position angle, mass, skin code and color as numbers by entity|
+|trackasmlibMakePiece(![image][ref-s],![image][ref-v],![image][ref-a],![image][ref-n])|![image][ref-e]|Creates new track piece with position angle, mass by model|
+|trackasmlibMakePiece(![image][ref-s],![image][ref-v],![image][ref-a],![image][ref-n],![image][ref-s])|![image][ref-e]|Creates new track piece with position angle, mass and skin code by model|
+|trackasmlibMakePiece(![image][ref-s],![image][ref-v],![image][ref-a],![image][ref-n],![image][ref-s],![image][ref-n],![image][ref-n],![image][ref-n],![image][ref-n])|![image][ref-e]|Creates new track piece with position angle, mass, skin code and color by model|
+|trackasmlibMakePiece(![image][ref-s],![image][ref-v],![image][ref-a],![image][ref-n],![image][ref-s],![image][ref-v])|![image][ref-e]|Creates new track piece with position angle, mass, skin code and color as numbers by model|
 
 |..................................Class.methods.................................|.Out.|.Description.|
 |--------------------------------------------------------------------------------|-----|-------------|
@@ -59,3 +66,4 @@ For every table, there is a wrapper function that reads the desired data you wan
 [ref-xfs]: https://raw.githubusercontent.com/dvdvideo1234/ZeroBraineProjects/master/ExtractWireWiki/types/type-xfs.png
 [ref-xsc]: https://raw.githubusercontent.com/dvdvideo1234/ZeroBraineProjects/master/ExtractWireWiki/types/type-xsc.png
 [ref-xxx]: https://raw.githubusercontent.com/dvdvideo1234/ZeroBraineProjects/master/ExtractWireWiki/types/type-xxx.png
+
