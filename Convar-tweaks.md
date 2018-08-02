@@ -23,3 +23,17 @@ You can trigger these limits independently from one another. For example:
 
 *Note: If you want a server with many props and fewer tracks, then lower maxasmtracks
 Default value is 1500 for `maxasmtracks` to rely on the props limit.*
+
+### How can I control errors when the clients are flooding my server with rails, and stacking/spawning outside of the map bounds?
+Easy. Just set `trackassembly_bnderrmod` to one of the following values
+```
+OFF     -> Clients are allowed to stack/spawn out of the map bounds without restriction
+LOG     -> Clients are not allowed to stack/spawn out of the map bounds. The error is logged.
+HINT    -> Clients are not allowed to stack/spawn out of the map bounds. Hunt message is displayed.
+GENERIC -> Clients are not allowed to stack/spawn out of the map bounds. A generic message is displayed.
+ERROR   -> Clients are not allowed to stack/spawn out of the map bounds. An error message is displayed.
+```
+Other value will be treated as `LOG`. But remember young samurai, this variable is only server side,
+and because of that you can only access it via single player or set it in the `server.vdf` gmod
+start-up file. May the force be with you and your server !
+*<br>Note: The error is logged if the logs are enabled !*
