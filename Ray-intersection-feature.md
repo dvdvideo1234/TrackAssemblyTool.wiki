@@ -1,0 +1,3 @@
+When building a track layout, the user cannot place the curve piece precisely to obtain a smooth transition between two snapped pieces. For 45 or 90 degree curves eye-balling the track, is very hard because the user is looking at a projection of a 3D world over a flat 2D screen. This sometimes results in bad depth perception and hard to connect two segments with freezing them in place. That's why a script was made to do just that. You can see it in action here:
+
+[![](http://img.youtube.com/vi/1rsDHU79J50/0.jpg)](http://www.youtube.com/watch?v=1rsDHU79J50 "")
