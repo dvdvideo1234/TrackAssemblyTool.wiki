@@ -1,4 +1,9 @@
-### I want to use custom tweaks for my server. Could you recommend appropriate cvars ?
+### Does this thing have any wire extensions and how can I control when my clients are abusing them?
+Yes, it does. You can enable/disable the wire extension using the
+convar `trackassembly_enwiremod` and set it to `0` to disable the wire
+extension and `1` to enable it.
+
+### I want to use custom tweaks for my server. Could you recommend appropriate convars?
 Here is the list of the maximum value tweaks and settings to control the script:
 ```
   trackassembly_maxtrmarg - Controls the maximum time needed to perform a new player-cached trace
