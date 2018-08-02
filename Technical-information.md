@@ -14,20 +14,6 @@ is done using the model, so in the statement it is substituted as an argument pr
 to `SQLCacheStmt(<hash>, <stmt>, <arguments>)`. That way the base statement
 is stored once and formatted every time it needs to be used.
 
-### How can I control errors when the clients are flooding my server with rails, and stacking/spawning outside of the map bounds?
-Easy. Just set `trackassembly_bnderrmod` to one of the following values
-```
-OFF     -> Clients are allowed to stack/spawn out of the map bounds without restriction
-LOG     -> Clients are not allowed to stack/spawn out of the map bounds. The error is logged.
-HINT    -> Clients are not allowed to stack/spawn out of the map bounds. Hunt message is displayed.
-GENERIC -> Clients are not allowed to stack/spawn out of the map bounds. A generic message is displayed.
-ERROR   -> Clients are not allowed to stack/spawn out of the map bounds. An error message is displayed.
-```
-Other value will be treated as `LOG`. But remember young samurai, this variable is only server side,
-and because of that you can only access it via single player or set it in the `server.vdf` gmod
-start-up file. May the force be with you and your server !
-*<br>Note: The error is logged if the logs are enabled !*
-
 ### Is there any feature which can be used to control which log messages can show up and which will not?
 You can easily do that by creating settings for the logs. These are nothing more than
 text files, where contents are matched to the logs you want to skip. The location that you
