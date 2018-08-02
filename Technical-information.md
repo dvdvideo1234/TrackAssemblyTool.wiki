@@ -16,7 +16,7 @@ is stored once and formatted every time it needs to be used.
 
 ### Is there any feature which can be used to control which log messages can show up and which will not?
 You can easily do that by creating settings for the logs. These are nothing more than
-text files, where contents are matched to the logs you want to skip. The location that you
+text files, where contents are matched to the logs you want to skip. The path that you
 must create these files in is located here: `data/trackassembly/trackasmlib_sl<suffix>.txt`
 There are the types of logging settings, where the file `<suffix>` matches it with down casing:
   * `skip` (`trackasmlib_slskip.txt`): If a log message is found persisting in this list,
