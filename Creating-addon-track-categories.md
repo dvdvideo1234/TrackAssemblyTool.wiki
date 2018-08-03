@@ -1,12 +1,12 @@
 ### Could you make the tool so there will be categories for my addon?
-Well, yeah, technically I can map any path given. However these with properly
+Well, yeah, technically I can map any path given. However, these with properly
 ordered folders are easier to handle. Here are some good and bad practices for folder alignment.
 Legend of the path elements used in a model:
 ```
 /            --> Slash represents directory divider ( Like in D:/Steam/common/Garry's mod )
 #            --> Any kind of delimiter valid for a file name( Like dashes, underscores etc.)
 %addonname%  --> Name of your addon (For example: SPros)
-%category%   --> Category, which you want your pieces to be divided by ( Like straight, curves, raps, bridges etc.)
+%category%   --> Category, which you want your pieces to be divided by ( Like straight, curves, ramps, bridges etc.)
 %piecename%  --> The file name of the piece created in the addon ( Ending with *.mdl of course)
 ```
 The good practices ( The category should be bordered by delimiters ):
@@ -29,3 +29,7 @@ Examples: (`#`="_", `%addonname%`="props_phx", `%piecename%`="track_128.mdl")
 ```
    models/props_phx/trains/track_128.mdl ( Here, the category "straight" is not present at all )
 ```
+
+### Creating categories when making a track pack
+You can do that by creating personal `DSV` categories linked to a given external database identifier.
+More information about this you can find in creating an external database via `DSV` section [paragraph (7)](https://github.com/dvdvideo1234/TrackAssemblyTool/wiki/Database-extension#second-method-is-extending-the-database-via-personal-dsv-list).
