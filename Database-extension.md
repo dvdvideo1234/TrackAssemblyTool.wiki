@@ -16,7 +16,7 @@ That way your custom track pieces are not divided and are inside the general dat
   14. [Excel 2010] It will want you to save it again, so just click `Don't Save`
   15. [Excel 2010] You are good to go
 If you have trouble with this step by step tutorial, maybe [this](https://www.youtube.com/watch?v=Pz0_RGwgfaY) will help
-### Extending the database via personal `DSV` list
+### Second method is extending the database via personal `DSV` list
 This option is mostly used when you want to separate your own stuff from the general data pool.
 The track pack creators use this method to add their custom track models in the database
 via [Lua script](https://github.com/dvdvideo1234/TrackAssemblyTool#how-how-can-i-make-a-script-which-synchronizes-the-database-of-my-track-pack-).
