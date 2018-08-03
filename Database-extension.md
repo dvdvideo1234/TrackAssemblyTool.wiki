@@ -1,5 +1,5 @@
-### The first method involves editing the general database. That way your custom track pieces are
-not divided and are inside the general data pool for client and server. This is good if you want to test something fast.
+### The first method involves editing the general database.
+That way your custom track pieces are not divided and are inside the general data pool for client and server. This is good if you want to test something fast.
   1. In the console ( Bring it up with `~` key under ESC ): `trackassembly_exportdb 1` [ press enter ]
   2. Server: Point the crosshair anywhere on the map, then hit SPEED ( Default: Shift ) + RELOAD ( Default: R )
   3. Client: Just bring up the Frequently used pieces screen, then click the `Export client's DB` button
