@@ -1,3 +1,7 @@
+### How can I use track piece categories when I add my stuff externally?
+You can do that by creating personal `DSV` categories linked to a given external database identifier.
+More information about this you can find in creating an external database via `DSV` section [paragraph (7)](https://github.com/dvdvideo1234/TrackAssemblyTool/wiki/Database-extension#second-method-is-extending-the-database-via-personal-dsv-list).
+
 ### Could you make the tool so there will be categories for my addon?
 Well, yeah, technically I can map any path given. However, these with properly
 ordered folders are easier to handle. Here are some good and bad practices for folder alignment.
@@ -29,7 +33,3 @@ Examples: (`#`="_", `%addonname%`="props_phx", `%piecename%`="track_128.mdl")
 ```
    models/props_phx/trains/track_128.mdl ( Here, the category "straight" is not present at all )
 ```
-
-### Creating categories when making a track pack
-You can do that by creating personal `DSV` categories linked to a given external database identifier.
-More information about this you can find in creating an external database via `DSV` section [paragraph (7)](https://github.com/dvdvideo1234/TrackAssemblyTool/wiki/Database-extension#second-method-is-extending-the-database-via-personal-dsv-list).
