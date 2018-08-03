@@ -1,8 +1,5 @@
-### How can I add some personal models to TA to extend the database ?
-For every active point, you have to add a line in the table PIECES.
-  1. The first method involves editing the general database. That way your custom track
-    pieces are not divided and are inside the general data pool for client and server.
-    This is good if you want to test something fast.
+### The first method involves editing the general database. That way your custom track pieces are
+not divided and are inside the general data pool for client and server. This is good if you want to test something fast.
       1. In the console ( Bring it up with `~` key under ESC ): `trackassembly_exportdb 1` [ press enter ]
       2. Server: Point the crosshair anywhere on the map, then hit SPEED ( Default: Shift ) + RELOAD ( Default: R )
       3. Client: Just bring up the Frequently used pieces screen, then click the `Export client's DB` button
@@ -19,23 +16,22 @@ For every active point, you have to add a line in the table PIECES.
      14. [Excel 2010] It will want you to save it again, so just click `Don't Save`
      15. [Excel 2010] You are good to go
      If you have trouble with this step by step tutorial, maybe [this](https://www.youtube.com/watch?v=Pz0_RGwgfaY) will help
-  2. The second method involves a personal `DSV` database. This option is mostly used when you want to
-    separate your own stuff from the general data pool. The track pack creators use this method to
-    add their custom track models in the database via [Lua script](https://github.com/dvdvideo1234/TrackAssemblyTool#how-how-can-i-make-a-script-which-synchronizes-the-database-of-my-track-pack-). Let's call the `<database_prefix>` `MyStuff_`
-    ( what's added ) and your addon name `John Doe's track pack` ( who has added it a.k.a the data exporter )
-      * Navigate to `..common/GarrysMod/garrysmod/data/trackassembly`
-      * Open the file `trackasmlib_dsv.txt`. If it does not exist then just create it.
+### Extending the database via personal `DSV`
+This option is mostly used when you want to separate your own stuff from the general data pool.
+The track pack creators use this method to add their custom track models in the database via [Lua script](https://github.com/dvdvideo1234/TrackAssemblyTool#how-how-can-i-make-a-script-which-synchronizes-the-database-of-my-track-pack-). Let's call the `<database_prefix>` `MyStuff_` ( what's added ) and your addon name `John Doe's track pack` ( who has added it a.k.a the data exporter )
+      1. Navigate to `..common/GarrysMod/garrysmod/data/trackassembly`
+      2. Open the file `trackasmlib_dsv.txt`. If it does not exist then just create it.
         * You can always comment an addon to prevent it loading its pieces to the database via `#`
             a hashtag symbol in front of the line which you want disabled.
-      * Inside the file you just have to add the content `<database_prefix>[TAB symbol]<data_exporter>`
+      3. Inside the file, you just have to add the content `<database_prefix>[TAB symbol]<data_exporter>`
         * For the example above you will have `MyStuff_[-->]John Doe's track pack`
         * The second value is optional, but you will need a tab symbol to separate these
             two if you put it there. If you don't put it, you need only the prefix
-      * Open the file `dsv/MyStuff_TRACKASSEMBLY_PIECES.txt`
+      4. Open the file `dsv/MyStuff_TRACKASSEMBLY_PIECES.txt`
          If it does not exist then just create it. This file is mandatory. Now insert
          [your track piece models](https://github.com/dvdvideo1234/TrackAssemblyTool/blob/master/data/trackassembly/dsv/Test_s_track_packTRACKASSEMBLY_PIECES.txt)
          and they will be loaded during the tool initialization
-      * Open the file `dsv/MyStuff_TRACKASSEMBLY_CATEGORY.txt`. If it does not exist then just create it.
+      5. Open the file `dsv/MyStuff_TRACKASSEMBLY_CATEGORY.txt`. If it does not exist then just create it.
          This is optional! It is done when you want to use classification categories for your database
          The format contains open definition delimiter, closing one and a separator.
          Between these, you must have your addon name and a function defined as a string.
@@ -47,10 +43,10 @@ For every active point, you have to add a line in the table PIECES.
          with the track piece model path. You must use that value to extract the category
          you need. Usually, this is one of the [sub-directories of the model](https://github.com/dvdvideo1234/TrackAssemblyTool/blob/master/data/trackassembly/dsv/Test_s_track_packTRACKASSEMBLY_CATEGORY.txt)
          path or piece prefix/suffix
-      * Open the file `dsv/MyStuff_TRACKASSEMBLY_ADDITIONS.txt`
+      6. Open the file `dsv/MyStuff_TRACKASSEMBLY_ADDITIONS.txt`
          This is optional! If it does not exist then just create it. This file holds definitions of what props must be spawned with the track pieces. These are like scenery, buttons, and stuff.
          A good example of an addon which uses [ADDITIONS](https://github.com/dvdvideo1234/TrackAssemblyTool/blob/master/data/trackassembly/dsv/cl_TRACKASSEMBLY_ADDITIONS.txt) parameters is `Shinji's track pack`
-      * Open the file `dsv/MyStuff_TRACKASSEMBLY_PHYSPROPERTIES.txt`
+      7. Open the file `dsv/MyStuff_TRACKASSEMBLY_PHYSPROPERTIES.txt`
          This is optional! If it does not exist then just create it. This part is optional if you need
          additional physical properties
 
