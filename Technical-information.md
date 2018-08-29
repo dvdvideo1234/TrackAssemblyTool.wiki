@@ -33,3 +33,95 @@ As you all may know the computer has a [finite data representation](https://msdn
 That's why tiny offsets are to be expected when creating a track layout:
 
 [![](http://img.youtube.com/vi/JLrB3mNzrP0/0.jpg)](http://www.youtube.com/watch?v=JLrB3mNzrP0 "")
+
+### How is the project structured?
+```lua
+╔TrackAssemblyTool_GIT_master
+╠══data
+║  ╠══autosave ---> Some helpful scripts
+║  ║  ╠══draw_cam.lua
+║  ║  ╚══z_autorun_add_pieces.lua
+║  ╠══discontinued
+║  ║  ╠══owner-discontinued ---> List containing models discontinued my addon owner
+║  ║  ║  ╠══Ron's 2ft track pack.txt
+║  ║  ║  ╠══Ron's 56 gauge rails.txt
+║  ║  ║  ╚══SligWolf's minitrains.txt
+║  ║  ╚══owner-maintained ---> List containing models supported by the addon owner
+║  ║     ╚══Ron's 2ft track pack.lua
+║  ╠══expression2 ---> Neat and helpful E2-s
+║  ║  ╠══TA_Active_point_scanner.txt
+║  ║  ╠══TA_Exporter_Generator.txt
+║  ║  ╠══TA_ExtensionTest.txt
+║  ║  ╠══TA_Scan_Export_Generator.txt
+║  ║  ╠══TA_Scan_Generator.txt
+║  ║  ╠══TA_curve_rotator.txt
+║  ║  ╚══Test_Rail_Angler.txt
+║  ╠══hooks ---> Hooks for updating the version
+║  ║  ╠══pre-commit.bat
+║  ║  ╠══pre-commit.lua
+║  ║  ╚══pre-commit.luac
+║  ╠══peaces_manager ---> Database sync manager
+║  ║  ╠══common.h
+║  ║  ╠══emd.bat
+║  ║  ╠══main.cpp
+║  ║  ╠══main.h
+║  ║  ╠══models_ignored.txt
+║  ║  ╠══peaces_manager.cbp
+║  ║  ╠══string_stack.h
+║  ║  ╠══struct_entry.h
+║  ║  ╚══struct_match.h
+║  ╠══pictures ---> Pictures and screenshots/icons
+║  ║  ╠══icon.jpg
+║  ║  ╠══pointassist.jpg
+║  ║  ╠══rollercoaster_assist.jpg
+║  ║  ╠══screenshot.jpg
+║  ║  ╠══snapadvaiser.jpg
+║  ║  ╠══surfsnap.jpg
+║  ║  ╚══track_addon.jpg
+║  ╠══todo.txt ---> Some ideas that crossed my mind
+║  ╠══trackassembly
+║  ║  ╠══dsv ---> Database exports (DSV)
+║  ║  ║  ╠══Test_s_track_packTRACKASSEMBLY_CATEGORY.txt
+║  ║  ║  ╠══Test_s_track_packTRACKASSEMBLY_PIECES.txt
+║  ║  ║  ╠══cl_TRACKASSEMBLY_ADDITIONS.txt
+║  ║  ║  ╠══cl_TRACKASSEMBLY_CATEGORY.txt
+║  ║  ║  ╠══cl_TRACKASSEMBLY_PHYSPROPERTIES.txt
+║  ║  ║  ╠══cl_TRACKASSEMBLY_PIECES.txt
+║  ║  ║  ╠══sv_TRACKASSEMBLY_ADDITIONS.txt
+║  ║  ║  ╠══sv_TRACKASSEMBLY_PHYSPROPERTIES.txt
+║  ║  ║  ╚══sv_TRACKASSEMBLY_PIECES.txt
+║  ║  ╠══exp ---> Database exports (Lua table)
+║  ║  ║  ╠══cl_TRACKASSEMBLY_ADDITIONS.txt
+║  ║  ║  ╠══cl_TRACKASSEMBLY_PHYSPROPERTIES.txt
+║  ║  ║  ╠══cl_TRACKASSEMBLY_PIECES.txt
+║  ║  ║  ╠══sv_TRACKASSEMBLY_ADDITIONS.txt
+║  ║  ║  ╠══sv_TRACKASSEMBLY_PHYSPROPERTIES.txt
+║  ║  ║  ╚══sv_TRACKASSEMBLY_PIECES.txt
+║  ║  ╠══trackasmlib_dsv.txt
+║  ║  ╠══trackasmlib_log.txt
+║  ║  ╚══trackasmlib_slskip.txt
+║  ╚══workshop ---> Workshop commit handling stuff
+║     ╠══addon.json
+║     ╠══addon.txt
+║     ╠══description.txt
+║     ╚══key.txt
+╠══license
+╠══lua
+║  ╠══autorun
+║  ║  ╚══trackassembly_init.lua ---> Initialization parameters
+║  ╠══entities
+║  ║  ╚══gmod_wire_expression2
+║  ║     ╚══core
+║  ║        ╚══custom
+║  ║           ╠══cl_trackasmlib_wire.lua ---> Wire E2 extension API description
+║  ║           ╚══trackasmlib_wire.lua    ---> Wire E2 extension API
+║  ╠══trackassembly
+║  ║  ╚══trackasmlib.lua ---> Tool library
+║  ╚══weapons
+║     ╚══gmod_tool
+║        ╚══stools
+║           ╚══trackassembly.lua ---> Tool script
+╠══readme.md
+╚══workshop_publish.bat
+```
+
