@@ -44,11 +44,11 @@ installation of TA requires you to have only the `lua` folder inside the clone/a
 ║  ║  ╠══draw_cam.lua
 ║  ║  ╚══z_autorun_add_pieces.lua
 ║  ╠══discontinued
-║  ║  ╠══owner-discontinued ---> List containing models discontinued my addon owner
+║  ║  ╠══owner-discontinued ---> List containing models discontinued by addon owners
 ║  ║  ║  ╠══Ron`s 2ft track pack.txt
 ║  ║  ║  ╠══Ron`s 56 gauge rails.txt
 ║  ║  ║  ╚══SligWolf`s minitrains.txt
-║  ║  ╚══owner-maintained ---> List containing models supported by the addon owner
+║  ║  ╚══owner-maintained ---> List containing models supported by the addon owners
 ║  ║     ╚══Ron`s 2ft track pack.lua
 ║  ╠══expression2 ---> Neat and helpful E2-s
 ║  ║  ╠══TA_Active_point_scanner.txt
@@ -62,7 +62,7 @@ installation of TA requires you to have only the `lua` folder inside the clone/a
 ║  ║  ╠══pre-commit.bat
 ║  ║  ╠══pre-commit.lua
 ║  ║  ╚══pre-commit.luac
-║  ╠══peaces_manager ---> Database sync manager
+║  ╠══peaces_manager ---> Database sync manager source (C++)
 ║  ║  ╠══common.h
 ║  ║  ╠══emd.bat
 ║  ║  ╠══main.cpp
@@ -99,9 +99,9 @@ installation of TA requires you to have only the `lua` folder inside the clone/a
 ║  ║  ║  ╠══sv_TRACKASSEMBLY_ADDITIONS.txt
 ║  ║  ║  ╠══sv_TRACKASSEMBLY_PHYSPROPERTIES.txt
 ║  ║  ║  ╚══sv_TRACKASSEMBLY_PIECES.txt
-║  ║  ╠══trackasmlib_dsv.txt
-║  ║  ╠══trackasmlib_log.txt
-║  ║  ╚══trackasmlib_slskip.txt
+║  ║  ╠══trackasmlib_dsv.txt ---> Example DSV load list
+║  ║  ╠══trackasmlib_log.txt ---> Example logs output
+║  ║  ╚══trackasmlib_slskip.txt ---> Example log settings skip list
 ║  ╚══workshop ---> Workshop commit handling stuff
 ║     ╠══addon.json
 ║     ╠══addon.txt
