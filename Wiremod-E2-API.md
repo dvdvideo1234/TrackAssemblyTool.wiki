@@ -28,7 +28,7 @@ For every table, there is a wrapper function that reads the desired data you wan
 |![image][ref-e]:trackasmlibGetAdditionsCount(![image][ref-xxx])|![image][ref-n]|Returns record additions count by entity|
 |trackasmlibGetAdditionsCount(![image][ref-s])|![image][ref-n]|Returns record additions count by model|
 |![image][ref-e]:trackasmlibGetAdditionsLine(![image][ref-n])|![image][ref-r]|Returns record additions line by entity|
-|trackasmlibGetAdditionsLine(![image][ref-s],![image][ref-n])|![image][ref-r]|Returns record additions lune by model|
+|trackasmlibGetAdditionsLine(![image][ref-s],![image][ref-n])|![image][ref-r]|Returns record additions line by model|
 |![image][ref-e]:trackasmlibGetName(![image][ref-xxx])|![image][ref-s]|Returns record name by entity|
 |trackasmlibGetName(![image][ref-s])|![image][ref-s]|Returns record name by model|
 |![image][ref-e]:trackasmlibGetOffset(![image][ref-n],![image][ref-s])|![image][ref-r]|Returns record snap offsets by entity|
