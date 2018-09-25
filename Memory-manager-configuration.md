@@ -16,23 +16,23 @@ every setting has its pros and cons.
         not found. Therefore a query should be processed to retrieve it from the database, so
         as it does at the end it runs a `for k, v pairs(Cache)` cycle, inspecting which record is
         old enough ( not used for given amount of time ) to be deleted and marks it for deletion.
-    * `Pros`: Lighter algorithm.
+      * **Pros**: Lighter algorithm.
         No need for additional memory allocation for timers.
         Garbage collector ( `collect` different than `0` ) is called once to process all the obsolete records.
-    * `Cons`: Uses particular points in time when a record is used/loaded and judges by these how old is it.
+      * **Cons**: Uses particular points in time when a record is used/loaded and judges by these how old is it.
         Records do not get deleted from the cache at the exact moment when the life in the cache runs out.
-    * `Used`: When there is no need of many timer objects to store in the memory ***OR***
-        they cannot be created due to some reasons not related to the TA tool ***OR***
-        the time precision does not matter when the record gets deleted ***OR***
+      * **Used**: When there is no need of many timer objects to store in the memory ***OR***<br>
+        they cannot be created due to some reasons not related to the TA tool ***OR***<br>
+        the time precision does not matter when the record gets deleted ***OR***<br>
         the server will run out of memory when creating too many objects ( timers ).
   2. `OBJ` - It attaches a timer object ( That's why the `OBJ` xD ) to every record
         created in the cache with one repetition for given amount of time ( The life  )
         in seconds. After the time is passed, the record is marked for deletion, and the timer is destroyed.
-    * `Pros`: Obsolete ( not so frequently used ) records are deleted at the exact given time when processed.
+      * **Pros**: Obsolete ( not so frequently used ) records are deleted at the exact given time when processed.
         The timer is deleted with the record.
         It uses a running process, rather than points in time to control the memory management.
-    * `Cons`: Heavier algorithm.
+      * **Cons**: Heavier algorithm.
         Needs additional memory for the timers.
         Garbage collector ( `collect` different than `0` ) is called on every timer function call.
-    * `Used`: When server has enough memory for the timers ***OR***
+      * **Used**: When server has enough memory for the timers ***OR***<br>
         the record has to be deleted at the exact moment the life passes.
