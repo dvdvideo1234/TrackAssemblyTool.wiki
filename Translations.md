@@ -10,11 +10,12 @@ Bulgarian: asmlib.SetLocalify("bg","tool."..gsToolNameL..".activrad_con" , "Ак
 ```
 Change the language used by the game ( cvar `gmod_language` ) to your native. Done !
 
-![image][ref-cou-gb] Me  
-![image][ref-cou-bg] Me  
-![image][ref-cou-ru] Me and my dad  
-![image][ref-cou-fr] Gedo789  
-![image][ref-cou-jp] Petar Dimov  
+### Translatoion credits
+![image][ref-cou-gb] [Deyan Dobromirov](https://www.facebook.com/deian.vasilev.73)  
+![image][ref-cou-bg] [Deyan Dobromirov](https://www.facebook.com/deian.vasilev.73)  
+![image][ref-cou-ru] [Deyan Dobromirov](https://www.facebook.com/deian.vasilev.73)  
+![image][ref-cou-fr] [Gedo789](https://github.com/Gedo789)  
+![image][ref-cou-jp] [Petar Dimov](https://m.facebook.com/profile.php?id=100024029447115 )  
 
 [ref-cou-gb]: https://raw.githubusercontent.com/dvdvideo1234/ZeroBraineProjects/master/ExtractWireWiki/countries/gb.png
 [ref-cou-bg]: https://raw.githubusercontent.com/dvdvideo1234/ZeroBraineProjects/master/ExtractWireWiki/countries/bg.png
