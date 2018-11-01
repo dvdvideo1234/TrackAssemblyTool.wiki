@@ -10,8 +10,14 @@ Bulgarian: asmlib.SetLocalify("bg","tool."..gsToolNameL..".activrad_con" , "Ак
 ```
 Change the language used by the game ( cvar `gmod_language` ) to your native. Done !
 
-![](https://raw.githubusercontent.com/dvdvideo1234/ZeroBraineProjects/master/ExtractWireWiki/countries/en.png) Me  
-![](https://raw.githubusercontent.com/dvdvideo1234/ZeroBraineProjects/master/ExtractWireWiki/countries/bg.png) Me  
-![](https://raw.githubusercontent.com/dvdvideo1234/ZeroBraineProjects/master/ExtractWireWiki/countries/ru.png) Me and my dad  
-![](https://raw.githubusercontent.com/dvdvideo1234/ZeroBraineProjects/master/ExtractWireWiki/countries/fr.png) Gedo789  
-![](https://raw.githubusercontent.com/dvdvideo1234/ZeroBraineProjects/master/ExtractWireWiki/countries/jp.png) Petar Dimov  
+![image][ref-cou-gb] Me  
+![image][ref-cou-bg] Me  
+![image][ref-cou-ru] Me and my dad  
+![image][ref-cou-fr] Gedo789  
+![image][ref-cou-jp] Petar Dimov  
+
+[ref-cou-gb]: https://raw.githubusercontent.com/dvdvideo1234/ZeroBraineProjects/master/ExtractWireWiki/countries/gb.png
+[ref-cou-bg]: https://raw.githubusercontent.com/dvdvideo1234/ZeroBraineProjects/master/ExtractWireWiki/countries/bg.png
+[ref-cou-ru]: https://raw.githubusercontent.com/dvdvideo1234/ZeroBraineProjects/master/ExtractWireWiki/countries/ru.png
+[ref-cou-fr]: https://raw.githubusercontent.com/dvdvideo1234/ZeroBraineProjects/master/ExtractWireWiki/countries/fr.png
+[ref-cou-jp]: https://raw.githubusercontent.com/dvdvideo1234/ZeroBraineProjects/master/ExtractWireWiki/countries/jp.png
