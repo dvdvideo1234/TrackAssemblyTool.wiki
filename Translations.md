@@ -15,7 +15,7 @@ Change the language used by the game ( cvar `gmod_language` ) to your native. Do
 ![image][ref-cou-bg] [Deyan Dobromirov](https://www.facebook.com/deian.vasilev.73)  
 ![image][ref-cou-ru] [Deyan Dobromirov](https://www.facebook.com/deian.vasilev.73)  
 ![image][ref-cou-fr] [Gedo789](https://github.com/Gedo789)  
-![image][ref-cou-jp] [Petar Dimov](https://m.facebook.com/profile.php?id=100024029447115) (Comming soon)  
+![image][ref-cou-jp] [Petar Dimov](https://www.facebook.com/profile.php?id=100024029447115) (Comming soon)  
 
 [ref-cou-gb]: https://raw.githubusercontent.com/dvdvideo1234/ZeroBraineProjects/master/ExtractWireWiki/countries/gb.png
 [ref-cou-bg]: https://raw.githubusercontent.com/dvdvideo1234/ZeroBraineProjects/master/ExtractWireWiki/countries/bg.png
