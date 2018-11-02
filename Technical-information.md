@@ -29,8 +29,8 @@ There are the types of logging settings, where the file `<suffix>` matches it wi
 These are [mine](https://github.com/dvdvideo1234/TrackAssemblyTool/blob/master/data/trackassembly/trackasmlib_slskip.txt) if you want to take a look at how to create one.
 
 ### Why sometimes the tracks do not connect perfectly.
-As you all may know the computer has a [finite data representation](https://msdn.microsoft.com/en-us/library/cc953fe1.aspx) inside the memory ( a.k.a. 32 for float and 64 bits for double in some languages long double is 80 or 96 bits ) and cannot multiply, divide, subtract and add without error.
-That's why tiny offsets are to be expected when creating a track layout:
+As you all may know the computer has a [finite data representation](https://msdn.microsoft.com/en-us/library/cc953fe1.aspx) inside the memory ( a.k.a. 32 for float and 64 bits for double in some languages long double is 80 or 96 bits ) and cannot multiply, divide, subtract and add without error. That's why tiny offsets are to be expected when creating a track layout.
+Another thing is that the precision of the models themselves may vary depending on how good or bad are they:
 
 [![](http://img.youtube.com/vi/JLrB3mNzrP0/1.jpg)](http://www.youtube.com/watch?v=JLrB3mNzrP0 "")
 [![](http://img.youtube.com/vi/JLrB3mNzrP0/2.jpg)](http://www.youtube.com/watch?v=JLrB3mNzrP0 "")
