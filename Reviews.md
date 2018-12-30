@@ -1,6 +1,13 @@
-I want to thank to `StephenTechno` for the good word about my addon.  
+I want to thank `StephenTechno` for the good word about my addon.  
 I am glad that this script helped you, man. Keep it up!
 
-[![](http://img.youtube.com/vi/qd3XQF-wNN0/1.jpg)](http://www.youtube.com/watch?v=qd3XQF-wNN0 "")
-[![](http://img.youtube.com/vi/qd3XQF-wNN0/2.jpg)](http://www.youtube.com/watch?v=qd3XQF-wNN0 "")
-[![](http://img.youtube.com/vi/qd3XQF-wNN0/3.jpg)](http://www.youtube.com/watch?v=qd3XQF-wNN0 "")
+[![](http://img.youtube.com/vi/qd3XQF-wNN0/1.jpg)](https://www.youtube.com/watch?v=qd3XQF-wNN0 "")
+[![](http://img.youtube.com/vi/qd3XQF-wNN0/2.jpg)](https://www.youtube.com/watch?v=qd3XQF-wNN0 "")
+[![](http://img.youtube.com/vi/qd3XQF-wNN0/3.jpg)](https://www.youtube.com/watch?v=qd3XQF-wNN0 "")
+
+I wild like to hank Shinji85 showing how you can youse his addon using my tool
+Keep up the good work man. I love your rails ;)
+
+[![](http://img.youtube.com/vi/cHhf83w-YNM/1.jpg)](https://www.youtube.com/watch?v=cHhf83w-YNM "")
+[![](http://img.youtube.com/vi/cHhf83w-YNM/2.jpg)](https://www.youtube.com/watch?v=cHhf83w-YNM "")
+[![](http://img.youtube.com/vi/cHhf83w-YNM/3.jpg)](https://www.youtube.com/watch?v=cHhf83w-YNM "")
