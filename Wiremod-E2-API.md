@@ -29,7 +29,7 @@ For every table, there is a wrapper function that reads the desired data you wan
 |trackasmlibGetAdditionsCount(![image][ref-s])|![image][ref-n]|Returns record additions count by model|
 |![image][ref-e]:trackasmlibGetAdditionsLine(![image][ref-n])|![image][ref-r]|Returns record additions line by entity|
 |trackasmlibGetAdditionsLine(![image][ref-s],![image][ref-n])|![image][ref-r]|Returns record additions line by model|
-|![image][ref-e]:trackasmlibGetBodyGroups(![image][ref-xxx])|![image][ref-s]|Returns bodygoup selection list|
+|![image][ref-e]:trackasmlibGetBodyGroups(![image][ref-xxx])|![image][ref-s]|Returns the track bodygoup selection list|
 |![image][ref-e]:trackasmlibGetName(![image][ref-xxx])|![image][ref-s]|Returns record name by entity|
 |trackasmlibGetName(![image][ref-s])|![image][ref-s]|Returns record name by model|
 |![image][ref-e]:trackasmlibGetOffset(![image][ref-n],![image][ref-s])|![image][ref-r]|Returns record snap offsets by entity|
@@ -38,7 +38,7 @@ For every table, there is a wrapper function that reads the desired data you wan
 |trackasmlibGetPointsCount(![image][ref-s])|![image][ref-n]|Returns record points count by model|
 |trackasmlibGetProperty(![image][ref-xxx])|![image][ref-r]|Returns the surface property types|
 |trackasmlibGetProperty(![image][ref-s])|![image][ref-r]|Returns the surface properties available for a given type|
-|![image][ref-e]:trackasmlibGetSkin(![image][ref-xxx])|![image][ref-s]|Returns skin selection list|
+|![image][ref-e]:trackasmlibGetSkin(![image][ref-xxx])|![image][ref-s]|Returns the track skin selection list|
 |![image][ref-e]:trackasmlibGetType(![image][ref-xxx])|![image][ref-s]|Returns record track type by entity|
 |trackasmlibGetType(![image][ref-s])|![image][ref-s]|Returns record track type by model|
 |![image][ref-e]:trackasmlibHasAdditions(![image][ref-xxx])|![image][ref-n]|Returns `1` when the record has additions and `0` otherwise by entity|
