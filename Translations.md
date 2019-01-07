@@ -11,9 +11,9 @@ Bulgarian: tSet["tool."..sTool..".1" ] = "Сглобява сегментно т
 Make sure you save your translation to [UTF-8](https://en.wikipedia.org/wiki/UTF-8) with [byte order mask](https://en.wikipedia.org/wiki/Byte_order_mark) to save your translations characters correctly.
 ![UTF-8](https://raw.githubusercontent.com/dvdvideo1234/TrackAssemblyTool/master/data/pictures/UTF-8.jpg)
 
-Please also, it is nice to keep the project convention and use spaces instead of tabs and [Linux line endings](https://en.wikipedia.org/wiki/Newline) **LF** with BOM ( ex. [Notepad++](https://notepad-plus-plus.org/) ).
+Please also, it is nice to keep the project convention and use two [spaces](https://en.wikipedia.org/wiki/Space_(punctuation)) instead of a [tab](https://en.wikipedia.org/wiki/Tab_key) and [Linux line endings](https://en.wikipedia.org/wiki/Newline) **LF** with BOM ( ex. [Notepad++](https://notepad-plus-plus.org/) ).
 ![LF-BOM](https://github.com/dvdvideo1234/TrackAssemblyTool/blob/master/data/pictures/BOM.jpg)
-Now, change the language used by the game ( cvar `gmod_language` ) to your native. Done !
+Now, change the language used by the game ( cvar `gmod_language` ) to your native. Done!
 
 ### Translation credits. All the people helped by translating the script
 ![image][ref-cou-gb] [Deyan Dobromirov](https://www.facebook.com/deian.vasilev.73)  
