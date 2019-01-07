@@ -13,7 +13,7 @@ When building a track layout, the user cannot place the curve piece precisely to
 [![](http://img.youtube.com/vi/1rsDHU79J50/3.jpg)](http://www.youtube.com/watch?v=1rsDHU79J50 "")
 
 ### Dealing with track pieces additions
-Additions are generally entities that have to be created and attached to the track piece spawned. They are often used as track needles, switching levers and additional scenery. This is not to be mistaken with the bodygroups which are visuals for an entity. A good example for additions database is `Shinji's track pack` and his switchers:
+Additions are generally entities that have to be created and attached to the track piece spawned. They are often used as track needles, switching levers and additional scenery. This is not to be mistaken with the [bodygroups](https://developer.valvesoftware.com/wiki/$bodygroup) which are visuals for an entity. A good example for additions database is `Shinji's track pack` and his switchers:
 
 [![](http://img.youtube.com/vi/jKGBUNDMN6A/1.jpg)](http://www.youtube.com/watch?v=jKGBUNDMN6A "")
 [![](http://img.youtube.com/vi/jKGBUNDMN6A/2.jpg)](http://www.youtube.com/watch?v=jKGBUNDMN6A "")
