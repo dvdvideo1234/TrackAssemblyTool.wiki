@@ -3,13 +3,14 @@
 Yes you may, though always make sure to use the abbreviation for the language codes provided
 [here ( Column "ISO 639-1" )](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes)
 If you want to translate it into [Bulgarian](https://en.wikipedia.org/wiki/Bulgarian_language) for example ( my [native](https://en.wikipedia.org/wiki/First_language) ) you must create a dedicated translation [Lua file here](https://github.com/dvdvideo1234/TrackAssemblyTool/tree/master/lua/trackassembly/lang),
-that corresponds to the code of your native language ( ex. [bg.lua](https://github.com/dvdvideo1234/TrackAssemblyTool/blob/14443469571426882c9531a609d6fe12007a3cc3/lua/trackassembly/lang/bg.lua) ). You must populate that file with a function returning your language translations related to the value of console variable [`gmod_language`] that stores the language code. The original menu translations can be found in the assembly library when tracking the function [`InitLocalify`](https://github.com/dvdvideo1234/TrackAssemblyTool/blob/14443469571426882c9531a609d6fe12007a3cc3/lua/trackassembly/trackasmlib.lua#L3576). Duplicate the English translations and replace them with your native:
+that corresponds to the code of your native language ( ex. [bg.lua](https://github.com/dvdvideo1234/TrackAssemblyTool/blob/14443469571426882c9531a609d6fe12007a3cc3/lua/trackassembly/lang/bg.lua) ). You must populate that file with a function returning your language translations related to the value of console variable [`gmod_language`](https://wiki.garrysmod.com/page/ConVars_In_Garrysmod) that stores the language code. The original menu translations can be found in the assembly library when tracking the function [`InitLocalify`](https://github.com/dvdvideo1234/TrackAssemblyTool/blob/14443469571426882c9531a609d6fe12007a3cc3/lua/trackassembly/trackasmlib.lua#L3576). Duplicate the English translations and replace them with your native:
 ```
 English  : tSet["tool."..sTool..".1" ] = "Assembles a prop-segmented track"
 Bulgarian: tSet["tool."..sTool..".1" ] = "Сглобява сегментно трасе от предмети"
 ```
 Make sure you save your translation to [UTF-8](https://en.wikipedia.org/wiki/UTF-8) with [byte order mask](https://en.wikipedia.org/wiki/Byte_order_mark) to save your translations characters correctly.
 ![UTF-8](https://raw.githubusercontent.com/dvdvideo1234/TrackAssemblyTool/master/data/pictures/UTF-8.jpg)
+
 Please also, it is nice to keep the project convention and use spaces instead of tabs and [Linux line endings](https://en.wikipedia.org/wiki/Newline) **LF** with BOM ( ex. [Notepad++](https://notepad-plus-plus.org/) ).
 ![LF-BOM](https://github.com/dvdvideo1234/TrackAssemblyTool/blob/master/data/pictures/BOM.jpg)
 Now, change the language used by the game ( cvar `gmod_language` ) to your native. Done !
