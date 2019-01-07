@@ -18,3 +18,24 @@ Additions are generally entities that have to be created and attached to the tra
 [![](http://img.youtube.com/vi/jKGBUNDMN6A/1.jpg)](http://www.youtube.com/watch?v=jKGBUNDMN6A "")
 [![](http://img.youtube.com/vi/jKGBUNDMN6A/2.jpg)](http://www.youtube.com/watch?v=jKGBUNDMN6A "")
 [![](http://img.youtube.com/vi/jKGBUNDMN6A/3.jpg)](http://www.youtube.com/watch?v=jKGBUNDMN6A "")
+
+### Button controlled slider panels
+These items are introduced in the tool major update derived from [merge request matrix POA](https://github.com/dvdvideo1234/TrackAssemblyTool/pull/9). Their main purpose is for the user to be able to interact with the slider faster.
+This panel also includes a snap increment/decrement, where the angular amount is controlled by the
+convar `trackassembly_incsnpang` and the liner amount is controlled by `trackassembly_incsnplin`
+Here are the dedicated button functionalities and what they do:
+```
++     : Performs a snap-incremental adjustment to the slider
+-     : Performs a snap-decremental adjustment to the slider
++/-   : Reverses the sign of the slider if its value is different than zero
+@90   : Snaps the sider to 90 degrees magnitude when its value is different than zero
+@180  : Snaps the sider to 180 degrees magnitude when its value is different than zero
+@M    : Stores the slider into the user clipboard
+@0    : Resets the only the chosen slider amount and does not touch others
+```
+
+[![](http://img.youtube.com/vi/f14tG4MtP50/1.jpg)](http://www.youtube.com/watch?v=f14tG4MtP50 "")
+[![](http://img.youtube.com/vi/f14tG4MtP50/2.jpg)](http://www.youtube.com/watch?v=f14tG4MtP50 "")
+[![](http://img.youtube.com/vi/f14tG4MtP50/3.jpg)](http://www.youtube.com/watch?v=f14tG4MtP50 "")
+
+
