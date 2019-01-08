@@ -13,6 +13,8 @@ Here is the list of the maximum value tweaks and settings to control the script:
   trackassembly_maxactrad - Controls the vastness of the active point search area
   trackassembly_maxstcnt  - Controls the maximum pieces that can be spawned in stacking mode
   trackassembly_maxfruse  - Controls the maximum records that can be located under the frequent pieces list
+  trackassembly_incsnpang - Controls the button-sliders angular amount adjustment
+  trackassembly_incsnplin - Controls the button-sliders linear amount adjustment
   sbox_maxprops           - The maximum props on the server ( Gmod default control )
   sbox_maxasmtracks       - A variable for the maximum things spawned via TA
 ```
