@@ -40,7 +40,7 @@ Let's call the `<database_prefix>` `MyStuff_` ( what's added ) and your addon na
       * The token opening the definition is `[===[` `(1)`
       * The token used for delimiter is `===` `(2)`.
       * The closing sequence for the definition is `]===]` `(3)` and it means that the definition ends.
-      * Between `(1)` and `(2)` you must have the addon name (ex. John Doe's track pack).
+      * Between `(1)` and `(2)` you must have the addon name (ex. [John Doe](https://www.imdb.com/title/tt0115320/)'s track pack).
       * Between `(2)` and `(3)` you must have an actual Lua function written as a string
     `function(m) ( do some stuff ) end`, where the `m` parameter is dynamically populated
     with the track piece model path. You must use that value to extract the category
