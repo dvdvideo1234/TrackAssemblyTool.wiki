@@ -10,7 +10,7 @@ That way your custom track pieces are not divided and are inside the general dat
   8. [Excel 2010] `File` -> `Save As` -> Navigate to the `DSV` folder if you are not in there already
   9. [Excel 2010] File name: `*TRACKASSEMBLY_PIECES.txt`
   10. [Excel 2010] Save as type: `Text (Tab delimited)(*.txt)`
-  11. [Excel 2010] Replace it if you must (don't worry you can always generate it again ( points 3. and 4. )
+  11. [Excel 2010] Replace it if you must (don't worry you can always generate it again ( points 2. and 3. )
   12. [Excel 2010] It will prompt you that the file you are saving does contain features not compatible with `TAB Delimited` format
   13. [Excel 2010] Click `Yes` and close Excel
   14. [Excel 2010] It will want you to save it again, so just click `Don't Save`
