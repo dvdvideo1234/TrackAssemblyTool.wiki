@@ -16,14 +16,15 @@ That way your custom track pieces are not divided and are inside the general dat
   14. [Excel 2010] It will want you to save it again, so just click `Don't Save`
   15. [Excel 2010] You are good to go
 If you have trouble with this step by step tutorial, maybe [this](https://www.youtube.com/watch?v=Pz0_RGwgfaY) will help
-### Second method is extending the database via personal `DSV` list
+
+### Second method is extending the database via a personal `DSV` list
 This option is mostly used when you want to separate your own stuff from the general data pool.
 The track pack creators use this method to add their custom track models in the database
-via [Lua script](https://github.com/dvdvideo1234/TrackAssemblyTool#how-how-can-i-make-a-script-which-synchronizes-the-database-of-my-track-pack-).
+via [Lua script](https://github.com/dvdvideo1234/TrackAssemblyTool/wiki/Database-extension#how-can-i-make-a-script-which-synchronizes-the-database-of-my-track-pack).
 Let's call the `<database_prefix>` `MyStuff_` ( what's added ) and your addon name `John Doe's track pack` ( who has added it a.k.a the data exporter )
   1. Navigate to `..common/GarrysMod/garrysmod/data/trackassembly`
   2. Open the file `trackasmlib_dsv.txt`. If it does not exist then just create it.
-      * You can always comment an addon to prevent it loading its pieces to the database via `#`
+      * You can always comment an addon to prevent it from loading its pieces to the database via `#`
         a hashtag symbol in front of the line which you want disabled.
   3. Inside the file, you just have to add the content `<database_prefix>[TAB symbol]<data_exporter>`
       * For the example above you will have `MyStuff_[-->]John Doe's track pack`
@@ -42,9 +43,7 @@ Let's call the `<database_prefix>` `MyStuff_` ( what's added ) and your addon na
       * The closing sequence for the definition is `]===]` `(3)` and it means that the definition ends.
       * Between `(1)` and `(2)` you must have the addon name (ex. [John Doe](https://www.imdb.com/title/tt0115320/)'s track pack).
       * Between `(2)` and `(3)` you must have an actual Lua function written as a string
-    `function(m) ( do some stuff ) end`, where the `m` parameter is dynamically populated
-    with the track piece model path. You must use that value to extract the category
-    you need. Usually, this is one of the [sub-directories of the model](https://github.com/dvdvideo1234/TrackAssemblyTool/blob/master/data/trackassembly/dsv/Test_s_track_packTRACKASSEMBLY_CATEGORY.txt)
+    `function(m) ( do some stuff ) end`, where the `m` parameter is dynamically populated with the track piece model path. You must use that value to extract the category you need. Usually, this is one of the [sub-directories of the model](https://github.com/dvdvideo1234/TrackAssemblyTool/blob/master/data/trackassembly/dsv/Test_s_track_packTRACKASSEMBLY_CATEGORY.txt)
     path or piece prefix/suffix
   6. Open the file `dsv/MyStuff_TRACKASSEMBLY_ADDITIONS.txt`
     **This is optional**! If it does not exist then just create it. This file holds definitions of what props must be spawned with the track pieces. These are like scenery, buttons, and stuff.
