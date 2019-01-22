@@ -24,8 +24,8 @@ You can trigger these limits independently from one another. For example:
   * Value `maxprops` is `30` and `maxasmtracks` is `50` will trigger maxprops
   * Value `maxprops` is `50` and `maxasmtracks` is `50` will trigger maxasmtracks
 
-*Note: If you want a server with many props and fewer tracks, then lower maxasmtracks
-Default value is 1500 for `maxasmtracks` to rely on the props limit.*
+*Note: If you want a server with many props and fewer tracks, then lower down the value of
+`maxasmtracks`. Default value is 1500 for `maxasmtracks` to rely on the props limit.*
 
 ### How can I control errors when the clients are flooding my server with rails, and stacking/spawning outside of the map bounds?
 Easy. Just set `trackassembly_bnderrmod` to one of the following values
