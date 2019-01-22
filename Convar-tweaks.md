@@ -15,6 +15,7 @@ Here is the list of the maximum value tweaks and settings to control the script:
   trackassembly_maxfruse  - Controls the maximum records that can be located under the frequent pieces list
   trackassembly_incsnpang - Controls the button-sliders angular amount adjustment
   trackassembly_incsnplin - Controls the button-sliders linear amount adjustment
+  trackassembly_radmenuen - Radial menu enable flag for faster working mode adjustment
   sbox_maxprops           - The maximum props on the server ( Gmod default control )
   sbox_maxasmtracks       - A variable for the maximum things spawned via TA
 ```
