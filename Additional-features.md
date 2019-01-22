@@ -38,4 +38,9 @@ Here are the dedicated button functionalities and what they do:
 [![](http://img.youtube.com/vi/f14tG4MtP50/2.jpg)](http://www.youtube.com/watch?v=f14tG4MtP50 "")
 [![](http://img.youtube.com/vi/f14tG4MtP50/3.jpg)](http://www.youtube.com/watch?v=f14tG4MtP50 "")
 
+### Matrix-based interpolation snap and dynamic translations
+The matrix class in Garry's mod gives astonishing functionality related to translation and rotation. The translation and/or rotation can be represented in this case by a matrix, and so translating .rotating a matrix is done by multiplying the source matrix to the rotation/translation matrix. In this case when snapping the tool solves the matrix equation `A * X = B` where `A`, `X` and `B` are matrices with dimensions `4x4`. The spawn matrix `X` then becomes equal to `X = A * invert(B)`. When the equation is solved by the Gmod Lua API, the translation and rotation can get easily extracted. If you are searching for how to tranclate the script, you better see the following page.
 
+[![](http://img.youtube.com/vi/LOcPInCF5FU/1.jpg)](http://www.youtube.com/watch?v=LOcPInCF5FU "")
+[![](http://img.youtube.com/vi/LOcPInCF5FU/2.jpg)](http://www.youtube.com/watch?v=LOcPInCF5FU "")
+[![](http://img.youtube.com/vi/LOcPInCF5FU/3.jpg)](http://www.youtube.com/watch?v=LOcPInCF5FU "")
