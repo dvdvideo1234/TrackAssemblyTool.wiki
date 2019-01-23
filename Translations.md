@@ -16,9 +16,9 @@ Please also, it is nice to keep the project convention and use two [spaces](http
 Now, change the language used by the game ( cvar `gmod_language` ) to your native. Done!
 
 ### Translation credits. All the people helped by translating the script
-![image][ref-cou-gb] [Deyan Dobromirov](https://www.facebook.com/deian.vasilev.73)  
-![image][ref-cou-bg] [Deyan Dobromirov](https://www.facebook.com/deian.vasilev.73)  
-![image][ref-cou-ru] [Deyan Dobromirov](https://www.facebook.com/deian.vasilev.73)  
+![image][ref-cou-gb] [Deyan Dobromirov](https://www.facebook.com/profile.php?id=100000059826524)  
+![image][ref-cou-bg] [Deyan Dobromirov](https://www.facebook.com/profile.php?id=100000059826524)  
+![image][ref-cou-ru] [Deyan Dobromirov](https://www.facebook.com/profile.php?id=100000059826524)  
 ![image][ref-cou-fr] [Gedo789](https://github.com/Gedo789)  
 ![image][ref-cou-jp] [Petar Dimov](https://www.facebook.com/profile.php?id=100024029447115)
 
