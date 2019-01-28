@@ -47,7 +47,7 @@ The matrix class in Garry's mod gives astonishing functionality related to [tran
 
 ### Working mode radial menu selection
 The working mode switch drop-down menu is used quite often by the player during the track building process. Every time
-the user must [open the spawn menu](https://wiki.garrysmod.com/page/Opening_The_Spawnmenu) and click on the working mode selection drop-down menu then selecting the working mode he/she needs. The radial menu is designed to be a micro-optimization of that process. By enabling it via a [console variable](https://github.com/dvdvideo1234/TrackAssemblyTool/wiki/Convar-tweaks), the payer can press its action key ( Currently [Mouse-3 `MOUSE_MIDDLE`](https://wiki.garrysmod.com/page/Enums/MOUSE) ) and use a radial menu for working mode selection. You can see it in action below:
+the user must [open the spawn menu](https://wiki.garrysmod.com/page/Opening_The_Spawnmenu) and click on the working mode selection drop-down menu then selecting the working mode he/she needs. The radial menu is designed to be a micro-optimization of that process. By enabling it via a [console variable](https://github.com/dvdvideo1234/TrackAssemblyTool/wiki/Convar-tweaks) `trackassembly_enradmenu`, the payer can press its action key ( Currently [Mouse-3 `MOUSE_MIDDLE`](https://wiki.garrysmod.com/page/Enums/MOUSE) ) and use a radial menu for working mode selection. You can see it in action below:
 
 [![](http://img.youtube.com/vi/fSQF3XCi2Ak/1.jpg)](http://www.youtube.com/watch?v=fSQF3XCi2Ak "")
 [![](http://img.youtube.com/vi/fSQF3XCi2Ak/2.jpg)](http://www.youtube.com/watch?v=fSQF3XCi2Ak "")
