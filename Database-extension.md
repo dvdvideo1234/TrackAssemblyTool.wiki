@@ -17,6 +17,10 @@ That way your custom track pieces are not divided and are inside the general dat
   15. [Excel 2010] You are good to go
 If you have trouble with this step by step tutorial, maybe [this](https://www.youtube.com/watch?v=Pz0_RGwgfaY) will help
 
+[![](http://img.youtube.com/vi/Pz0_RGwgfaY/1.jpg)](http://www.youtube.com/watch?v=Pz0_RGwgfaY "")
+[![](http://img.youtube.com/vi/Pz0_RGwgfaY/2.jpg)](http://www.youtube.com/watch?v=Pz0_RGwgfaY "")
+[![](http://img.youtube.com/vi/Pz0_RGwgfaY/3.jpg)](http://www.youtube.com/watch?v=Pz0_RGwgfaY "")
+
 ### Second method is extending the database via a personal `DSV` list
 This option is mostly used when you want to separate your own stuff from the general data pool.
 The track pack creators use this method to add their custom track models in the database
@@ -57,10 +61,6 @@ This will generate export data, that can be located under `../data/trackassembly
 If you want me to review your custom models/addon, please provide these inserts to me.
 Whether it is for PIECES, ADDITIONS, PHYSPROPERTIES, these files will be generated with
 the instance prefix also `( cl_*.txt and sv_*.txt )`. **Please provide me the client side file.***
-
-[![](http://img.youtube.com/vi/Pz0_RGwgfaY/1.jpg)](http://www.youtube.com/watch?v=Pz0_RGwgfaY "")
-[![](http://img.youtube.com/vi/Pz0_RGwgfaY/2.jpg)](http://www.youtube.com/watch?v=Pz0_RGwgfaY "")
-[![](http://img.youtube.com/vi/Pz0_RGwgfaY/3.jpg)](http://www.youtube.com/watch?v=Pz0_RGwgfaY "")
 
 ### How can I make a script which synchronizes the database of my track pack?
 You must add your addon to the auto-load pieces list located in `/data/trackassembly/trackasmlib_dsv.txt`
