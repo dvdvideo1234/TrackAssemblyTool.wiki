@@ -1,6 +1,6 @@
 ### How can I use track piece categories when I add my stuff externally?
 You can do that by creating personal `DSV` categories linked to a given external database identifier.
-More information about this you can find in creating an external database via `DSV` section [paragraph (5)](https://github.com/dvdvideo1234/TrackAssemblyTool/wiki/Database-extension#second-method-is-extending-the-database-via-personal-dsv-list).
+More information about this you can find in creating an external database via `DSV` section [paragraph (5)](https://github.com/dvdvideo1234/TrackAssemblyTool/wiki/Database-extension#second-method-is-extending-the-database-via-a-personal-dsv-list).
 
 ### Could you make the tool so there will be categories for my addon?
 Well, yeah, technically I can map any path given. However, these with properly
