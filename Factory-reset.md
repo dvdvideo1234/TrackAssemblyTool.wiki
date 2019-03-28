@@ -3,7 +3,7 @@ Easy. First, you need to enable the developer mode via `trackassembly_devmode 1`
 Then in the bodyguard/skin text box ( or `trackassembly_bgskids` variable ) type:
 * `reset convars`
   Resets all convars to the factory default settings  
-  **Note: This only resets your own personal variables bind your player**
+  **Note: This only resets your own personal variables bind to your player**
 * `delete`
   Followed by a space for deleting a bunch exported databases without quitting
   the game, followed by the `prefixes` you want to delete, separated by space,
