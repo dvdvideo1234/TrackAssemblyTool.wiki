@@ -10,7 +10,7 @@ or [file](https://en.wikipedia.org/wiki/Log_file) ), displaying the program
 current status. It must not affect the logical execution path of the program
 or the data flow. This means your tracks will be connected the same way with
 or without logs enabled.  
-***Note: Logging stream will just impact the tool performance,
+***Note: Logging stream will impact the tool performance,
 so make sure you disable the feature if you do not need to check or debug something out.***
 
 ### Which are the variables controlling the logging stream?
