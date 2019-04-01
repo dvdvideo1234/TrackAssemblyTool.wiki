@@ -1,5 +1,4 @@
-### What is the purpose of the log stream?
-In the first place and why do I need it ?
+### What is the purpose of the log stream in the first place and why do I need it ?
 Logging stream is a general feature in every program,
 which shows the interpreter/compiler logical path followed
 when various conditions are met during the execution.
