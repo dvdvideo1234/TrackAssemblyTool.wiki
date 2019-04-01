@@ -44,3 +44,17 @@ on every log call. *Note: When you enable file stream, tells the logging
 ### What will the log stream show when it is enabled?
 It will just print a log message in [the following format](https://github.com/dvdvideo1234/TrackAssemblyTool/blob/master/data/trackassembly/trackasmlib_log.txt):  
 `[<date> <time>] <message_instance> > <tool_name> [<database_mode>] <function_name>: <message>`
+
+### Is there any feature which can be used to control which log messages can show up and which will not?
+You can easily do that by creating settings for the logs. These are nothing more than
+text files, where contents are matched to the logs you want to skip. The path that you
+must create these files in is located here: `data/trackassembly/trackasmlib_sl<suffix>.txt`
+There are the types of logging settings, where the file `<suffix>` matches it with down casing:
+  * `skip` (`trackasmlib_slskip.txt`): If a log message is found persisting in this list,
+                                   it won't show in the output (a.k.a blacklisted).
+                                   This is good when a function is called many times and floods
+  * `only` (`trackasmlib_slonly.txt`): All other log messages will be blocked besides the ones
+                                   in this list (a.k.a only ones whitelisted)
+                                   This is good when you want to see only one single thing
+
+These are [mine](https://github.com/dvdvideo1234/TrackAssemblyTool/blob/master/data/trackassembly/trackasmlib_slskip.txt) if you want to take a look at how to create one.
