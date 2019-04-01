@@ -41,6 +41,6 @@ on every log call. *Note: When you enable file stream, tells the logging
  7. On the client in-game while you are in the menu, click the [`Reset Offset Variables`](https://raw.githubusercontent.com/dvdvideo1234/TrackAssemblyTool/master/data/pictures/screenshot.jpg) button
  8. Paste `trackassembly_devmode 0` and hit enter to disable the developer mode
 
-What will the log stream show when it is enabled?
+### What will the log stream show when it is enabled?
 It will just print a log message in [the following format](https://github.com/dvdvideo1234/TrackAssemblyTool/blob/master/data/trackassembly/trackasmlib_log.txt):
 `[<date> <time>] <message_instance> > <tool_name> [<database_mode>] <function_name>: <message>`
