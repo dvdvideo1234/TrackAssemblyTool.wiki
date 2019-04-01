@@ -43,7 +43,7 @@ This is done using the console variables below:
  8. Paste `trackassembly_devmode 0` and hit enter to disable the developer mode
 
 ### What will the log stream show when it is enabled?
-It will just print a log message in [the following format](https://github.com/dvdvideo1234/TrackAssemblyTool/blob/master/data/trackassembly/trackasmlib_log.txt):  
+It will just print a bunch of log messages in [the following format](https://github.com/dvdvideo1234/TrackAssemblyTool/blob/master/data/trackassembly/trackasmlib_log.txt):  
 `[<date> <time>] <message_instance> > <tool_name> [<database_mode>] <function_name>: <message>`
 
 ### Is there any feature which can be used to control which log messages can show up and which will not?
