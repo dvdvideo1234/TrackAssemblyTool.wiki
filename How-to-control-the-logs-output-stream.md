@@ -16,7 +16,7 @@ so make sure you disable the feature if you do not need to check or debug someth
 ### Which are the variables controlling the logging stream?
 This is done using the console variables below:
  * `trackassembly_logsmax` This contains the maximum value of the message counter updated
-   on every log call. The value is incremented after every message displayed.
+   on every log call. The value is incremented after every message displayed.  
    ***Note: When you enable file stream, it tells the logging
     feature how may message lines to output before the log file gets deleted for lenght control.***
   A proper value for this control variable is `10000` to `30000`
