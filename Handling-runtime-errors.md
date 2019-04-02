@@ -17,15 +17,11 @@ First of all, if the error origin is not the TA,
  5. Navigate to `Local Files` and click `Verify integrity of the game cache`
  6. Enter Gmod and while in-game open the console and paste `trackassembly_exportdb 0` ( without the quotes )
  7. Done! It all should work now. If not, proceed as below ( 8 - 14 )
- 8. Enable the logs via the console `trackassembly_logsmax 10000` hit enter
- 9. Enable the log file via the console `trackassembly_logfile 1` hit enter
-10. Enable developer mode via `trackassembly_devmode 1`
-11. Server: Point to the world in-game and press RELOAD ( Default: R )
-12. Client: Click the `Reset Variables` button
-13. Now the hardest part[.](https://mondomedia.com/embed/Vpbbbc) While in-game do some stuff and make it crash again.
-14. Navigate to `..Steam/steamapps/common/GarrysMod/garrysmod/data/trackassembly/trackasmlib_log.txt`
-15. Report the log and the errors [here](https://github.com/dvdvideo1234/TrackAssemblyTool/issues)
-16. If you don't bother using the workshop ( Yeah, I hate it too ), then please use the
+ 8. Enable the logs as [described here](https://github.com/dvdvideo1234/TrackAssemblyTool/wiki/How-to-control-the-logs-output-stream). Remember to disable the logs when you are done.
+ 9. Now the hardest part[.](https://mondomedia.com/embed/Vpbbbc) While in-game do some stuff and make it crash again.
+10. Navigate to `..Steam/steamapps/common/GarrysMod/garrysmod/data/trackassembly/trackasmlib_log.txt`
+11. Report the log and the errors [here](https://github.com/dvdvideo1234/TrackAssemblyTool/issues)
+12. If you don't bother using the workshop ( Yeah, I hate it too ), then please use the
    [GitHub link](https://github.com/dvdvideo1234/TrackAssemblyTool/tree/master)
     or the [SVN](https://github.com/dvdvideo1234/TrackAssemblyTool/trunk) instead.
     Be sure to download only a stable [release version](https://github.com/dvdvideo1234/TrackAssemblyTool/releases)
