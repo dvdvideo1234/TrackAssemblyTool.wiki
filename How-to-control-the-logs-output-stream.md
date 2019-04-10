@@ -17,10 +17,10 @@ so make sure you disable the feature if you do not need to check or debug someth
 This is done using the console variables below:
  * `trackassembly_logsmax` This contains the maximum value of the message counter updated
    on every log call. The value is incremented after every message displayed. A proper value
-   for this log control variable is `10000` to `30000`, keeping the file in a reasonable length.  
+   for this log control variable is `10000` to `30000`, keeping the stream in a reasonable length.  
    ***Note: When you enable the file stream, it tells the logging feature how may message lines to
-   output before the log file gets deleted for applying the length control.***
- * `trackassembly_logfile` This controls whenever the log should be printed in
+   output before the log file gets deleted when applying the length control.***
+ * `trackassembly_logfile` This controls whenever the log stream should be printed in
   the console when `0` is written or the stream should go to [`data/trackassembly/trackasmlib_log.txt`](https://github.com/dvdvideo1234/TrackAssemblyTool/blob/master/data/trackassembly/trackasmlib_log.txt)
   when `1` is written. The value is converted to boolean a cached automatically.
 
