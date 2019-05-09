@@ -22,7 +22,7 @@ This is done using the console variables below:
    output before the log file gets deleted when applying the length control.***
  * `trackassembly_logfile` This controls whenever the log stream should be printed in
   the console when `0` is written or the stream should go to [`data/trackassembly/trackasmlib_log.txt`](https://github.com/dvdvideo1234/TrackAssemblyTool/blob/master/data/trackassembly/trackasmlib_log.txt)
-  when `1` is written. The value is converted to boolean a cached automatically.
+  when `1` is written. The value is converted to boolean and cached automatically.
 
 ### How to enable the logging stream *for debug purposes*?
  1. Open the console using the `` ` `` above the `ECS` key.
