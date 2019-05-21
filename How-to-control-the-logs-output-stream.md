@@ -1,4 +1,4 @@
-### What is the purpose of the log stream in the first place and why do I need it ?
+### What is the purpose of the log stream in the first place and why do I need it?
 Logging stream is a general feature in every program,
 which shows the interpreter/compiler logical path followed
 when various conditions are met during the execution.
@@ -8,7 +8,7 @@ function and it represents a bunch of messages that are sent to various
 stream outputs ( [console](https://www.computerhope.com/jargon/s/stdout.htm)
 or [file](https://en.wikipedia.org/wiki/Log_file) ), displaying the program
 current status. It must not affect the logical execution path of the program
-or the data flow. This means your tracks will be connected the same way with
+or data flow. This means your tracks will be connected the same way with
 or without logs enabled.  
 ***Note: Logging stream will impact the tool performance,
 so make sure you disable the feature if you do not need to check or debug something out.***
@@ -16,8 +16,8 @@ so make sure you disable the feature if you do not need to check or debug someth
 ### Which are the variables controlling the logging stream?
 This is done using the console variables below:
  * `trackassembly_logsmax` This contains the maximum value of the message counter updated
-   on every log call. The value is incremented after every message displayed. A proper value
-   for this log control variable is `10000` to `30000`, keeping the stream in a reasonable length.  
+   on every log call. The value is incremented after every message displayed. A proper value for this
+ log control variable is `10000` to `30000`, keeping the stream in a reasonable length.  
    ***Note: When you enable the file stream, it tells the logging feature how may message lines to
    output before the log file gets deleted when applying the length control.***
  * `trackassembly_logfile` This controls whenever the log stream should be printed in
@@ -25,7 +25,7 @@ This is done using the console variables below:
   when `1` is written. The value is converted to boolean and cached automatically.
 
 ### How to enable the logging stream *for debug purposes*?
- 1. Open the console using the `` ` `` above the `ECS` key.
+ 1. Open the console using the `` ` `` under the `ECS` key.
  2. Paste `trackassembly_logsmax 10000` and hit enter to set the maximin log lines in the file
  3. Paste `trackassembly_logfile 1` and hit enter to enable [this log file](https://github.com/dvdvideo1234/TrackAssemblyTool/blob/master/data/trackassembly/trackasmlib_log.txt) to stream into.
  4. Paste `trackassembly_devmode 1` and hit enter to enable the developer mode
@@ -34,7 +34,7 @@ This is done using the console variables below:
  8. Paste `trackassembly_devmode 0` and hit enter to disable the developer mode
 
 ### How to disable the logging stream *for faster execution*?
- 1. Open the console using the `` ` `` above the `ECS` key.
+ 1. Open the console using the `` ` `` under the `ECS` key.
  2. Paste `trackassembly_logsmax 0` and hit enter to set the maximin log lines in the file
  3. Paste `trackassembly_logfile 0` and hit enter to enable [this log file](https://github.com/dvdvideo1234/TrackAssemblyTool/blob/master/data/trackassembly/trackasmlib_log.txt) to stream into.
  4. Paste `trackassembly_devmode 1` and hit enter to enable the developer mode
