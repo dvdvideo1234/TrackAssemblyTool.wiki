@@ -54,7 +54,7 @@ the user must [open the spawn menu](https://wiki.garrysmod.com/page/Opening_The_
 [![](http://img.youtube.com/vi/fSQF3XCi2Ak/3.jpg)](http://www.youtube.com/watch?v=fSQF3XCi2Ak "")
 
 ### Extended physics gun snap ghosting and general adviser
-Sometimes the user cannot predict where exactly the physics gun snapped piece will go at when adjusting the additional position and angle offsets. That's why some kind of additional drawing was needed. The hook `DRAW_PHYSGUN` automatically draws the spawn structure while extracting the position and angle from the table to precisely show where the piece position will go at and what angle will be used when snapping. When the user has enabled the ghosting via `trackassembly_ghostcnt` the hook will draw additional ghost stack filled with only one single prop client-side to assist the user in the 3D space.
+Sometimes the user cannot predict where exactly the physics gun snapped piece will go at when adjusting the additional position and angle offsets. That's why some kind of extended drawing was needed. The hook `DRAW_PHYSGUN` automatically draws the spawn structure while extracting the position and angle from the table to precisely show where the piece position will go at and what angle will be used when snapping. When the user has enabled the ghosting via `trackassembly_ghostcnt` the hook will draw additional ghost stack filled with only one single prop client-side to assist the user in the 3D space.
 
 [![](http://img.youtube.com/vi/pl12yIDPm3M/1.jpg)](http://www.youtube.com/watch?v=pl12yIDPm3M "")
 [![](http://img.youtube.com/vi/pl12yIDPm3M/2.jpg)](http://www.youtube.com/watch?v=pl12yIDPm3M "")
