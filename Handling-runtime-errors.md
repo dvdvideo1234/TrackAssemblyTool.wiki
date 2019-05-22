@@ -19,7 +19,7 @@ First of all, if the error origin is not the TA,
  7. Done! It all should work now. If not, proceed as below ( 8 - 14 )
  8. Enable the logs as [described here](https://github.com/dvdvideo1234/TrackAssemblyTool/wiki/How-to-control-the-logs-output-stream). Remember to disable the logs when you are done.
  9. Now the hardest part[.](https://mondomedia.com/embed/Vpbbbc) While in-game do some stuff and make it crash again.
-10. Navigate to `..Steam/steamapps/common/GarrysMod/garrysmod/data/trackassembly/trackasmlib_log.txt`
+10. Navigate to [`..Steam/steamapps/common/GarrysMod/garrysmod/data/trackassembly/trackasmlib_log.txt`](https://github.com/dvdvideo1234/TrackAssemblyTool/blob/master/data/trackassembly/trackasmlib_log.txt)
 11. Report the log and the errors [here](https://github.com/dvdvideo1234/TrackAssemblyTool/issues)
 12. If you don't bother using the workshop ( Yeah, I hate it too ), then please use the
    [GitHub link](https://github.com/dvdvideo1234/TrackAssemblyTool/tree/master)
