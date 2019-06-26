@@ -61,7 +61,7 @@ Sometimes the user cannot predict where exactly the physics gun snapped piece wi
 [![](http://img.youtube.com/vi/pl12yIDPm3M/3.jpg)](http://www.youtube.com/watch?v=pl12yIDPm3M "")
 
 ### Context menu for entity direct value export and manipulation
-The bodygroup/skin manipulation feature needed an upgrade, so the context menu was developed. Among this feature, I decided to slip on some others, which are decent to be controlled via the right click. The option related to the track assembly tool can be located using the name of the tool depending on the current game language. From there the user can pick various options for value exports like the model, bodygroup/skin, mass, however, also physgun ignore, freeze and gravity. That way the user has additional control over a single track piece.
+The bodygroup/skin manipulation feature needed an upgrade, so the context menu was developed. Among this feature, I decided to slip on some others, which are decent to be controlled via the right click. The option related to the track assembly tool can be located using the name of the tool depending on the current game language. From there the user can pick various options for value exports like the model, bodygroup/skin, mass, however, also manipulate physgun-ignore, freeze and gravity. That way the user has additional control over a single track piece.
 
 [![](http://img.youtube.com/vi/mEEpO3w8BLs/1.jpg)](http://www.youtube.com/watch?v=mEEpO3w8BLs"")
 [![](http://img.youtube.com/vi/mEEpO3w8BLs/2.jpg)](http://www.youtube.com/watch?v=mEEpO3w8BLs"")
