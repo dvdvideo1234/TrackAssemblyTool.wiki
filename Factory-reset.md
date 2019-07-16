@@ -12,5 +12,5 @@ then in the bodyguard/skin console variable `trackassembly_bgskids` type:
 
 Press enter to apply an option from these above and click the `Reset variables` button.
 
-*Note: The console variables being set in this question will be reset also!*
-*Note: The bodyguard/skin console variable double quotes are mandatory!*
+*Note: The console variables being set in this question will be reset also!*  
+*Note: The bodyguard/skin console variable double quotes are mandatory!*  
