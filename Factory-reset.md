@@ -1,16 +1,12 @@
-### Dude I've messed up my console variables, how can I factory reset them?
-Easy. First, you need to enable the developer mode via `trackassembly_devmode 1`,
-then in the bodyguard/skin console variable `trackassembly_bgskids` type:
-* `reset convars` > ex. `trackassembly_bgskids "reset convars"`  
-  Resets all convars to the factory default settings  
-  **Note: This only resets your own personal variables bind to your player**
-* `delete` > ex. `trackassembly_bgskids "delete cl_ sv_"`  
-  Followed by space-delimited prefixes for deleting a bunch of already exported databases
-  without quitting the game, followed by the `prefixes` you want to delete, separated by space,
-  You can delete multiple prefixes at once. For client use `cl_` and server `sv_`.  
-  **Note: This deletes only the prefixes, stored on the local machine**
+### Reseting the internal convar state of the tool
+1. Enable the developer mode via `trackassembly_devmode 1`
+2. Click the `Reset variables` button.
+**Note: This will also disable the developer mode!**
 
-Press enter to apply an option from these above and click the `Reset variables` button.
-
-**Note: The console variables being set in this question will be reset also!**  
-**Note: The bodyguard/skin console variable double quotes are mandatory!**  
+### Deleting the external database
+1. Enable the developer mode via `trackassembly_devmode 1`
+2. Point to the world and hit IN_USE + IN_ATTACK2 ( Def: E + Right-click)
+3. A form will appear showing you the external database files in tabs for every table
+4. There will be a button for every database prefix
+5. Use IN_ATTACK2 on the desired button ( Def: Right-click) to delete the database
+**Note: This deletes the external databases only on the local machine the client is running!**
