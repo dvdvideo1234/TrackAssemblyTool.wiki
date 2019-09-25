@@ -2,6 +2,7 @@
 1. Enable the developer mode via `trackassembly_devmode 1`
 2. Click the `Reset variables` button.
 3. All the variables will accept the default values
+```
 sbox_maxasmtracks > 1500
 weld              > 1 
 mass              > 25000 
