@@ -64,6 +64,7 @@ trackassembly_maxfruse   > 50
 ```
 
 **Note: Actual string values are in [double-quotes](https://en.wikipedia.org/wiki/Quotation_mark)!**
+
 **Note: This will also disable the developer mode!**
 
 ### Deleting the external database
