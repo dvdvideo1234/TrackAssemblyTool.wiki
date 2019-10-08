@@ -2,9 +2,10 @@
 ![AddonScriptAdd](https://raw.githubusercontent.com/dvdvideo1234/TrackAssemblyTool/master/data/pictures/frequent_pieces.jpg)
 
 This frame is designed, so the user can access the most frequent pieces
-on the server every time they are needed. In multy-player many users will
-populate this list rather than only one user in single-player. You can
-track what each panel element is used for in the list below:
+on the server every time they are needed. In multi-player many users will
+populate this list rather than only one user in single-player. Sorting the list
+can be performed by clicking the top of the column where the name is displayed. You can
+see what each panel element is used for in the list below:
   * ` 1`: Database export button. It is used to export the client-side
           database as an external file. The file unique prefix starts
           with `cl_` and the result data is [located here][ref-dsv-dir].
