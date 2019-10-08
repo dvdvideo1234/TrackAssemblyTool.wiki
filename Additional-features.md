@@ -42,7 +42,7 @@ This frame is designed, so the user can access the most frequent pieces
 on the server every time they are needed. In multy-player many users will
 populate this list rather than only one user in single-player. You can
 track what each panel element is used for in the list below:
-  * ` 1`: The external [DSV pluggable databases tab][ref-dsv-dir] tab. It contains all the
+  * ` 1`: The external [DSV pluggable databases][ref-dsv-dir] tab. It contains all the
           currently available external database information and if they are active
           or not. With `ATTACK1` ( Def: Left mouse button ) you can remove lines `9`
           from the list and with `ATTACK2` ( Def: Right mouse button ) you can
