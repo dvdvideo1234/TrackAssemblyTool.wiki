@@ -35,6 +35,47 @@ see what each panel element is used for in the list below:
   * `11`: This displays the currently selected model from the cache for the
           current line `10` the user has clicked on.
 
+### External DSV databases manipulation panel
+![AddonScriptAdd](https://raw.githubusercontent.com/dvdvideo1234/TrackAssemblyTool/master/data/pictures/dsv_manager.jpg)
+
+This frame is designed, so the user can access the most frequent pieces
+on the server every time they are needed. In multy-player many users will
+populate this list rather than only one user in single-player. You can
+track what each panel element is used for in the list below:
+  * ` 1`: The external [DSV pluggable databases tab][ref-dsv-dir] tab. It contains all the
+          currently available external database information and if they are active
+          or not. With `ATTACK1` ( Def: Left mouse button ) you can remove lines `9`
+          from the list and with `ATTACK2` ( Def: Right mouse button ) you can
+          copy the panel data from the list to use it anywhere. When holding
+          `SPEED` ( Def: SHIFT ), these settings will be applied directly to the
+          DSV list file, where `ATTACK1` deletes it and `ATTACK2` exports the
+          current list state into the file.
+  * ` 2`: This tab is dedicated to the `PIECES` table. It contains all the
+          configuration buttons linked to the unique prefixes in `1`.
+          In the dedicated table-related tabs you can sing a bunch of buttons.
+          Press `ATTACK2` to open the external database menu from the current table.
+          If you want to know what this menu looks like, just watch the video.
+          
+[![](https://img.youtube.com/vi/1rsDHU79J50/1.jpg)](http://www.youtube.com/watch?v=1rsDHU79J50 "")
+[![](https://img.youtube.com/vi/1rsDHU79J50/2.jpg)](http://www.youtube.com/watch?v=1rsDHU79J50 "")  
+[![](https://img.youtube.com/vi/1rsDHU79J50/3.jpg)](http://www.youtube.com/watch?v=1rsDHU79J50 "")
+
+  * ` 3`: This tab is dedicated to the `ADDITIONS` table. It contains all the
+          configuration buttons linked to the unique prefixes in `1`
+  * ` 4`: This tab is dedicated to the `PHYSPROPERTIES` table. It contains all the
+          configuration buttons linked to the unique prefixes in `1`
+  * ` 5`: This is the title of the frame. It contains the user nickname and
+          current tool version the client is running. You can check for the
+          version here.
+  * ` 6`: This column stores the unique database prefix of the external database
+          sent to the system. They must be sequential and mandatory.
+  * ` 7`: This shows whenever a given database unique prefix is active or not. If
+          it's active, then it is not commented in the file using the `#` token.
+  * ` 8`: This is the current line `9` tool-typ, which will display the origin file
+          that is responsible for attaching the external database prefix given in `6`
+  * ` 9`: This displays the currently mouse hovered line from the DSV file for the
+          unique database prefix.
+
 ### Physgun snapping feature
 This is used to include the same functionality from an addon called [`Rollercoaster assistant`](https://raw.githubusercontent.com/dvdvideo1234/TrackAssemblyTool/master/data/pictures/rollercoaster_assist.jpg). It was very old and I used to love it, however, the author is nowhere to be found just like the addon itself. That's why I coded my own personal version for the same thing. You can see it in action here: 
 
