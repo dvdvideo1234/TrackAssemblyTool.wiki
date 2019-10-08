@@ -1,3 +1,39 @@
+### Frequent pieces list access frame
+![AddonScriptAdd](https://raw.githubusercontent.com/dvdvideo1234/TrackAssemblyTool/master/data/pictures/frequent_pieces.jpg)
+
+This frame is designed, so the user can access the most frequent pieces
+on the server every time they are needed. In multy-player many users will
+populate this list rather than only one user in single-player. You can
+track what each panel element is used for in the list below:
+  * ` 1`: Database export button. It is used to export the client-side
+          database as an external file. The file unique prefix starts
+          with `cl_` and the result data is [located here][ref-dsv-dir].
+          Keep in mind that the user has to set `trackassembly_exportdb 1` from this to work.
+  * ` 2`: This combo box contains a list of columns which a search can be made
+          using the [Lua pattern](https://www.lua.org/pil/20.2.html) written
+          in `3` and result displayed in the list view columns database
+          below `5`, `6`, `7` and `8`.
+  * ` 3`: This text field accepts [Lua pattern](https://www.lua.org/pil/20.2.html) from the user input and when `ENTER`
+          is pressed, searches in the list view column selected by `3` to match
+          the pattern with. The result will populate the list view only with the
+          matched data rows in `5`, `6`, `7` or `8`.
+  * ` 4`: This is the title of the frame. It contains the user nickname and current
+          tool version the client is running. You can check for the version here.
+  * ` 5`: The `Used` column contains the amount of time in seconds the
+          piece stays in the cache taken as a difference between cache read
+          request and the panel open invoke request.
+  * ` 6`: The `End` column contains the amount of active track ends available
+          on the piece for snapping. This will be always larger than one.
+  * ` 7`: The `Type` column contains the type under each piece persist in the
+          cache and a grouping string that a bunch of models are under the same
+          category.
+  * ` 8`: The `Name` column contains the track piece name, usually auto-generated
+          from the model or directly inserted into the database.
+  * ` 9`: The tool-typ for each row will display the actual track model path.
+  * `10`: This is the current model quickly retrieved from the cache
+  * `11`: This displays the currently selected model from the cache for the
+          current line `10` the user has clicked on.
+
 ### Physgun snapping feature
 This is used to include the same functionality from an addon called [`Rollercoaster assistant`](https://raw.githubusercontent.com/dvdvideo1234/TrackAssemblyTool/master/data/pictures/rollercoaster_assist.jpg). It was very old and I used to love it, however, the author is nowhere to be found just like the addon itself. That's why I coded my own personal version for the same thing. You can see it in action here: 
 
@@ -66,3 +102,5 @@ The bodygroup/skin manipulation feature needed an upgrade, so the context menu w
 [![](http://img.youtube.com/vi/mEEpO3w8BLs/1.jpg)](http://www.youtube.com/watch?v=mEEpO3w8BLs"")
 [![](http://img.youtube.com/vi/mEEpO3w8BLs/2.jpg)](http://www.youtube.com/watch?v=mEEpO3w8BLs"")
 [![](http://img.youtube.com/vi/mEEpO3w8BLs/3.jpg)](http://www.youtube.com/watch?v=mEEpO3w8BLs"")
+
+[ref-dsv-dir]: https://github.com/dvdvideo1234/TrackAssemblyTool/tree/master/data/trackassembly/dsv
