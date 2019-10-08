@@ -56,9 +56,9 @@ track what each panel element is used for in the list below:
           Press `ATTACK2` to open the external database menu from the current table.
           If you want to know what this menu looks like, just watch the video.
           
-[![](https://img.youtube.com/vi/1rsDHU79J50/1.jpg)](http://www.youtube.com/watch?v=1rsDHU79J50 "")
-[![](https://img.youtube.com/vi/1rsDHU79J50/2.jpg)](http://www.youtube.com/watch?v=1rsDHU79J50 "")  
-[![](https://img.youtube.com/vi/1rsDHU79J50/3.jpg)](http://www.youtube.com/watch?v=1rsDHU79J50 "")
+[![](https://img.youtube.com/vi/iXpKELCzgHU/1.jpg)](http://www.youtube.com/watch?v=iXpKELCzgHU "")
+[![](https://img.youtube.com/vi/iXpKELCzgHU/2.jpg)](http://www.youtube.com/watch?v=iXpKELCzgHU "")
+[![](https://img.youtube.com/vi/iXpKELCzgHU/3.jpg)](http://www.youtube.com/watch?v=iXpKELCzgHU "")
 
   * ` 3`: This tab is dedicated to the `ADDITIONS` table. It contains all the
           configuration buttons linked to the unique prefixes in `1`
