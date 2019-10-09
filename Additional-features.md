@@ -1,4 +1,4 @@
-### Frequent pieces list access frame
+### Frequent pieces list access frame `ATTACK2` ( Def: Right mouse button )
 ![AddonScriptAdd](https://raw.githubusercontent.com/dvdvideo1234/TrackAssemblyTool/master/data/pictures/frequent_pieces.jpg)
 
 This frame is designed, so the user can access the most frequent pieces
@@ -35,7 +35,7 @@ see what each panel element is used for in the list below:
   * `(11)`: This displays the currently selected model from the cache for the
             current line `(10)` the user has clicked on.
 
-### External DSV databases manipulation panel
+### External DSV databases manipulation panel `USE + ATTACK2` ( Def: E + Right mouse button )
 ![AddonScriptAdd](https://raw.githubusercontent.com/dvdvideo1234/TrackAssemblyTool/master/data/pictures/dsv_manager.jpg)
 
 This frame is designed, so the user can access the most frequent pieces
