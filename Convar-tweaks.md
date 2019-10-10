@@ -6,18 +6,25 @@ extension and `1` to enable it.
 ### I want to use custom tweaks for my server. Could you recommend appropriate convars?
 Here is the list of the maximum value tweaks and settings to control the script:
 ```
+  trackassembly_logsmax   - Maximum logging lines being written
+  trackassembly_logfile   - File logging output flag control
+  trackassembly_modedb    - Database operating mode ( "LUA" or "SQL" )
+  trackassembly_devmode   - Toggle developer mode on/off server-side
   trackassembly_maxtrmarg - Controls the maximum time needed to perform a new player-cached trace
+  trackassembly_timermode - Memory management setting when DB mode is SQL
   trackassembly_maxmass   - Controls the mass upper limit of the piece spawned ( the lower bound is "1" )
   trackassembly_maxlinear - Controls the maximum offset that can be applied by next x,y,z linear offsets
   trackassembly_maxforce  - Controls the force limit upper border on the welds made between pieces
   trackassembly_maxactrad - Controls the vastness of the active point search area
   trackassembly_maxstcnt  - Controls the maximum pieces that can be spawned in stacking mode
-  trackassembly_maxfruse  - Controls the maximum records that can be located under the frequent pieces list
-  trackassembly_incsnpang - Controls the button-sliders angular amount adjustment
-  trackassembly_incsnplin - Controls the button-sliders linear amount adjustment
-  trackassembly_enradmenu - Radial menu enable flag for faster working mode adjustment
+  trackassembly_enwiremod - Toggle the wire extension on/off server-side
+  trackassembly_enctxmall - Toggle the context menu on/off for all props
+  trackassembly_bnderrmod - Unreasonable position error handling mode
+  trackassembly_maxfruse  - Maximum frequent pieces to be listed
   sbox_maxprops           - The maximum props on the server ( Gmod default control )
   sbox_maxasmtracks       - A variable for the maximum things spawned via TA
+  trackassembly_incsnpang - Controls the button-sliders angular amount adjustment
+  trackassembly_incsnplin - Controls the button-sliders linear amount adjustment
 ```
 You can trigger these limits independently from one another. For example:
   * Value `maxprops` is `50` and `maxasmtracks` is `30` will trigger maxasmtracks
@@ -25,7 +32,7 @@ You can trigger these limits independently from one another. For example:
   * Value `maxprops` is `50` and `maxasmtracks` is `50` will trigger maxasmtracks
 
 *Note: If you want a server with many props and fewer tracks, then lower down the value of
-`maxasmtracks`. Default value is 1500 for `maxasmtracks` to rely on the props limit.*
+`maxasmtracks`. The default value is 1500 for `maxasmtracks` to rely on the props limit.*
 
 ### How can I control errors when the clients are flooding my server with rails, and stacking/spawning outside of the map bounds?
 Easy. Just set `trackassembly_bnderrmod` to one of the following values
@@ -36,7 +43,7 @@ HINT    -> Clients are not allowed to stack/spawn out of the map bounds. Hunt me
 GENERIC -> Clients are not allowed to stack/spawn out of the map bounds. A generic message is displayed.
 ERROR   -> Clients are not allowed to stack/spawn out of the map bounds. An error message is displayed.
 ```
-Other value will be treated as `LOG`. But remember young samurai, this variable is only server side,
-and because of that you can only access it via single player or set it in the `server.vdf` gmod
+Other values will be treated as `LOG`. But remember young samurai, this variable is only server-side,
+and because of that you can only access it via the single-player or set it in the `server.vdf` gmod
 start-up file. May the force be with you and your server !
 *<br>Note: The error is logged if the logs are enabled !*
