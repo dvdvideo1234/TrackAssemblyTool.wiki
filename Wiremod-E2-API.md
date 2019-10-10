@@ -26,7 +26,7 @@ Here are all the icons for the data types of this addon summarized in the table 
 |![image][ref-xv4]|[Vactor](https://en.wikipedia.org/wiki/4D_vector) 4D class|
 |![image][ref-xrd]|[Ranger](https://github.com/wiremod/wire/wiki/Expression-2#BuiltIn_Ranger) data class|
 |![image][ref-xwl]|[Wire link](https://github.com/wiremod/wire/wiki/Expression-2#Wirelink) class|
-|![image][ref-xft]|[Flash sensor](https://github.com/dvdvideo1234/ControlSystemsE2/wiki/FTracer) class|
+|![image][ref-xft]|[Flash tracer](https://github.com/dvdvideo1234/ControlSystemsE2/wiki/FTracer) class|
 |![image][ref-xsc]|[State controller](https://github.com/dvdvideo1234/ControlSystemsE2/wiki/StControl) class|
 |![image][ref-xxx]|[Void](https://en.wikipedia.org/wiki/Void_type) value|
 
