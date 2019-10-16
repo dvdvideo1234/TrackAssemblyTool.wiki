@@ -12,8 +12,8 @@ see what each panel element is used for in the list below:
             Keep in mind that the user has to set `trackassembly_exportdb 1` from this to work.
   * `( 2)`: This combo box contains a list of columns which a search can be made
             using the [Lua pattern](https://www.lua.org/pil/20.2.html) written
-            in `(3)` and result displayed in the list view columns database
-            below `(5)`, `(6)`, `(7)` and `(8)`.
+            in `(3)`. The result is displayed in the list view columns database
+            below `(5)`, `(6)`, `(7)` and `(8)` containing the matched records.
   * `( 3)`: This text field accepts [Lua pattern](https://www.lua.org/pil/20.2.html) from the user input and when `ENTER`
             is pressed, searches in the list view column selected by `(3)` to match
             the pattern with. The result will populate the list view only with the
