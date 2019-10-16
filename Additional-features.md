@@ -11,23 +11,22 @@ see what each panel element is used for in the list below:
             with `cl_` and the result data is [located here][ref-dsv-dir].
             Keep in mind that the user has to set `trackassembly_exportdb 1` from this to work.
   * `( 2)`: This combo box contains a list of columns which a search can be made
-            using the [Lua pattern](https://www.lua.org/pil/20.2.html) written
-            in `(3)`. The result is displayed in the list view columns database
-            below `(5)`, `(6)`, `(7)` and `(8)` containing the matched records.
-  * `( 3)`: This text field accepts [Lua pattern](https://www.lua.org/pil/20.2.html) from the user input and when `ENTER`
-            is pressed, searches in the list view column selected by `(3)` to match
-            the pattern with. The result will populate the list view only with the
+            using the [Lua pattern](https://www.lua.org/pil/20.2.html) written in
+            `(3)`. The result is displayed in the list view columns database below
+            `(5)`, `(6)`, `(7)` and `(8)` containing the matched records.
+  * `( 3)`: This text field accepts [Lua pattern](https://www.lua.org/pil/20.2.html) from the
+            user input and when `ENTER` is pressed, searches in the list view column selected by
+            `(3)` to match the pattern with. The result will populate the list view only with the
             matched data rows in `(5)`, `(6)`, `(7)` or `(8)`.
   * `( 4)`: This is the title of the frame. It contains the user nickname and current
             tool version the client is running. You can check for the version here.
   * `( 5)`: The `Used` column contains the amount of time in seconds the
-            piece stays in the cache taken as a difference between cache read
-            request and the panel open invoke request.
+            piece stays in the cache taken as a difference between cache read request and the
+            panel open invoke request.
   * `( 6)`: The `End` column contains the amount of active track ends available
             on the piece for snapping. This will be always larger than one.
   * `( 7)`: The `Type` column contains the type under each piece persists in the
-            cache and a grouping string that contains a bunch of models being
-            under the same category.
+            cache and a grouping string that contains a bunch of models being under the same category.
   * `( 8)`: The `Name` column contains the track piece name, usually auto-generated
             from the model or directly inserted into the database.
   * `( 9)`: The tool hint for each row will display the actual track model path.
@@ -38,20 +37,13 @@ see what each panel element is used for in the list below:
 ### External DSV databases manipulation panel `USE + ATTACK2` ( Def: E + Right mouse button )
 ![AddonScriptAdd](https://raw.githubusercontent.com/dvdvideo1234/TrackAssemblyTool/master/data/pictures/dsv_manager.jpg)
 
-This frame is designed, so the user can access the most frequent pieces
-on the server every time they are needed. In multiplayer, many users will
-populate this list rather than only one user in a singleplayer game. You can
-track what each panel element is used for in the list below:
+This frame is designed, so the user can access the external DSV databases list
+on the local machine the game instance is running on. It is a direct representation
+of the [DSV external database list located here](https://github.com/dvdvideo1234/TrackAssemblyTool/blob/master/data/trackassembly/trackasmlib_dsv.txt). The elements are explained below what they do:
   * `(1)`: The external [DSV pluggable databases][ref-dsv-dir] tab. It contains all the
-           currently available external database information and if they are active or
-           not. With `ATTACK1` ( Def: Left mouse button ) you can remove lines `9`
-           from the list and with `ATTACK2` ( Def: Right mouse button ) you can copy
-           the panel data from the list to use it anywhere. When holding
-           `SPEED` ( Def: SHIFT ), these settings will be applied directly to the
-           DSV list file, where `ATTACK1` deletes it and `ATTACK2` exports the current
-           list state into the file.
+           currently available external database information and if they are active or not.
   * `(2)`: This tab is dedicated to the `PIECES` table. It contains all the
-           configuration buttons linked to the unique prefixes in `1`.
+           configuration buttons linked to the unique prefixes in `(1)`.
            In the dedicated table-related tabs you can sing a bunch of buttons.
            Press `ATTACK2` to open the external database menu from the current table.
            If you want to know what this menu looks like, just watch the video.
@@ -73,7 +65,12 @@ track what each panel element is used for in the list below:
   * `(8)`: This is the current line `(9)` hint, which will display the origin file
            that is responsible for attaching the external database prefix given in `(6)`
   * `(9)`: This displays the current mouse hovered line from the DSV file for the
-           unique database prefix.
+           unique database prefix. With `ATTACK1` ( Def: Left mouse button ) you can remove lines
+           from the list and with `ATTACK2` ( Def: Right mouse button ) you can copy
+           the panel data from the list to use it anywhere. When holding
+           `SPEED` ( Def: SHIFT ), these settings will be applied directly to the
+           DSV list file, where `ATTACK1` deletes it and `ATTACK2` exports the current
+           list state into the file.
 
 ### Physgun snapping feature
 This is used to include the same functionality from an addon called [`Rollercoaster assistant`](https://raw.githubusercontent.com/dvdvideo1234/TrackAssemblyTool/master/data/pictures/rollercoaster_assist.jpg). It was very old and I used to love it, however, the author is nowhere to be found just like the addon itself. That's why I coded my own personal version for the same thing. You can see it in action here: 
