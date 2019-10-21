@@ -44,7 +44,7 @@ This is done using the console variables below:
 
 ### What will the log stream show when it is enabled?
 It will just print a bunch of log messages in [the following format](https://github.com/dvdvideo1234/TrackAssemblyTool/blob/master/data/trackassembly/trackasmlib_log.txt):  
-`[<date> <time>] <message_instance> > <tool_name> [<database_mode>] <function_name>: <message>`
+`<ID> [<date> <time>] <message_instance> > <tool_name> [<database_mode>] <function_name>: <message>`
 
 ### Is there any feature which can be used to control which log messages can show up and which will not?
 You can easily do that by creating settings for the logs. These are nothing more than
