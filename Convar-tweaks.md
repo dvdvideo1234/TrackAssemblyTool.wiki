@@ -19,8 +19,8 @@ Here is the list of the maximum value tweaks and settings to control the script:
   trackassembly_maxstcnt  - Controls the maximum pieces that can be spawned in stacking mode
   trackassembly_enwiremod - Toggle the wire extension on/off server-side
   trackassembly_enctxmenu - Toggle the context menu on/off in general
-  trackassembly_endsvlock - Toggle the DSV external database file update on/off
   trackassembly_enctxmall - Toggle the context menu on/off for all props
+  trackassembly_endsvlock - Toggle the DSV external database file update on/off
   trackassembly_bnderrmod - Unreasonable position error handling mode
   trackassembly_maxfruse  - Maximum frequent pieces to be listed
   sbox_maxprops           - The maximum props on the server ( Gmod default control )
