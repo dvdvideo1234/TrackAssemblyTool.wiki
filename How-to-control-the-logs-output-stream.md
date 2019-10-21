@@ -36,7 +36,7 @@ This is done using the console variables below:
 ### How to disable the logging stream *for faster execution*?
  1. Open the console using the `` ` `` under the `ECS` key.
  2. Paste `trackassembly_logsmax 0` and hit enter to set the maximin log lines in the file
- 3. Paste `trackassembly_logfile 0` and hit enter to enable [this log file](https://github.com/dvdvideo1234/TrackAssemblyTool/blob/master/data/trackassembly/trackasmlib_log.txt) to stream into.
+ 3. Paste `trackassembly_logfile 0` and hit enter to disable [this log file](https://github.com/dvdvideo1234/TrackAssemblyTool/blob/master/data/trackassembly/trackasmlib_log.txt) to stream into.
  4. Paste `trackassembly_devmode 1` and hit enter to enable the developer mode
  6. On the server in-game hit `RELOAD` on the world ( def. `R` )
  7. On the client in-game while you are in the menu, click the [`Reset Offset Variables`](https://raw.githubusercontent.com/dvdvideo1234/TrackAssemblyTool/master/data/pictures/screenshot.jpg) button
