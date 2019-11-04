@@ -4,8 +4,9 @@
 This frame is designed, so the user can access the most frequent pieces
 on the server every time they are needed. In multiplayer, many users will
 populate this list rather than only one user in a singleplayer game. Sorting the list
-can be performed by clicking the top of the column where the name is displayed. You can
-see what each panel element is used for in the list below:
+can be performed by clicking the top of the column where the name is displayed. You can copy
+any value in this list with the exception of the model, which is copied by selecting a line from
+the list. You can see what each panel element is used for in the list below:
   * `( 1)`: Database export button. It is used to export the client-side
             database as an external file. The file unique prefix starts
             with `cl_` and the result data is [located here][ref-dsv-dir].
@@ -30,8 +31,8 @@ see what each panel element is used for in the list below:
   * `( 8)`: The `Name` column contains the track piece name, usually auto-generated
             from the model or directly inserted into the database.
   * `( 9)`: The tool hint for each row will display the actual track model path.
-  * `(10)`: This is the current model quickly retrieved from the cache. Selecting this will switch the
-            model in `(9)` to be used in the track building process and also, copy the model into the client's clipboard.
+  * `(10)`: This is the current model quickly retrieved from the cache. Selecting this
+            will switch the model `(9)` to be used in the track building process.
   * `(11)`: This displays the currently selected model from the cache for the
             current line `(10)` the user has clicked on.
 
