@@ -40,7 +40,7 @@ see what each panel element is used for in the list below:
 This frame is designed, so the user can access the external DSV databases list
 on the local machine the game instance is running on. It is a direct representation
 of the [DSV external database list located here](https://github.com/dvdvideo1234/TrackAssemblyTool/blob/master/data/trackassembly/trackasmlib_dsv.txt). The elements are explained below what they do:
-  * `(1)`: The external [DSV pluggable databases][ref-dsv-dir] tab. It contains all the
+  * `(1)`: This is the external [DSV pluggable databases][ref-dsv-dir] tab. It contains all the
            currently available external database information and if they are active or not.
   * `(2)`: This tab is dedicated to the `PIECES` table. It contains all the
            configuration buttons linked to the unique prefixes in `(1)`.
