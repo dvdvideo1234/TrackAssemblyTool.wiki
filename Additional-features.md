@@ -30,7 +30,8 @@ see what each panel element is used for in the list below:
   * `( 8)`: The `Name` column contains the track piece name, usually auto-generated
             from the model or directly inserted into the database.
   * `( 9)`: The tool hint for each row will display the actual track model path.
-  * `(10)`: This is the current model quickly retrieved from the cache. Clicking this will also copy the model from `(9)`.
+  * `(10)`: This is the current model quickly retrieved from the cache. Clicking this will
+            also, copy the model from `(9)` into the client's clipboard.
   * `(11)`: This displays the currently selected model from the cache for the
             current line `(10)` the user has clicked on.
 
