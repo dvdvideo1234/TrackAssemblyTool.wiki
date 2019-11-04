@@ -44,7 +44,7 @@ of the [DSV external database list located here](https://github.com/dvdvideo1234
            currently available external database information and if they are active or not.
   * `(2)`: This tab is dedicated to the `PIECES` table. It contains all the
            configuration buttons linked to the unique prefixes in `(1)`.
-           In the dedicated table-related tabs you can sing a bunch of buttons.
+           In the dedicated table-related tabs you can see a bunch of buttons.
            Press `ATTACK2` to open the external database menu from the current table.
            If you want to know what this menu looks like, just watch the video.
           
