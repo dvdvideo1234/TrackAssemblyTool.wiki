@@ -1,4 +1,4 @@
-I want to thank [`StephenTechno`](http://steamcommunity.com/profiles/76561198006216679) for the good word about my addon.  
+I want to thank [`StevenTechno`](http://steamcommunity.com/profiles/76561198006216679) for the good word about my addon.  
 I am glad that this script helped you, man. Keep it up!
 
 [![](http://img.youtube.com/vi/qd3XQF-wNN0/1.jpg)](https://www.youtube.com/watch?v=qd3XQF-wNN0 "")
