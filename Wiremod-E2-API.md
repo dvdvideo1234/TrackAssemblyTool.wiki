@@ -32,7 +32,7 @@ Here are all the icons for the data types of this addon summarized in the table 
 |![image][ref-xsc]|[`State controller`](https://github.com/dvdvideo1234/ControlSystemsE2/wiki/StControl) class|
 |![image][ref-xxx]|[`Void`](https://en.wikipedia.org/wiki/Void_type) data type|
 
-###API functions list
+### API functions list
 For every table, there is a wrapper function that reads the desired data you want:
 
 |                            Class methods                             | Out | Description |
