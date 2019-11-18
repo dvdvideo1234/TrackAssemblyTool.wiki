@@ -1,39 +1,41 @@
 ### Description
-The `Track assembly tool` `Expression 2` API is used for a wrapper of the library functions, which handle the track piece snapping, so you can call them inside an `E2` and thus create your own automatically generated layouts. This also can be used when you need to implement track switchers, where you just `snap` desired track piece to the track end you wish to use.
-You can then apply your desired properties, like `disable physgun` `no-collide` and `weld` to make sure the piece is not going anywhere and it is not generating server collisions.
-
+The [`Track assembly tool`][ref-ta-tool] [`Expression 2`][ref-exp2] API is used for a wrapper of the library functions, which handle the track piece
+snapping, so you can call them inside an [`E2`][ref-exp2] and thus create your own automatically generated layouts. This also can be
+used when you need to implement track switchers, where you just `snap` desired track piece to the track end you wish to use.
+You can then apply your desired properties, like `disable physgun` [`no-collide`][ref-no-collide] and [`weld`][ref-weld] to make
+sure the piece is not going anywhere and it is not generating server collisions.
+ 
 ### Data types
-This page is derived from the Wiremod types wiki [located here](https://github.com/wiremod/wire/wiki/Expression-2#Datatypes).
-
+This list is derived from the Wiremod types wiki [located here][ref-e2-data].
 Here are all the icons for the data types of this addon summarized in the table below:
 
 |Icon|Description|
 |---|---|
-|![image][ref-a]|[Angle](https://en.wikipedia.org/wiki/Euler_angles) class|
-|![image][ref-b]|[Bone](https://github.com/wiremod/wire/wiki/Expression-2#Bone) class|
-|![image][ref-c]|[Complex](https://en.wikipedia.org/wiki/Complex_number) number|
-|![image][ref-e]|[Entity](https://en.wikipedia.org/wiki/Entity) class|
-|![image][ref-xm2]|[Matrix](https://en.wikipedia.org/wiki/Matrix_(mathematics)) 2x2|
-|![image][ref-m]|[Matrix](https://en.wikipedia.org/wiki/Matrix_(mathematics))|
-|![image][ref-xm4]|[Matrix](https://en.wikipedia.org/wiki/Matrix_(mathematics)) 4x4|
-|![image][ref-n]|[Number](https://en.wikipedia.org/wiki/Number)|
-|![image][ref-q]|[Quaternion](https://en.wikipedia.org/wiki/Quaternion)|
-|![image][ref-r]|[Array](https://en.wikipedia.org/wiki/Array_data_structure)|
-|![image][ref-s]|[String](https://en.wikipedia.org/wiki/String_(computer_science)) class|
-|![image][ref-t]|[Table](https://github.com/wiremod/wire/wiki/Expression-2#Table)|
-|![image][ref-xv2]|[Vactor](https://en.wikipedia.org/wiki/Euclidean_vector) 2D class|
-|![image][ref-v]|[Vector](https://en.wikipedia.org/wiki/Euclidean_vector) 3D class|
-|![image][ref-xv4]|[Vactor](https://en.wikipedia.org/wiki/4D_vector) 4D class|
-|![image][ref-xrd]|[Ranger](https://github.com/wiremod/wire/wiki/Expression-2#BuiltIn_Ranger) data class|
-|![image][ref-xwl]|[Wire link](https://github.com/wiremod/wire/wiki/Expression-2#Wirelink) class|
-|![image][ref-xft]|[Flash tracer](https://github.com/dvdvideo1234/ControlSystemsE2/wiki/FTracer) class|
-|![image][ref-xsc]|[State controller](https://github.com/dvdvideo1234/ControlSystemsE2/wiki/StControl) class|
-|![image][ref-xxx]|[Void](https://en.wikipedia.org/wiki/Void_type) value|
+|![image][ref-a]|[`Angle`](https://en.wikipedia.org/wiki/Euler_angles) class|
+|![image][ref-b]|[`Bone`](https://github.com/wiremod/wire/wiki/Expression-2#Bone) class|
+|![image][ref-c]|[`Complex`](https://en.wikipedia.org/wiki/Complex_number) number|
+|![image][ref-e]|[`Entity`](https://en.wikipedia.org/wiki/Entity) class|
+|![image][ref-xm2]|[`Matrix`](https://en.wikipedia.org/wiki/Matrix_(mathematics)) 2x2|
+|![image][ref-m]|[`Matrix`](https://en.wikipedia.org/wiki/Matrix_(mathematics)) 3x3|
+|![image][ref-xm4]|[`Matrix`](https://en.wikipedia.org/wiki/Matrix_(mathematics)) 4x4|
+|![image][ref-n]|[`Number`](https://en.wikipedia.org/wiki/Number)|
+|![image][ref-q]|[`Quaternion`](https://en.wikipedia.org/wiki/Quaternion)|
+|![image][ref-r]|[`Array`](https://en.wikipedia.org/wiki/Array_data_structure)|
+|![image][ref-s]|[`String`](https://en.wikipedia.org/wiki/String_(computer_science)) class|
+|![image][ref-t]|[`Table`](https://github.com/wiremod/wire/wiki/Expression-2#Table)|
+|![image][ref-xv2]|[`Vector`](https://en.wikipedia.org/wiki/Euclidean_vector) 2D class|
+|![image][ref-v]|[`Vector`](https://en.wikipedia.org/wiki/Euclidean_vector) 3D class|
+|![image][ref-xv4]|[`Vactor`](https://en.wikipedia.org/wiki/4D_vector) 4D class|
+|![image][ref-xrd]|[`Ranger data`](https://github.com/wiremod/wire/wiki/Expression-2#BuiltIn_Ranger) class|
+|![image][ref-xwl]|[`Wire link`](https://github.com/wiremod/wire/wiki/Expression-2#Wirelink) class|
+|![image][ref-xft]|[`Flash tracer`](https://github.com/dvdvideo1234/ControlSystemsE2/wiki/FTracer) class|
+|![image][ref-xsc]|[`State controller`](https://github.com/dvdvideo1234/ControlSystemsE2/wiki/StControl) class|
+|![image][ref-xxx]|[`Void`](https://en.wikipedia.org/wiki/Void_type) data type|
 
-### API functions list
+###API functions list
 For every table, there is a wrapper function that reads the desired data you want:
 
-|                            Class methods                            | Out | Description |
+|                            Class methods                             | Out | Description |
 |----------------------------------------------------------------------|-----|-------------|
 |![image][ref-e]:trackasmlibApplyPhysicalAnchor(![image][ref-e],![image][ref-n],![image][ref-n],![image][ref-n],![image][ref-n])|![image][ref-e]|Anchors the track entity to a base entity with weld `0/1` and no-collide `0/1` no-collide-world `0/1` and force limit.|
 |![image][ref-e]:trackasmlibApplyPhysicalSettings(![image][ref-n],![image][ref-n],![image][ref-n],![image][ref-s])|![image][ref-e]|Modifies track entity physical settings with phys-gun enabled, freeze, gravity toggle and surface material behavior|
@@ -58,7 +60,7 @@ For every table, there is a wrapper function that reads the desired data you wan
 |![image][ref-e]:trackasmlibMakePiece(![image][ref-v],![image][ref-a],![image][ref-n],![image][ref-s],![image][ref-v])|![image][ref-e]|Creates new track piece with position angle, mass, skin code and color as vector alpha is `255` by entity|
 |![image][ref-e]:trackasmlibSnapEntity(![image][ref-v],![image][ref-s],![image][ref-n],![image][ref-n],![image][ref-n],![image][ref-n],![image][ref-v],![image][ref-a])|![image][ref-r]|Returns track entity snap position and angle array by holder model, point `ID,` active radius, flatten, ignore type, position offset and angle offset|
 
-|                          General functions                          | Out | Description |
+|                          General functions                           | Out | Description |
 |----------------------------------------------------------------------|-----|-------------|
 |trackasmlibGetAdditionsCount(![image][ref-s])|![image][ref-n]|Returns record additions count by model|
 |trackasmlibGetAdditionsLine(![image][ref-s],![image][ref-n])|![image][ref-r]|Returns record additions line by model|
@@ -96,3 +98,11 @@ For every table, there is a wrapper function that reads the desired data you wan
 [ref-xft]: https://raw.githubusercontent.com/dvdvideo1234/ZeroBraineProjects/master/ExtractWireWiki/types/type-xft.png
 [ref-xsc]: https://raw.githubusercontent.com/dvdvideo1234/ZeroBraineProjects/master/ExtractWireWiki/types/type-xsc.png
 [ref-xxx]: https://raw.githubusercontent.com/dvdvideo1234/ZeroBraineProjects/master/ExtractWireWiki/types/type-xxx.png
+
+[ref-e2-data]: https://github.com/wiremod/wire/wiki/Expression-2#Datatypes
+[ref-ta-tool]: https://github.com/dvdvideo1234/TrackAssemblyTool
+[ref-gmod]: https://en.wikipedia.org/wiki/Garry%27s_Mod
+[ref-exp2]: https://github.com/wiremod/wire/wiki/Expression-2
+[ref-convar]: https://developer.valvesoftware.com/wiki/ConVar
+[ref-weld]: https://gmod.fandom.com/wiki/Weld_Tool
+[ref-no-collide]: https://gmod.fandom.com/wiki/No_Collide
