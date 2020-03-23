@@ -69,9 +69,10 @@ trackassembly_maxfruse   = 50
 
 ### Deleting the external database
 1. Enable the database exporter mode via `trackassembly_exportdb 1`
-2. Point to the world and hit `DUCK + RELOAD` ( Def: `CTRL + R`)
+2. Point to the world and hit `USE + RELOAD` ( Def: `E + R`)
 3. A form will appear showing you the external database files in tabs for every table
-4. There will be a button for every database prefix
-5. Use `ATTACK2` ( Def: Right-click) on the desired button to delete the database
+4. There will be a button for every database unique key prefix
+5. Use `IN_ATTACK2` ( Def: Right-click) on the desired button to open the context menu
+6. Select `Delete database entry` to delete the external database file
 
-**Note: This deletes the external databases only on the local machine the client is running!**
+**Note: This deletes the external databases only on the local machine the user is running!**
