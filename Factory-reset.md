@@ -1,6 +1,6 @@
 ### Reseting the internal console variable state of the tool
 1. Enable the developer mode via `trackassembly_devmode 1`
-2. Click the `Reset variables` button.
+2. Click the `IN_SPEED` ( def. SHIFT ) and `Reset variables` button.
 3. All the variables will accept the default values
 ```
 sbox_maxasmtracks        = 1500
