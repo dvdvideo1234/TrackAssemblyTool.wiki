@@ -76,7 +76,7 @@ function, which does exactly that. It's always good to have the pieces table use
 If you want to use categories for your custom pieces list, you must use the `ExportCategory` function.
 Every question you may have for creating such script is explained in the example below,
 where you have to call it on auto-run. For example: `your_addon/lua/autorun/your_script.lua`
-[like this](https://github.com/dvdvideo1234/TrackAssemblyTool/blob/master/data/autosave/z_autorun_add_pieces.lua).
+[like this](https://github.com/dvdvideo1234/TrackAssemblyTool/blob/master/data/autosave/z_autorun_%5Btrackassembly%5D.txt).
 After you test your script and it does work with TA you can add it to your track pack,
 upload it to the workshop without any hassle as it is `*.lua` file and it will not be rejected.
 *Note: When all your script goes according to the plan you will have this:*
