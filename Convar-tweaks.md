@@ -11,6 +11,7 @@ Here is the list of the maximum value tweaks and settings to control the script:
   trackassembly_modedb    - Database operating mode ( "LUA" or "SQL" )
   trackassembly_devmode   - Toggle developer mode on/off server-side
   trackassembly_maxtrmarg - Controls the maximum time needed to perform a new player-cached trace
+  trackassembly_maxmenupr - Maximum decimal places utilized in the control panel
   trackassembly_timermode - Memory management setting when DB mode is SQL
   trackassembly_maxmass   - Controls the mass upper limit of the piece spawned ( the lower bound is "1" )
   trackassembly_maxlinear - Controls the maximum offset that can be applied by next x,y,z linear offsets
