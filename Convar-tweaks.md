@@ -6,13 +6,13 @@ extension and `1` to enable it.
 ### I want to use custom tweaks for my server. Could you recommend appropriate convars?
 Here is the list of the maximum value tweaks and settings to control the script:
 ```
-  trackassembly_logsmax   - Maximum logging lines being written
+  trackassembly_logsmax   - Controls the maximum logging lines being written
   trackassembly_logfile   - File logging output flag control
   trackassembly_modedb    - Database operating mode ( "LUA" or "SQL" )
-  trackassembly_devmode   - Toggle developer mode on/off server-side
+  trackassembly_devmode   - Toggles developer mode on/off server-side
   trackassembly_maxtrmarg - Controls the maximum time needed to perform a new player-cached trace
-  trackassembly_maxmenupr - Maximum decimal places utilized in the control panel
-  trackassembly_timermode - Memory management setting when DB mode is SQL
+  trackassembly_maxmenupr - Controls the maximum decimal places utilized in the control panel
+  trackassembly_timermode - Controls the memory management setting when DB mode is SQL
   trackassembly_maxmass   - Controls the mass upper limit of the piece spawned ( the lower bound is "1" )
   trackassembly_maxlinear - Controls the maximum offset that can be applied by next x,y,z linear offsets
   trackassembly_maxforce  - Controls the force limit upper border on the welds made between pieces
@@ -23,7 +23,7 @@ Here is the list of the maximum value tweaks and settings to control the script:
   trackassembly_enctxmall - Toggle the context menu on/off for all props
   trackassembly_endsvlock - Toggle the DSV external database file update on/off
   trackassembly_bnderrmod - Unreasonable position error handling mode
-  trackassembly_maxfruse  - Maximum frequent pieces to be listed
+  trackassembly_maxfruse  - Controls the maximum frequent pieces to be listed
   sbox_maxprops           - The maximum props on the server ( Gmod default control )
   sbox_maxasmtracks       - A variable for the maximum things spawned via TA
   trackassembly_incsnpang - Controls the button-sliders angular amount adjustment
