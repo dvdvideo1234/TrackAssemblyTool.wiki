@@ -9,29 +9,6 @@ sure the piece is not going anywhere and it is not generating server collisions.
 This list is derived from the Wiremod types wiki [located here][ref-e2-data].
 Here are all the icons for the data types of this addon summarized in the table below:
 
-|Icon|Description|
-|---|---|
-|![image][ref-a]|[`Angle`](https://en.wikipedia.org/wiki/Euler_angles) class|
-|![image][ref-b]|[`Bone`](https://github.com/wiremod/wire/wiki/Expression-2#Bone) class|
-|![image][ref-c]|[`Complex`](https://en.wikipedia.org/wiki/Complex_number) number|
-|![image][ref-e]|[`Entity`](https://en.wikipedia.org/wiki/Entity) class|
-|![image][ref-xm2]|[`Matrix`](https://en.wikipedia.org/wiki/Matrix_(mathematics)) 2x2|
-|![image][ref-m]|[`Matrix`](https://en.wikipedia.org/wiki/Matrix_(mathematics)) 3x3|
-|![image][ref-xm4]|[`Matrix`](https://en.wikipedia.org/wiki/Matrix_(mathematics)) 4x4|
-|![image][ref-n]|[`Number`](https://en.wikipedia.org/wiki/Number)|
-|![image][ref-q]|[`Quaternion`](https://en.wikipedia.org/wiki/Quaternion)|
-|![image][ref-r]|[`Array`](https://en.wikipedia.org/wiki/Array_data_structure)|
-|![image][ref-s]|[`String`](https://en.wikipedia.org/wiki/String_(computer_science)) class|
-|![image][ref-t]|[`Table`](https://github.com/wiremod/wire/wiki/Expression-2#Table)|
-|![image][ref-xv2]|[`Vector`](https://en.wikipedia.org/wiki/Euclidean_vector) 2D class|
-|![image][ref-v]|[`Vector`](https://en.wikipedia.org/wiki/Euclidean_vector) 3D class|
-|![image][ref-xv4]|[`Vactor`](https://en.wikipedia.org/wiki/4D_vector) 4D class|
-|![image][ref-xrd]|[`Ranger data`](https://github.com/wiremod/wire/wiki/Expression-2#BuiltIn_Ranger) class|
-|![image][ref-xwl]|[`Wire link`](https://github.com/wiremod/wire/wiki/Expression-2#Wirelink) class|
-|![image][ref-xft]|[`Flash tracer`](https://github.com/dvdvideo1234/ControlSystemsE2/wiki/FTracer) class|
-|![image][ref-xsc]|[`State controller`](https://github.com/dvdvideo1234/ControlSystemsE2/wiki/StControl) class|
-|![image][ref-xxx]|[`Void`](https://en.wikipedia.org/wiki/Void_type) data type|
-
 ### API functions list
 For every table, there is a wrapper function that reads the desired data you want:
 
@@ -58,6 +35,7 @@ For every table, there is a wrapper function that reads the desired data you wan
 |![image][ref-e]:trackasmlibMakePiece(![image][ref-v],![image][ref-a],![image][ref-n],![image][ref-s])|![image][ref-e]|Creates new track piece with position angle, mass and skin code by entity|
 |![image][ref-e]:trackasmlibMakePiece(![image][ref-v],![image][ref-a],![image][ref-n],![image][ref-s],![image][ref-n],![image][ref-n],![image][ref-n],![image][ref-n])|![image][ref-e]|Creates new track piece with position angle, mass, skin code, color and alpha as numbers by entity|
 |![image][ref-e]:trackasmlibMakePiece(![image][ref-v],![image][ref-a],![image][ref-n],![image][ref-s],![image][ref-v])|![image][ref-e]|Creates new track piece with position angle, mass, skin code and color as vector alpha is `255` by entity|
+|![image][ref-e]:trackasmlibMakePiece(![image][ref-v],![image][ref-a],![image][ref-n],![image][ref-s],![image][ref-v],![image][ref-n])|![image][ref-e]|Creates new track piece with position angle, mass, skin code and color as vector alpha as number by entity|
 |![image][ref-e]:trackasmlibSnapEntity(![image][ref-v],![image][ref-s],![image][ref-n],![image][ref-n],![image][ref-n],![image][ref-n],![image][ref-v],![image][ref-a])|![image][ref-r]|Returns track entity snap position and angle array by holder model, point `ID`, active radius, flatten, ignore type, position offset and angle offset|
 
 |                          General functions                           | Out | Description |
@@ -76,6 +54,7 @@ For every table, there is a wrapper function that reads the desired data you wan
 |trackasmlibMakePiece(![image][ref-s],![image][ref-v],![image][ref-a],![image][ref-n],![image][ref-s])|![image][ref-e]|Creates new track piece with position angle, mass and skin code by model|
 |trackasmlibMakePiece(![image][ref-s],![image][ref-v],![image][ref-a],![image][ref-n],![image][ref-s],![image][ref-n],![image][ref-n],![image][ref-n],![image][ref-n])|![image][ref-e]|Creates new track piece with position angle, mass, skin code and color and aplha as numbers by model|
 |trackasmlibMakePiece(![image][ref-s],![image][ref-v],![image][ref-a],![image][ref-n],![image][ref-s],![image][ref-v])|![image][ref-e]|Creates new track piece with position angle, mass, skin code and color as vector alpha is `255` by model|
+|trackasmlibMakePiece(![image][ref-s],![image][ref-v],![image][ref-a],![image][ref-n],![image][ref-s],![image][ref-v],![image][ref-n])|![image][ref-e]|Creates new track piece with position angle, mass, skin code and color as vector alpha by as number model|
 |trackasmlibSnapNormal(![image][ref-v],![image][ref-a],![image][ref-s],![image][ref-n],![image][ref-v],![image][ref-a])|![image][ref-r]|Returns track surface snap position and angle array by position, angle, model, point `ID`, position offset and angle offset|
 
 [ref-a]: https://raw.githubusercontent.com/dvdvideo1234/ZeroBraineProjects/master/ExtractWireWiki/types/type-a.png
