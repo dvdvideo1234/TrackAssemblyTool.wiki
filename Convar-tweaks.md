@@ -22,6 +22,9 @@ Here is the list of the maximum value tweaks and settings to control the script:
   trackassembly_enctxmenu - Toggle the context menu on/off in general
   trackassembly_enctxmall - Toggle the context menu on/off for all props
   trackassembly_endsvlock - Toggle the DSV external database file update on/off
+  trackassembly_curvefact - Parametric constant track curving factor
+  trackassembly_curvsmple - Amount of samples between two curve nodes
+  trackassembly_spawnrate - Maximum pieces spawned in every think tick
   trackassembly_bnderrmod - Unreasonable position error handling mode
   trackassembly_maxfruse  - Controls the maximum frequent pieces to be listed
   sbox_maxprops           - The maximum props on the server ( Gmod default control )
