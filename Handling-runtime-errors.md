@@ -11,7 +11,7 @@ First of all, if the error origin is not the TA,
    * Delete the Log program settings located in `trackasmlib_sl*.txt`    ( optional )
    * Delete the whole folder if necessary                                ( optional )
        Remember to back up your personal database!                        ( optional )
- 2. Delete the TA's `*.gma` file from `garrysmod/addons`
+ 2. Delete the TA's source `F:/Games/Steam/steamapps/workshop/content/4000/287012681`
  3. Delete the cache `../GarrysMod/garrysmod/cache`
  4. In the game library, right click on Gmod and select `Properties`
  5. Navigate to `Local Files` and click `Verify integrity of the game cache`
