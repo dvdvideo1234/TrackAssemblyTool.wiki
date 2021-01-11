@@ -28,10 +28,10 @@ installation of TA requires you to have only the `lua` folder inside the [cloned
 
 `╔`TrackAssemblyTool_GIT_master  
 `╠═══`[`data`](https://github.com/dvdvideo1234/TrackAssemblyTool/blob/master/data)  
-`║   ╠═══`[`autosave`](https://github.com/dvdvideo1234/TrackAssemblyTool/blob/master/data/autosave) --> Some helpful scripts and backups  
-`║   ║   ╠═══`[`draw_cam.lua`](https://github.com/dvdvideo1234/TrackAssemblyTool/blob/master/data/autosave/draw_cam.lua) [952B]  
-`║   ║   ╠═══`[`z_autorun_add_pieces.lua`](https://github.com/dvdvideo1234/TrackAssemblyTool/blob/master/data/autosave/z_autorun_add_pieces.lua) [11kB]  
-`║   ║   ╚═══`[`z_autorun_add_test_ron_attachments_model.lua`](https://github.com/dvdvideo1234/TrackAssemblyTool/blob/master/data/autosave/z_autorun_add_test_ron_attachments_model.lua) [3kB]  
+`║   ╠═══`[`autosave`](https://github.com/dvdvideo1234/TrackAssemblyTool/blob/master/data/trackassembly/set) --> Some helpful scripts and backups  
+`║   ║   ╠═══`[`draw_cam.lua`](https://github.com/dvdvideo1234/TrackAssemblyTool/blob/master/data/trackassembly/set/draw_cam.lua) [952B]  
+`║   ║   ╠═══`[`z_autorun_add_pieces.lua`](https://github.com/dvdvideo1234/TrackAssemblyTool/blob/master/data/trackassembly/set/z_autorun_add_pieces.lua) [11kB]  
+`║   ║   ╚═══`[`z_autorun_add_test_ron_attachments_model.lua`](https://github.com/dvdvideo1234/TrackAssemblyTool/blob/master/data/trackassembly/set/z_autorun_add_test_ron_attachments_model.lua) [3kB]  
 `║   ╠═══`[`discontinued`](https://github.com/dvdvideo1234/TrackAssemblyTool/blob/master/data/discontinued)  
 `║   ║   ╠═══`[`owner-discontinued`](https://github.com/dvdvideo1234/TrackAssemblyTool/blob/master/data/discontinued/owner-discontinued) --> List containing models discontinued by addon owners  
 `║   ║   ║   ╠═══`[`Ron's 2ft track pack.txt`](https://github.com/dvdvideo1234/TrackAssemblyTool/blob/master/data/discontinued/owner-discontinued/Ron's%202ft%20track%20pack.txt) [2kB]  
@@ -62,18 +62,18 @@ installation of TA requires you to have only the `lua` folder inside the [cloned
 `║   ║   ╠═══`[`string_stack.h`](https://github.com/dvdvideo1234/TrackAssemblyTool/blob/master/data/peaces_manager/string_stack.h) [4kB]  
 `║   ║   ╠═══`[`struct_entry.h`](https://github.com/dvdvideo1234/TrackAssemblyTool/blob/master/data/peaces_manager/struct_entry.h) [6kB]  
 `║   ║   ╚═══`[`struct_match.h`](https://github.com/dvdvideo1234/TrackAssemblyTool/blob/master/data/peaces_manager/struct_match.h) [5kB]  
-`║   ╠═══`[`pictures`](https://github.com/dvdvideo1234/TrackAssemblyTool/blob/master/data/pictures) --> Repository picture hosting and icons  
-`║   ║   ╠═══`[`BOM.jpg`](https://github.com/dvdvideo1234/TrackAssemblyTool/blob/master/data/pictures/BOM.jpg) [43kB]  
-`║   ║   ╠═══`[`UTF-8.jpg`](https://github.com/dvdvideo1234/TrackAssemblyTool/blob/master/data/pictures/UTF-8.jpg) [208kB]  
-`║   ║   ╠═══`[`dsv_manager.jpg`](https://github.com/dvdvideo1234/TrackAssemblyTool/blob/master/data/pictures/dsv_manager.jpg) [61kB]  
-`║   ║   ╠═══`[`frequent_pieces.jpg`](https://github.com/dvdvideo1234/TrackAssemblyTool/blob/master/data/pictures/frequent_pieces.jpg) [94kB]  
-`║   ║   ╠═══`[`icon.jpg`](https://github.com/dvdvideo1234/TrackAssemblyTool/blob/master/data/pictures/icon.jpg) [167kB]  
-`║   ║   ╠═══`[`pointassist.jpg`](https://github.com/dvdvideo1234/TrackAssemblyTool/blob/master/data/pictures/pointassist.jpg) [141kB]  
-`║   ║   ╠═══`[`rollercoaster_assist.jpg`](https://github.com/dvdvideo1234/TrackAssemblyTool/blob/master/data/pictures/rollercoaster_assist.jpg) [290kB]  
-`║   ║   ╠═══`[`screenshot.jpg`](https://github.com/dvdvideo1234/TrackAssemblyTool/blob/master/data/pictures/screenshot.jpg) [1mB]  
-`║   ║   ╠═══`[`snapadvaiser.jpg`](https://github.com/dvdvideo1234/TrackAssemblyTool/blob/master/data/pictures/snapadvaiser.jpg) [47kB]  
-`║   ║   ╠═══`[`surfsnap.jpg`](https://github.com/dvdvideo1234/TrackAssemblyTool/blob/master/data/pictures/surfsnap.jpg) [328kB]  
-`║   ║   ╚═══`[`track_addon.jpg`](https://github.com/dvdvideo1234/TrackAssemblyTool/blob/master/data/pictures/track_addon.jpg) [71kB]  
+`║   ╠═══`[`pictures`](https://github.com/dvdvideo1234/TrackAssemblyTool/blob/master/data/trackassembly/tools/pictures) --> Repository picture hosting and icons  
+`║   ║   ╠═══`[`BOM.jpg`](https://github.com/dvdvideo1234/TrackAssemblyTool/blob/master/data/trackassembly/tools/pictures/BOM.jpg) [43kB]  
+`║   ║   ╠═══`[`UTF-8.jpg`](https://github.com/dvdvideo1234/TrackAssemblyTool/blob/master/data/trackassembly/tools/pictures/UTF-8.jpg) [208kB]  
+`║   ║   ╠═══`[`dsv_manager.jpg`](https://github.com/dvdvideo1234/TrackAssemblyTool/blob/master/data/trackassembly/tools/pictures/dsv_manager.jpg) [61kB]  
+`║   ║   ╠═══`[`frequent_pieces.jpg`](https://github.com/dvdvideo1234/TrackAssemblyTool/blob/master/data/trackassembly/tools/pictures/frequent_pieces.jpg) [94kB]  
+`║   ║   ╠═══`[`icon.jpg`](https://github.com/dvdvideo1234/TrackAssemblyTool/blob/master/data/trackassembly/tools/pictures/icon.jpg) [167kB]  
+`║   ║   ╠═══`[`pointassist.jpg`](https://github.com/dvdvideo1234/TrackAssemblyTool/blob/master/data/trackassembly/tools/pictures/pointassist.jpg) [141kB]  
+`║   ║   ╠═══`[`rollercoaster_assist.jpg`](https://github.com/dvdvideo1234/TrackAssemblyTool/blob/master/data/trackassembly/tools/pictures/rollercoaster_assist.jpg) [290kB]  
+`║   ║   ╠═══`[`screenshot.jpg`](https://github.com/dvdvideo1234/TrackAssemblyTool/blob/master/data/trackassembly/tools/pictures/screenshot.jpg) [1mB]  
+`║   ║   ╠═══`[`snapadvaiser.jpg`](https://github.com/dvdvideo1234/TrackAssemblyTool/blob/master/data/trackassembly/tools/pictures/snapadvaiser.jpg) [47kB]  
+`║   ║   ╠═══`[`surfsnap.jpg`](https://github.com/dvdvideo1234/TrackAssemblyTool/blob/master/data/trackassembly/tools/pictures/surfsnap.jpg) [328kB]  
+`║   ║   ╚═══`[`track_addon.jpg`](https://github.com/dvdvideo1234/TrackAssemblyTool/blob/master/data/trackassembly/tools/pictures/track_addon.jpg) [71kB]  
 `║   ╠═══`[`todo.txt`](https://github.com/dvdvideo1234/TrackAssemblyTool/blob/master/data/todo.txt) [0B] --> Some ideas that crossed my mind  
 `║   ╠═══`[`trackassembly`](https://github.com/dvdvideo1234/TrackAssemblyTool/blob/master/data/trackassembly)  
 `║   ║   ╠═══`[`dsv`](https://github.com/dvdvideo1234/TrackAssemblyTool/blob/master/data/trackassembly/dsv) --> Database exports backup (DSV)  
@@ -99,9 +99,9 @@ installation of TA requires you to have only the `lua` folder inside the [cloned
 `║   ║   ║   ╠═══`[`sv_TRACKASSEMBLY_ADDITIONS.txt`](https://github.com/dvdvideo1234/TrackAssemblyTool/blob/master/data/trackassembly/exp/sv_TRACKASSEMBLY_ADDITIONS.txt) [952B]  
 `║   ║   ║   ╠═══`[`sv_TRACKASSEMBLY_PHYSPROPERTIES.txt`](https://github.com/dvdvideo1234/TrackAssemblyTool/blob/master/data/trackassembly/exp/sv_TRACKASSEMBLY_PHYSPROPERTIES.txt) [6kB]  
 `║   ║   ║   ╚═══`[`sv_TRACKASSEMBLY_PIECES.txt`](https://github.com/dvdvideo1234/TrackAssemblyTool/blob/master/data/trackassembly/exp/sv_TRACKASSEMBLY_PIECES.txt) [342kB]  
-`║   ║   ╠═══`[`trackasmlib_dsv.txt`](https://github.com/dvdvideo1234/TrackAssemblyTool/blob/master/data/trackassembly/trackasmlib_dsv.txt) [18B] --> Example DSV load list  
+`║   ║   ╠═══`[`trackasmlib_dsv.txt`](https://github.com/dvdvideo1234/TrackAssemblyTool/blob/master/data/trackassembly/set/trackasmlib_dsv.txt) [18B] --> Example DSV load list  
 `║   ║   ╠═══`[`trackasmlib_log.txt`](https://github.com/dvdvideo1234/TrackAssemblyTool/blob/master/data/trackassembly/trackasmlib_log.txt) [46kB] --> Example logs output  
-`║   ║   ╚═══`[`trackasmlib_slskip.txt`](https://github.com/dvdvideo1234/TrackAssemblyTool/blob/master/data/trackassembly/trackasmlib_slskip.txt) [1kB] --> Example log settings skip list  
+`║   ║   ╚═══`[`trackasmlib_slskip.txt`](https://github.com/dvdvideo1234/TrackAssemblyTool/blob/master/data/trackassembly/set/trackasmlib_slskip.txt) [1kB] --> Example log settings skip list  
 `║   ╚═══`[`workshop`](https://github.com/dvdvideo1234/TrackAssemblyTool/blob/master/data/workshop) --> Workshop publish related files  
 `║       ╠═══`[`addon.json`](https://github.com/dvdvideo1234/TrackAssemblyTool/blob/master/data/workshop/addon.json) [315B]  
 `║       ╠═══`[`addon.txt`](https://github.com/dvdvideo1234/TrackAssemblyTool/blob/master/data/workshop/addon.txt) [124B]  

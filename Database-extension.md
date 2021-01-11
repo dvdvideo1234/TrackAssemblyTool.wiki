@@ -63,7 +63,7 @@ Whether it is for PIECES, ADDITIONS, PHYSPROPERTIES, these files will be generat
 the instance prefix also `( cl_*.txt and sv_*.txt )`. **Please provide me the client side file.***
 
 ### How can I make a script which synchronizes the database of my track pack?
-You must add your addon to the auto-load pieces list located in `/data/trackassembly/trackasmlib_dsv.txt`
+You must add your addon to the auto-load pieces list located in `/data/trackassembly/set/trackasmlib_dsv.txt`
 This registers your `*.txt` files for automatic database insertion during tool script initialization.
 To disable an addon from loading its pieces in the database, you can always comment it via a
 hashtag `#` in front of the line definition that you want disabled. The addon registered multiple
@@ -76,8 +76,8 @@ function, which does exactly that. It's always good to have the pieces table use
 If you want to use categories for your custom pieces list, you must use the `ExportCategory` function.
 Every question you may have for creating such script is explained in the example below,
 where you have to call it on auto-run. For example: `your_addon/lua/autorun/your_script.lua`
-[like this](https://github.com/dvdvideo1234/TrackAssemblyTool/blob/master/data/autosave/z_autorun_%5Btrackassembly%5D.txt).
+[like this](https://github.com/dvdvideo1234/TrackAssemblyTool/blob/master/data/trackassembly/set/z_autorun_%5Btrackassembly%5D.txt).
 After you test your script and it does work with TA you can add it to your track pack,
 upload it to the workshop without any hassle as it is `*.lua` file and it will not be rejected.
 *Note: When all your script goes according to the plan you will have this:*
-![AddonScriptAdd](https://raw.githubusercontent.com/dvdvideo1234/TrackAssemblyTool/master/data/pictures/track_addon.jpg)
+![AddonScriptAdd](https://raw.githubusercontent.com/dvdvideo1234/TrackAssemblyTool/master/data/trackassembly/tools/pictures/track_addon.jpg)

@@ -1,5 +1,5 @@
 ### Frequent pieces list access frame `ATTACK2` ( Def: Right mouse button )
-![AddonScriptAdd](https://raw.githubusercontent.com/dvdvideo1234/TrackAssemblyTool/master/data/pictures/frequent_pieces.jpg)
+![AddonScriptAdd][ref-freequent]
 
 This frame is designed, so the user can access the most frequent pieces
 on the server every time they are needed. In multiplayer, many users will
@@ -37,11 +37,11 @@ the list. You can see what each panel element is used for in the list below:
             current line `(10)` the user has clicked on.
 
 ### Extern DSV databases panel `USE + ATTACK2` ( Def: E + Right mouse button )
-![AddonScriptAdd](https://raw.githubusercontent.com/dvdvideo1234/TrackAssemblyTool/master/data/pictures/dsv_manager.jpg)
+![AddonScriptAdd][ref-dsv-mgr]
 
 This frame is designed, so the user can access the external DSV databases list
 on the local machine the game instance is running on. It is a direct representation
-of the [DSV external database list located here](https://github.com/dvdvideo1234/TrackAssemblyTool/blob/master/data/trackassembly/trackasmlib_dsv.txt). The elements are explained below what they do:
+of the [DSV external database list located here][ref-dsv]. The elements are explained below what they do:
   * `(1)`: This is the external [DSV pluggable databases][ref-dsv-dir] tab. It contains all the
            currently available external database information and if they are active or not.
   * `(2)`: This tab is dedicated to the `PIECES` table. It contains all the
@@ -75,28 +75,43 @@ of the [DSV external database list located here](https://github.com/dvdvideo1234
            list state into the file.
 
 ### Physgun snapping feature
-This is used to include the same functionality from an addon called [`Rollercoaster assistant`](https://raw.githubusercontent.com/dvdvideo1234/TrackAssemblyTool/master/data/pictures/rollercoaster_assist.jpg). It was very old and I used to love it, however, the author is nowhere to be found just like the addon itself. That's why I coded my own personal version for the same thing. You can see it in action here: 
+
+This is used to include the same functionality from an addon called
+[`Rollercoaster assistant`][ref-rc-assist]. It was very old and I used to love it, however, the author is
+nowhere to be found just like the addon itself. That's why I coded my own personal version for the same thing.
+You can see it in action here: 
 
 [![](http://img.youtube.com/vi/BxMlZMMGHrs/1.jpg)](http://www.youtube.com/watch?v=BxMlZMMGHrs "")
 [![](http://img.youtube.com/vi/BxMlZMMGHrs/2.jpg)](http://www.youtube.com/watch?v=BxMlZMMGHrs "")
 [![](http://img.youtube.com/vi/BxMlZMMGHrs/3.jpg)](http://www.youtube.com/watch?v=BxMlZMMGHrs "")
 
 ### Ray intersection snapping feature
-When building a track layout, the user cannot place the curve piece precisely to obtain a smooth transition between two snapped pieces. For 45 or 90 degree curves eye-balling the track, is very hard because the user is looking at a projection of a 3D world over a flat 2D screen. This sometimes results in bad depth perception and hard to connect two segments with freezing them in place. That's why a script was made to do just that. You can see it in action here:
+
+When building a track layout, the user cannot place the curve piece precisely to obtain a smooth
+transition between two snapped pieces. For `45` or `90` degree curves eye-balling the track, is very
+hard because the user is looking at a projection of a 3D world over a flat 2D screen. This sometimes
+results in bad depth perception and hard to connect two segments with freezing them in place. That's
+why a script was made to do just that. You can see it in action here:
 
 [![](http://img.youtube.com/vi/1rsDHU79J50/1.jpg)](http://www.youtube.com/watch?v=1rsDHU79J50 "")
 [![](http://img.youtube.com/vi/1rsDHU79J50/2.jpg)](http://www.youtube.com/watch?v=1rsDHU79J50 "")
 [![](http://img.youtube.com/vi/1rsDHU79J50/3.jpg)](http://www.youtube.com/watch?v=1rsDHU79J50 "")
 
 ### Dealing with track pieces additions
-Additions are generally entities that have to be created and attached to the track piece spawned. They are often used as track needles, switching levers and additional scenery. This is not to be mistaken with the [bodygroups](https://developer.valvesoftware.com/wiki/$bodygroup) which are visuals for an entity. A good example for additions database is `Shinji's track pack` and his switchers:
+
+Additions are generally entities that have to be created and attached to the track piece spawned.
+They are often used as track needles, switching levers and additional scenery. This is not to be mistaken
+with the [bodygroups](https://developer.valvesoftware.com/wiki/$bodygroup) which are visuals for an entity.
+A good example for additions database is `Shinji's track pack` and his switchers:
 
 [![](http://img.youtube.com/vi/jKGBUNDMN6A/1.jpg)](http://www.youtube.com/watch?v=jKGBUNDMN6A "")
 [![](http://img.youtube.com/vi/jKGBUNDMN6A/2.jpg)](http://www.youtube.com/watch?v=jKGBUNDMN6A "")
 [![](http://img.youtube.com/vi/jKGBUNDMN6A/3.jpg)](http://www.youtube.com/watch?v=jKGBUNDMN6A "")
 
 ### Button controlled slider panels
-These items are introduced in the tool major update derived from [merge request matrix POA](https://github.com/dvdvideo1234/TrackAssemblyTool/pull/9). Their main purpose is for the user to be able to interact with the slider faster.
+
+These items are introduced in the tool major update derived from [merge request matrix POA][ref-pull-9].
+Their main purpose is for the user to be able to interact with the slider faster.
 This panel also includes a snap increment/decrement, where the angular amount is controlled by the
 convar `trackassembly_incsnpang` and the liner amount is controlled by `trackassembly_incsnplin`
 Here are the dedicated button functionalities and what they do:
@@ -115,32 +130,65 @@ Here are the dedicated button functionalities and what they do:
 [![](http://img.youtube.com/vi/f14tG4MtP50/3.jpg)](http://www.youtube.com/watch?v=f14tG4MtP50 "")
 
 ### Matrix-based interpolation snap and dynamic translations
-The matrix class in Garry's mod gives astonishing functionality related to [translation](https://en.wikipedia.org/wiki/Translation_(geometry)) and [rotation](https://en.wikipedia.org/wiki/Rotation_matrix). They can be represented in this case by a matrix, and so transforming a matrix is done by multiplying the source matrix to the rotation/translation matrix. In this case when snapping the tool solves the [matrix equation for the new basis](https://en.wikipedia.org/wiki/Transformation_matrix) `Spawn * Holder = Trace` where `Spawn`, `Holder` and `Trace` are matrices with dimensions `4x4`. The spawn matrix `Spawn` then becomes equal to `Spawn = Trace * Holder⁻¹`. When the equation is solved by the Gmod Lua API, the translation and rotation can get easily extracted. If you are searching for how to translate the script or anything related to the translations, you better see the [following page](https://github.com/dvdvideo1234/TrackAssemblyTool/wiki/Translations).
+
+The matrix class in Garry's mod gives astonishing functionality related to [translation][ref-translation] and
+[rotation][ref-rotation]. They can be represented in this case by a matrix, and so transforming a matrix
+is done by multiplying the source matrix to the rotation/translation matrix. In this case when snapping the tool solves the
+[matrix equation for the new basis][ref-matrix] `Spawn * Holder = Trace` where `Spawn`, `Holder` and `Trace` are matrices
+with dimensions `4x4`. The spawn matrix `Spawn` then becomes equal to `Spawn = Trace * Holder⁻¹`. When the equation is solved
+by the Gmod Lua API, the translation and rotation can get easily extracted. If you are searching for how to translate the script
+or anything related to the translations, you better see the [following page][ref-langtrans]
 
 [![](http://img.youtube.com/vi/LOcPInCF5FU/1.jpg)](http://www.youtube.com/watch?v=LOcPInCF5FU "")
 [![](http://img.youtube.com/vi/LOcPInCF5FU/2.jpg)](http://www.youtube.com/watch?v=LOcPInCF5FU "")
 [![](http://img.youtube.com/vi/LOcPInCF5FU/3.jpg)](http://www.youtube.com/watch?v=LOcPInCF5FU "")
 
 ### Working mode radial menu selection
+
 The working mode switch drop-down menu is used quite often by the player during the track building process. Every time
-the user must [open the spawn menu](https://wiki.garrysmod.com/page/Opening_The_Spawnmenu) and click on the working mode selection drop-down menu then choosing the working mode he/she needs. The radial menu is designed to be a micro-optimization of that process. By enabling it via a [console variable](https://github.com/dvdvideo1234/TrackAssemblyTool/wiki/Convar-tweaks) `trackassembly_enradmenu`, the payer can press its action key ( Currently [Mouse-3 `MOUSE_MIDDLE`](https://wiki.garrysmod.com/page/Enums/MOUSE) ) and use a radial menu for working mode selection. You can see it in action below:
+the user must [open the spawn menu](https://wiki.garrysmod.com/page/Opening_The_Spawnmenu) and click on the working mode
+selection drop-down menu then choosing the working mode he/she needs. The radial menu is designed to be a micro-optimization
+of that process. By enabling it via a [console variable](https://github.com/dvdvideo1234/TrackAssemblyTool/wiki/Convar-tweaks)
+`trackassembly_enradmenu`, the payer can press its action key ( Currently [Mouse-3 `MOUSE_MIDDLE`](https://wiki.garrysmod.com/page/Enums/MOUSE) )
+and use a radial menu for working mode selection. You can see it in action below:
 
 [![](http://img.youtube.com/vi/fSQF3XCi2Ak/1.jpg)](http://www.youtube.com/watch?v=fSQF3XCi2Ak "")
 [![](http://img.youtube.com/vi/fSQF3XCi2Ak/2.jpg)](http://www.youtube.com/watch?v=fSQF3XCi2Ak "")
 [![](http://img.youtube.com/vi/fSQF3XCi2Ak/3.jpg)](http://www.youtube.com/watch?v=fSQF3XCi2Ak "")
 
 ### Extended physics gun snap ghosting and general adviser
-Sometimes the user cannot predict where exactly the physics gun snapped piece will go at when adjusting the additional position and angle offsets. That's why some kind of extended drawing was needed. The hook `DRAW_PHYSGUN` automatically draws the spawn structure while extracting the position and angle from the table to precisely show where the piece position will go at and what angle will be used when snapping. When the user has enabled the ghosting via `trackassembly_ghostcnt` the hook will draw an additional ghost stack filled with only one single prop client-side to assist the user in the 3D space.
+
+Sometimes the user cannot predict where exactly the physics gun snapped piece will go at when adjusting the
+additional position and angle offsets. That's why some kind of extended drawing was needed. The hook
+`DRAW_PHYSGUN` automatically draws the spawn structure while extracting the position and angle from the
+table to precisely show where the piece position will go at and what angle will be used when snapping.
+When the user has enabled the ghosting via `trackassembly_ghostcnt` the hook will draw an additional ghost
+stack filled with only one single prop client-side to assist the user in the 3D space.
 
 [![](http://img.youtube.com/vi/pl12yIDPm3M/1.jpg)](http://www.youtube.com/watch?v=pl12yIDPm3M "")
 [![](http://img.youtube.com/vi/pl12yIDPm3M/2.jpg)](http://www.youtube.com/watch?v=pl12yIDPm3M "")
 [![](http://img.youtube.com/vi/pl12yIDPm3M/3.jpg)](http://www.youtube.com/watch?v=pl12yIDPm3M "")
 
 ### Context menu for entity direct value export and manipulation
-The bodygroup/skin manipulation feature needed an upgrade, so the context menu was developed. Among this feature, I decided to slip on some others, which are decent to be controlled via the right-click. The option related to the track assembly tool can be located using the name of the tool depending on the current game language. From there the user can pick various options for value exports like the model, bodygroup/skin, mass. It also manipulates physgun-ignore, freeze, gravity and attached constraints. That way the user has additional control over a single track piece.
+
+The bodygroup/skin manipulation feature needed an upgrade, so the context menu was developed. Among this
+feature, I decided to slip on some others, which are decent to be controlled via the right-click. The option
+related to the track assembly tool can be located using the name of the tool depending on the current game
+language. From there the user can pick various options for value exports like the model, bodygroup/skin, mass.
+It also manipulates physgun-ignore, freeze, gravity and attached constraints. That way the user has additional
+control over a single track piece.
 
 [![](http://img.youtube.com/vi/mEEpO3w8BLs/1.jpg)](http://www.youtube.com/watch?v=mEEpO3w8BLs"")
 [![](http://img.youtube.com/vi/mEEpO3w8BLs/2.jpg)](http://www.youtube.com/watch?v=mEEpO3w8BLs"")
 [![](http://img.youtube.com/vi/mEEpO3w8BLs/3.jpg)](http://www.youtube.com/watch?v=mEEpO3w8BLs"")
 
 [ref-dsv-dir]: https://github.com/dvdvideo1234/TrackAssemblyTool/tree/master/data/trackassembly/dsv
+[ref-translation]: https://en.wikipedia.org/wiki/Translation_(geometry)
+[ref-rotation]: https://en.wikipedia.org/wiki/Rotation_matrix
+[ref-matrix]: https://en.wikipedia.org/wiki/Transformation_matrix
+[ref-langtrans]: https://github.com/dvdvideo1234/TrackAssemblyTool/wiki/Translations
+[ref-rc-assist]: https://raw.githubusercontent.com/dvdvideo1234/TrackAssemblyTool/master/data/trackassembly/tools/pictures/rollercoaster_assist.jpg
+[ref-pull-9]: https://github.com/dvdvideo1234/TrackAssemblyTool/pull/9
+[ref-dsv]: https://github.com/dvdvideo1234/TrackAssemblyTool/blob/master/data/trackassembly/set/trackasmlib_dsv.txt
+[ref-dsv-mgr]: https://raw.githubusercontent.com/dvdvideo1234/TrackAssemblyTool/master/data/trackassembly/tools/pictures/dsv_manager.jpg
+[ref-freequent]: https://raw.githubusercontent.com/dvdvideo1234/TrackAssemblyTool/master/data/trackassembly/tools/pictures/frequent_pieces.jpg

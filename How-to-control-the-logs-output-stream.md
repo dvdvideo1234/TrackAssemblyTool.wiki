@@ -21,29 +21,29 @@ This is done using the console variables below:
    ***Note: When you enable the file stream, it tells the logging feature how many message lines to
    output before the log file gets deleted when applying the length control.***
  * `trackassembly_logfile` This controls whenever the log stream should be printed in
-  the console when `0` is written or the stream should go to [`data/trackassembly/trackasmlib_log.txt`](https://github.com/dvdvideo1234/TrackAssemblyTool/blob/master/data/trackassembly/trackasmlib_log.txt)
+  the console when `0` is written or the stream should go to [`data/trackassembly/trackasmlib_log.txt`][ref-format-log]
   when `1` is written. The value is converted to boolean and cached automatically.
 
 ### How to enable the logging stream *for debug purposes*?
  1. Open the console using the `` ` `` under the `ECS` key.
  2. Paste `trackassembly_logsmax 10000` and hit enter to set the maximin log lines in the file
- 3. Paste `trackassembly_logfile 1` and hit enter to enable [this log file](https://github.com/dvdvideo1234/TrackAssemblyTool/blob/master/data/trackassembly/trackasmlib_log.txt) to stream into.
+ 3. Paste `trackassembly_logfile 1` and hit enter to enable [this log file][ref-format-log] to stream into.
  4. Paste `trackassembly_devmode 1` and hit enter to enable the developer mode
  6. On the server in-game hit `RELOAD` on the world ( def. `R` )
- 7. On the client in-game while you are in the menu, click the [`Reset Offset Variables`](https://raw.githubusercontent.com/dvdvideo1234/TrackAssemblyTool/master/data/pictures/screenshot.jpg) button
+ 7. On the client in-game while you are in the menu, click the [`Reset Offset Variables`][ref-screenshot] button
  8. Paste `trackassembly_devmode 0` and hit enter to disable the developer mode
 
 ### How to disable the logging stream *for faster execution*?
  1. Open the console using the `` ` `` under the `ECS` key.
  2. Paste `trackassembly_logsmax 0` and hit enter to set the maximin log lines in the file
- 3. Paste `trackassembly_logfile 0` and hit enter to disable [this log file](https://github.com/dvdvideo1234/TrackAssemblyTool/blob/master/data/trackassembly/trackasmlib_log.txt) to stream into.
+ 3. Paste `trackassembly_logfile 0` and hit enter to disable [this log file][ref-format-log] to stream into.
  4. Paste `trackassembly_devmode 1` and hit enter to enable the developer mode
  6. On the server in-game hit `RELOAD` on the world ( def. `R` )
- 7. On the client in-game while you are in the menu, click the [`Reset Offset Variables`](https://raw.githubusercontent.com/dvdvideo1234/TrackAssemblyTool/master/data/pictures/screenshot.jpg) button
+ 7. On the client in-game while you are in the menu, click the [`Reset Offset Variables`][ref-res-var] button
  8. Paste `trackassembly_devmode 0` and hit enter to disable the developer mode
 
 ### What will the log stream show when it is enabled?
-It will just print a bunch of log messages in [the following format](https://github.com/dvdvideo1234/TrackAssemblyTool/blob/master/data/trackassembly/trackasmlib_log.txt):  
+It will just print a bunch of log messages in [the following format][ref-format-log]:  
 `<ID> [<date> <time>] <message_instance> > <tool_name> [<database_mode>] <function_name>: <message>`
 
 ### Is there any feature which can be used to control which log messages can show up and which will not?
@@ -58,4 +58,9 @@ There are the types of logging settings, where the file `<suffix>` matches it wi
                                    in this list (a.k.a only ones whitelisted)
                                    This is good when you want to see only one single thing
 
-These are [mine](https://github.com/dvdvideo1234/TrackAssemblyTool/blob/master/data/trackassembly/trackasmlib_slskip.txt) if you want to take a look at how to create one.
+These are [mine][ref-mine] if you want to take a look at how to create one.
+
+[ref-mine]: https://github.com/dvdvideo1234/TrackAssemblyTool/blob/master/data/trackassembly/set/trackasmlib_slskip.txt
+[ref-format-log]: https://github.com/dvdvideo1234/TrackAssemblyTool/blob/master/data/trackassembly/trackasmlib_log.txt
+[ref-res-var]: https://raw.githubusercontent.com/dvdvideo1234/TrackAssemblyTool/master/data/trackassembly/tools/pictures/screenshot.jpg
+[ref-screenshot]: https://raw.githubusercontent.com/dvdvideo1234/TrackAssemblyTool/master/data/trackassembly/tools/pictures/screenshot.jpg
