@@ -30,7 +30,7 @@ This is done using the console variables below:
  3. Paste `trackassembly_logfile 1` and hit enter to enable [this log file][ref-format-log] to stream into.
  4. Paste `trackassembly_devmode 1` and hit enter to enable the developer mode
  6. On the server in-game hit `RELOAD` on the world ( def. `R` )
- 7. On the client in-game while you are in the menu, click the [`Reset Offset Variables`][ref-screenshot] button
+ 7. On the client in-game while you are in the menu, click the `Reset Variables` in the tool panel button
  8. Paste `trackassembly_devmode 0` and hit enter to disable the developer mode
 
 ### How to disable the logging stream *for faster execution*?
