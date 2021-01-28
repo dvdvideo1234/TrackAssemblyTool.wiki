@@ -134,7 +134,7 @@ installation of TA requires you to have only the `lua` folder inside the [cloned
 `║   ║   ║   ╠═══`[`ja.lua`][ref-106-ja.lua] [9kB]  
 `║   ║   ║   ╚═══`[`ru.lua`][ref-107-ru.lua] [2kB]  
 `║   ║   ╚═══`[`trackasmlib.lua`][ref-108-trackasmlib.lua] [243kB]  
-`║   ╚═══`[`weapons`][ref-109-weapons] --> Contains all the dedicated [MASK](https://wiki.garrysmod.com/page/Enums/MASK) tool objects information [MASK](https://wiki.garrysmod.com/page/Enums/MASK)  
+`║   ╚═══`[`weapons`][ref-109-weapons] --> Contains all the dedicated tool objects information  
 `║       ╚═══`[`gmod_tool`][ref-110-gmod%5Ftool]  
 `║           ╚═══`[`stools`][ref-111-stools]  
 `║               ╚═══`[`trackassembly.lua`][ref-112-trackassembly.lua] [36kB]  
