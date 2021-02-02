@@ -47,10 +47,10 @@ It will just print a bunch of log messages in [the following format][ref-format-
 `<ID> [<date> <time>] <message_instance> > <tool_name> [<database_mode>] <function_name>: <message>`
 
 ### Is there any feature which can be used to control which log messages can show up and which will not?
-You can easily do that by creating settings for the logs. These are nothing more than
-text files, where contents are matched to the logs you want to skip. The path that you
-must create these files in is located here: [`data/trackassembly/set`][ref-set]`/trackasmlib_sl<suffix>.txt`
-There are the types of logging settings, where the file `<suffix>` matches it with down casing:
+You can easily do that by creating settings for the logs. These are nothing more than  
+text files, where contents are matched to the logs you want to skip. The path that you  
+must create these files in is located here: [`data/trackassembly/set`][ref-set]`/trackasmlib_sl<suffix>.txt`  
+There are the types of logging settings, where the file `<suffix>` matches it with down casing:  
   * `skip` (`trackasmlib_slskip.txt`): If a log message is found persisting in this list,
                                    it won't show in the output (a.k.a blacklisted).
                                    This is good when a function is called many times and floods
