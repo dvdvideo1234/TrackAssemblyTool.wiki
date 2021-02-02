@@ -182,6 +182,44 @@ control over a single track piece.
 [![](http://img.youtube.com/vi/mEEpO3w8BLs/2.jpg)](http://www.youtube.com/watch?v=mEEpO3w8BLs"")
 [![](http://img.youtube.com/vi/mEEpO3w8BLs/3.jpg)](http://www.youtube.com/watch?v=mEEpO3w8BLs"")
 
+### Server-based tasks for spawning/snapping
+
+There was a huge problem when TA was attempting to stack many pieces in a single frame. This needed to be
+changed somehow to reduce the server lagging with `Connection problem 4000`. The server had to stall for a
+bit until the stacking is completed so the players could not move or do anything until the process is
+finished. That's how this update was born which basically adds a TA complained tasks inside a queue list.
+This list is later looped by the server to see are there any tasks to be done and does them. When a player
+has already submitter a queue task, he must wait for the server to do all the player requests that came
+before him and cannot start another task as the items are registered per player so it will return that
+the server is busy because it is currently about to process his request. Every server-based task has
+dedicated data place, player and arguments.
+
+### Curved track generation
+
+This was a major tool update derived from pull request [`#23`][ref-pull-23]. Its major goal was to update TA,
+so the user could do things with TA that he/she couldn't be able to do before. By using the curving option,
+the user can create a server-based task that generates a curve passing trough a bunch of control points.
+This curve is later fitted with straight segments of the model which are automatically fitted along it.
+
+### Flip over normal position and angle
+
+This was a major tool update derived from pull request [`#23`][ref-pull-23]. It was dedicated to
+flipping over ( mirroring ) a bunch of tracks across given position and normal vector.
+If you have a track that is the same in some direction you can just mirror it by right-clicking
+its pieces and left-clicking on the origin you pick.
+
+### Tool dedicated con-var menu
+
+This was a major tool update derived from pull request [`#23`][ref-pull-23]. I know it was crappy
+to use the console and it is more convenient to use an actual menu to setup stuff so I made the
+exact thing. The menu is divided to `user` and `admin` dedicated sections. First ones are just user
+preferences and the second ones only the server admins can manipulate.
+
+[![](https://img.youtube.com/vi/3Ws6Jh3JUew/1.jpg)](http://www.youtube.com/watch?v=3Ws6Jh3JUew "")
+[![](https://img.youtube.com/vi/3Ws6Jh3JUew/2.jpg)](http://www.youtube.com/watch?v=3Ws6Jh3JUew "")
+[![](https://img.youtube.com/vi/3Ws6Jh3JUew/3.jpg)](http://www.youtube.com/watch?v=3Ws6Jh3JUew "")
+
+[ref-pull-23]: https://github.com/dvdvideo1234/TrackAssemblyTool/pull/23
 [ref-dsv-dir]: https://github.com/dvdvideo1234/TrackAssemblyTool/tree/master/data/trackassembly/dsv
 [ref-translation]: https://en.wikipedia.org/wiki/Translation_(geometry)
 [ref-rotation]: https://en.wikipedia.org/wiki/Rotation_matrix
