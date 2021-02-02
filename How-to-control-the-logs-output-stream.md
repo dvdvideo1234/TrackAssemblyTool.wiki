@@ -19,14 +19,14 @@ This is done using the console variables below:
    on every log call. The value is incremented after every message displayed. A proper value for this
  log control variable is `10000` to `30000`, keeping the stream in a reasonable length.  
    ***Note: When you enable the file stream, it tells the logging feature how many message lines to
-   output before the log file gets deleted by applying the length control keeping it in reasonable length.***
+   output before the log file gets deleted by applying the length control keeping it in reasonable size.***
  * `trackassembly_logfile` This controls whenever the log stream should be printed in
   the console when `0` is written or the stream should go to [`data/trackassembly/trackasmlib_log.txt`][ref-format-log]
   when `1` is written. The value is converted to boolean and cached automatically.
 
 ### How to enable the logging stream *for debug purposes*?
  1. Open the console using the `` ` `` under the `ECS` key.
- 2. Paste `trackassembly_logsmax 10000` and hit enter to set the maximin log lines in the file
+ 2. Paste `trackassembly_logsmax 10000` and hit enter to set the maximum log lines in the file
  3. Paste `trackassembly_logfile 1` and hit enter to enable [this log file][ref-format-log] to stream into.
  4. Paste `trackassembly_devmode 1` and hit enter to enable the developer mode
  6. On the server in-game hit `RELOAD` on the world ( def. `R` )
@@ -35,7 +35,7 @@ This is done using the console variables below:
 
 ### How to disable the logging stream *for faster execution*?
  1. Open the console using the `` ` `` under the `ECS` key.
- 2. Paste `trackassembly_logsmax 0` and hit enter to set the maximin log lines in the file
+ 2. Paste `trackassembly_logsmax 0` and hit enter to set the maximum log lines in the file
  3. Paste `trackassembly_logfile 0` and hit enter to disable [this log file][ref-format-log] to stream into.
  4. Paste `trackassembly_devmode 1` and hit enter to enable the developer mode
  6. On the server in-game hit `RELOAD` on the world ( def. `R` )
