@@ -201,12 +201,20 @@ so the user could do things with TA that he/she couldn't be able to do before. B
 the user can create a server-based task that generates a curve passing trough a bunch of control points.
 This curve is later fitted with straight segments of the model which are automatically fitted along it.
 
+[![](https://img.youtube.com/vi/3Ws6Jh3JUew/1.jpg)](https://youtu.be/3Ws6Jh3JUew?t=201 "")
+[![](https://img.youtube.com/vi/3Ws6Jh3JUew/2.jpg)](https://youtu.be/3Ws6Jh3JUew?t=201 "")
+[![](https://img.youtube.com/vi/3Ws6Jh3JUew/3.jpg)](https://youtu.be/3Ws6Jh3JUew?t=201 "")
+
 ### Flip over normal position and angle
 
 This was a major tool update derived from pull request [`#23`][ref-pull-23]. It was dedicated to
 flipping over ( mirroring ) a bunch of tracks across given position and normal vector.
 If you have a track that is the same in some direction you can just mirror it by right-clicking
 its pieces and left-clicking on the origin you pick.
+
+[![](https://img.youtube.com/vi/3Ws6Jh3JUew/1.jpg)](https://youtu.be/3Ws6Jh3JUew?t=1210 "")
+[![](https://img.youtube.com/vi/3Ws6Jh3JUew/2.jpg)](https://youtu.be/3Ws6Jh3JUew?t=1210 "")
+[![](https://img.youtube.com/vi/3Ws6Jh3JUew/3.jpg)](https://youtu.be/3Ws6Jh3JUew?t=1210 "")
 
 ### Tool dedicated con-var menu
 
@@ -215,9 +223,9 @@ to use the console and it is more convenient to use an actual menu to setup stuf
 exact thing. The menu is divided to `user` and `admin` dedicated sections. First ones are just user
 preferences and the second ones only the server admins can manipulate.
 
-[![](https://img.youtube.com/vi/3Ws6Jh3JUew/1.jpg)](http://www.youtube.com/watch?v=3Ws6Jh3JUew "")
-[![](https://img.youtube.com/vi/3Ws6Jh3JUew/2.jpg)](http://www.youtube.com/watch?v=3Ws6Jh3JUew "")
-[![](https://img.youtube.com/vi/3Ws6Jh3JUew/3.jpg)](http://www.youtube.com/watch?v=3Ws6Jh3JUew "")
+[![](https://img.youtube.com/vi/3Ws6Jh3JUew/1.jpg)](https://youtu.be/3Ws6Jh3JUew?t=2023 "")
+[![](https://img.youtube.com/vi/3Ws6Jh3JUew/2.jpg)](https://youtu.be/3Ws6Jh3JUew?t=2023 "")
+[![](https://img.youtube.com/vi/3Ws6Jh3JUew/3.jpg)](https://youtu.be/3Ws6Jh3JUew?t=2023 "")
 
 [ref-pull-23]: https://github.com/dvdvideo1234/TrackAssemblyTool/pull/23
 [ref-dsv-dir]: https://github.com/dvdvideo1234/TrackAssemblyTool/tree/master/data/trackassembly/dsv
