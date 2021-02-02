@@ -49,7 +49,7 @@ It will just print a bunch of log messages in [the following format][ref-format-
 ### Is there any feature which can be used to control which log messages can show up and which will not?
 You can easily do that by creating settings for the logs. These are nothing more than
 text files, where contents are matched to the logs you want to skip. The path that you
-must create these files in is located here: `data/trackassembly/set/trackasmlib_sl<suffix>.txt`
+must create these files in is located here: [`data/trackassembly/set`][ref-set]`/trackasmlib_sl<suffix>.txt`
 There are the types of logging settings, where the file `<suffix>` matches it with down casing:
   * `skip` (`trackasmlib_slskip.txt`): If a log message is found persisting in this list,
                                    it won't show in the output (a.k.a blacklisted).
@@ -60,6 +60,7 @@ There are the types of logging settings, where the file `<suffix>` matches it wi
 
 These are [mine][ref-mine] if you want to take a look at how to create one.
 
+[ref-set]: https://github.com/dvdvideo1234/TrackAssemblyTool/tree/master/data/trackassembly/set
 [ref-mine]: https://github.com/dvdvideo1234/TrackAssemblyTool/blob/master/data/trackassembly/set/trackasmlib_slskip.txt
 [ref-format-log]: https://github.com/dvdvideo1234/TrackAssemblyTool/blob/master/data/trackassembly/trackasmlib_log.txt
 [ref-res-var]: https://raw.githubusercontent.com/dvdvideo1234/TrackAssemblyTool/master/data/trackassembly/tools/pictures/screenshot.jpg
