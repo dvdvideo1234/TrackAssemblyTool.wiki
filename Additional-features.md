@@ -116,11 +116,11 @@ This panel also includes a snap increment/decrement, where the angular amount is
 convar `trackassembly_incsnpang` and the liner amount is controlled by `trackassembly_incsnplin`
 Here are the dedicated button functionalities and what they do:
 ```
-+     : Performs a snap-incremental adjustment to the slider
--     : Performs a snap-decremental adjustment to the slider
++     : Performs a snap-increment adjustment on the slider
+-     : Performs a snap-decrement adjustment on the slider
 +/-   : Reverses the sign of the slider if its value is different than zero
-@90   : Snaps the sider to 90 degrees magnitude. Zero snaps to positive
-@180  : Snaps the sider to 180 degrees magnitude. Zero snaps to positive
+@90   : Snaps the slider to 90 degrees magnitude. Zero snaps to positive
+@180  : Snaps the slider to 180 degrees magnitude. Zero snaps to positive
 @M    : Stores the slider into the user clipboard
 @0    : Resets the only the chosen slider amount and does not touch others
 ```
