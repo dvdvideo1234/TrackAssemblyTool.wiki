@@ -27,12 +27,12 @@ Here is the list of the maximum value tweaks and settings to control the script:
   trackassembly_spawnrate - Maximum pieces spawned in every think tick
   trackassembly_bnderrmod - Unreasonable position error handling mode
   trackassembly_maxfruse  - Controls the maximum frequent pieces to be listed
-  sbox_maxprops           - The maximum props on the server ( Gmod default control )
-  sbox_maxasmtracks       - A variable for the maximum things spawned via TA
   trackassembly_incsnpang - Controls the button-sliders angular amount adjustment
   trackassembly_incsnplin - Controls the button-sliders linear amount adjustment
   trackassembly_crvturnlm - Controls the track segment turning limit when curving
   trackassembly_crvleanlm - Controls the track segment leaning limit when curving
+  sbox_maxprops           - The maximum props on the server ( Gmod default control )
+  sbox_maxasmtracks       - A variable for the maximum things spawned via TA
 ```
 You can trigger these limits independently from one another. For example:
   * Value `maxprops` is `50` and `maxasmtracks` is `30` will trigger maxasmtracks
