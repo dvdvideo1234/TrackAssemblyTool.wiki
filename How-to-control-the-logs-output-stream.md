@@ -22,15 +22,16 @@ This is done using the console variables below:
    output before the log file gets deleted by applying the length control keeping it in reasonable size.***
  * `trackassembly_logfile` This controls whenever the log stream should be printed in
   the console when `0` is written or the stream should go to [`data/trackassembly/trackasmlib_log.txt`][ref-format-log]
-  when `1` is written. The value is converted to boolean and cached automatically.
+  when `1` is written. The value is converted to boolean and cached automatically.  
+***Note: You can also control these values from the utilities admin panel.
 
 ### How to enable the logging stream *for debug purposes*?
  1. Open the console using the `` ` `` under the `ECS` key.
  2. Paste `trackassembly_logsmax 10000` and hit enter to set the maximum log lines in the file
  3. Paste `trackassembly_logfile 1` and hit enter to enable [this log file][ref-format-log] to stream into.
  4. Paste `trackassembly_devmode 1` and hit enter to enable the developer mode
- 6. On the server in-game hit `RELOAD` on the world ( def. `R` )
- 7. On the client in-game while you are in the menu, click the `Reset Variables` in the tool panel button
+ 6. On the server in-game hit `RELOAD` on the world ( def. `R` ) for multiplayer or the memory settings button in utilities
+ 7. On the client in-game while you are in the menu, click the memory settings button in utilities administrator menu
  8. Paste `trackassembly_devmode 0` and hit enter to disable the developer mode
 
 ### How to disable the logging stream *for faster execution*?
@@ -38,8 +39,8 @@ This is done using the console variables below:
  2. Paste `trackassembly_logsmax 0` and hit enter to set the maximum log lines in the file
  3. Paste `trackassembly_logfile 0` and hit enter to disable [this log file][ref-format-log] to stream into.
  4. Paste `trackassembly_devmode 1` and hit enter to enable the developer mode
- 6. On the server in-game hit `RELOAD` on the world ( def. `R` )
- 7. On the client in-game while you are in the menu, click the `Reset Variables` button
+ 6. On the server in-game hit `RELOAD` on the world ( def. `R` ) for multiplayer or the memory settings button in utilities
+ 7. On the client in-game while you are in the menu, click the memory settings button in utilities administrator menu
  8. Paste `trackassembly_devmode 0` and hit enter to disable the developer mode
 
 ### What will the log stream show when it is enabled?
