@@ -14,7 +14,7 @@ or without logs enabled.
 so make sure you disable the feature if you do not need to check or debug something out.***
 
 ### Which are the variables controlling the logging stream?
-***Note: You can also control these values from the utilities admin panel.***
+***Note: You can also control these values from the utilities admin panel.***  
 This is done using the console variables below:
  * `trackassembly_logsmax` This contains the maximum value of the message counter updated
    on every log call. The value is incremented after every message displayed. A proper value for this
