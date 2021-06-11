@@ -10,8 +10,7 @@ or [file](https://en.wikipedia.org/wiki/Log_file) ), displaying the program
 current status. It must not affect the logical execution path of the program
 or data flow. This means your tracks will be connected the same way with
 or without logs enabled.  
-***Note: Logging stream will impact the tool performance,
-so make sure you disable the feature if you do not need to check or debug something out.***
+***Note: Logging stream will impact the tool performance, so make sure you disable the feature if you do not need to check or debug something out. Only the admin will have access to enable or disable the logging steam control***
 
 ### Which are the variables controlling the logging stream?
 ***Note: You can also control these values from the utilities admin panel.***  
