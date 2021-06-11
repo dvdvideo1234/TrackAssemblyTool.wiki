@@ -227,6 +227,11 @@ preferences and the second ones only the server admins can manipulate.
 [![](https://img.youtube.com/vi/3Ws6Jh3JUew/2.jpg)](https://youtu.be/3Ws6Jh3JUew?t=2023 "")
 [![](https://img.youtube.com/vi/3Ws6Jh3JUew/3.jpg)](https://youtu.be/3Ws6Jh3JUew?t=2023 "")
 
+### Bezier curving for smooth transition turns
+
+This feature is derived from commit #c84399661a4b500a58e49a36a5e7b7c7058c678f
+
+
 [ref-pull-23]: https://github.com/dvdvideo1234/TrackAssemblyTool/pull/23
 [ref-dsv-dir]: https://github.com/dvdvideo1234/TrackAssemblyTool/tree/master/data/trackassembly/dsv
 [ref-translation]: https://en.wikipedia.org/wiki/Translation_(geometry)
