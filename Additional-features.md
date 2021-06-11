@@ -229,9 +229,17 @@ preferences and the second ones only the server admins can manipulate.
 
 ### Bezier curving for smooth transition turns
 
-This feature is derived from commit #c84399661a4b500a58e49a36a5e7b7c7058c678f
+This feature is derived from [the following commit][ref-bezier-com]. This adds [Brazier][ref-bezier] curving to
+produce smoother turns when cornering. The curve will use the control points as weighted stretch
+marks when it generates the track so your trains can enter and exit the curve more smoothly than
+the regular quarter-circled arc that most of the track packs use nowadays.
 
+[![](https://img.youtube.com/vi/_qcol4_-_ZQ/1.jpg)](https://youtu.be/_qcol4_-_ZQ "")
+[![](https://img.youtube.com/vi/_qcol4_-_ZQ/2.jpg)](https://youtu.be/_qcol4_-_ZQ "")
+[![](https://img.youtube.com/vi/_qcol4_-_ZQ/3.jpg)](https://youtu.be/_qcol4_-_ZQ "")
 
+[ref-bezier]: https://en.wikipedia.org/wiki/B%C3%A9zier_curve
+[ref-bezier-com]: https://github.com/dvdvideo1234/TrackAssemblyTool/commit/c84399661a4b500a58e49a36a5e7b7c7058c678f
 [ref-pull-23]: https://github.com/dvdvideo1234/TrackAssemblyTool/pull/23
 [ref-dsv-dir]: https://github.com/dvdvideo1234/TrackAssemblyTool/tree/master/data/trackassembly/dsv
 [ref-translation]: https://en.wikipedia.org/wiki/Translation_(geometry)
