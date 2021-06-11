@@ -14,6 +14,7 @@ or without logs enabled.
 so make sure you disable the feature if you do not need to check or debug something out.***
 
 ### Which are the variables controlling the logging stream?
+***Note: You can also control these values from the utilities admin panel.***
 This is done using the console variables below:
  * `trackassembly_logsmax` This contains the maximum value of the message counter updated
    on every log call. The value is incremented after every message displayed. A proper value for this
@@ -22,8 +23,7 @@ This is done using the console variables below:
    output before the log file gets deleted by applying the length control keeping it in reasonable size.***
  * `trackassembly_logfile` This controls whenever the log stream should be printed in
   the console when `0` is written or the stream should go to [`data/trackassembly/trackasmlib_log.txt`][ref-format-log]
-  when `1` is written. The value is converted to boolean and cached automatically.  
-***Note: You can also control these values from the utilities admin panel.***
+  when `1` is written. The value is converted to boolean and cached automatically.
 
 ### How to enable the logging stream *for debug purposes*?
  1. Open the console using the `` ` `` under the `ECS` key.
