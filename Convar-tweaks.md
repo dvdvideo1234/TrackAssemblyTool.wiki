@@ -27,6 +27,7 @@ Here is the list of the maximum value tweaks and settings to control the script:
   trackassembly_spawnrate - Maximum pieces spawned in every think tick
   trackassembly_bnderrmod - Unreasonable position error handling mode
   trackassembly_maxfruse  - Controls the maximum frequent pieces to be listed
+  trackassembly_dtmessage - Controls the time interval for server addressed messages
   trackassembly_incsnpang - Controls the button-sliders angular amount adjustment
   trackassembly_incsnplin - Controls the button-sliders linear amount adjustment
   trackassembly_crvturnlm - Controls the track segment turning limit when curving
