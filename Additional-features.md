@@ -3,7 +3,7 @@
 
 This frame is designed, so the user can access the most frequent pieces
 on the server every time they are needed. In multiplayer, many users will
-populate this list rather than only one user in a singleplayer game. Sorting the list
+populate this list rather than only one user in a single player game. Sorting the list
 can be performed by clicking the top of the column where the name is displayed. You can copy
 any value in this list with the exception of the model, which is copied by selecting a line from
 the list. You can see what each panel element is used for in the list below:
@@ -36,13 +36,13 @@ the list. You can see what each panel element is used for in the list below:
   * `(11)`: This displays the currently selected model from the cache for the
             current line `(10)` the user has clicked on.
 
-### Extern DSV databases panel `USE + ATTACK2` ( Def: E + Right mouse button )
+### External DSV databases panel `USE + ATTACK2` ( Def: E + Right mouse button )
 ![AddonScriptAdd][ref-dsv-mgr]
 
 This frame is designed, so the user can access the external DSV databases list
 on the local machine the game instance is running on. It is a direct representation
 of the [DSV external database list located here][ref-dsv]. The elements are explained below what they do:
-  * `(1)`: This is the external [DSV pluggable databases][ref-dsv-dir] tab. It contains all the
+  * `(1)`: This is the external [DSV plugable databases][ref-dsv-dir] tab. It contains all the
            currently available external database information and if they are active or not.
   * `(2)`: This tab is dedicated to the `PIECES` table. It contains all the
            configuration buttons linked to the unique prefixes in `(1)`.
