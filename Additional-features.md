@@ -122,7 +122,7 @@ Here are the dedicated button functionalities and what they do:
 @90   : Snaps the slider to 90 degrees magnitude. Zero snaps to positive
 @180  : Snaps the slider to 180 degrees magnitude. Zero snaps to positive
 @M    : Stores the slider into the user clipboard
-@0    : Resets the only the chosen slider amount and does not touch others
+@0    : Resets the chosen slider amount and does not touch others
 ```
 
 [![](http://img.youtube.com/vi/f14tG4MtP50/1.jpg)](http://www.youtube.com/watch?v=f14tG4MtP50 "")
