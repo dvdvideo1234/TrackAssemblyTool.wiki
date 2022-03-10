@@ -16,7 +16,7 @@ First of all, if the error origin is not the TA,
  4. In the game library, right click on Gmod and select `Properties`
  5. Navigate to `Local Files` and click `Verify integrity of the game cache`
  6. Enter Gmod and while in-game open the console and paste `trackassembly_exportdb 0` ( without the quotes )
- 7. Done! It all should work now. If not, proceed as below ( 8 - 14 )
+ 7. Done! It all should work now. Restart the game! **Not the map!**. If not, proceed as below ( 8 - 14 )
  8. Enable the logs as [described here](https://github.com/dvdvideo1234/TrackAssemblyTool/wiki/How-to-control-the-logs-output-stream). Remember to disable the logs when you are done.
  9. Now the hardest part[.](https://mondomedia.com/embed/Vpbbbc) While in-game do some stuff and make it crash again.
 10. Navigate to [`..Steam/steamapps/common/GarrysMod/garrysmod/data/trackassembly/trackasmlib_log.txt`](https://github.com/dvdvideo1234/TrackAssemblyTool/blob/master/data/trackassembly/trackasmlib_log.txt)
