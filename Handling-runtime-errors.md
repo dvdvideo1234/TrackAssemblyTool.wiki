@@ -4,13 +4,13 @@ First of all, if the error origin is not the TA,
  If the error is related to the TA then:
  1. Delete the external configurations in `..common/GarrysMod/garrysmod/data/trackassembly`
    * Delete database ( if any ) located in `dsv/*.txt`.
-       Remember to back up your personal database if any !                 ( optional )
+       Remember to back up your personal database if any ! `( optional )`
    * Delete the DSV auto-load list located in `trackasmlib_dsv.txt`
-       Remember to back up your personal database if any !                 ( optional )
-   * Delete the Lua exports ( if any ) located in `ins/*.txt`            ( optional )
-   * Delete the Log program settings located in `set/trackasmlib_sl*.txt`    ( optional )
-   * Delete the whole folder if necessary                                ( optional )
-       Remember to back up your personal database!                        ( optional )
+       Remember to back up your personal database if any ! `( optional )`
+   * Delete the Lua exports ( if any ) located in `ins/*.txt` `( optional )`
+   * Delete the Log program settings located in `set/trackasmlib_sl*.txt` `( optional )`
+   * Delete the whole folder if necessary `( optional )`
+       Remember to back up your personal database! `( optional )`
  2. Delete the TA's source `F:/Games/Steam/steamapps/workshop/content/4000/287012681`
  3. Delete the cache `../GarrysMod/garrysmod/cache`
  4. In the game library, right click on Gmod and select `Properties`
