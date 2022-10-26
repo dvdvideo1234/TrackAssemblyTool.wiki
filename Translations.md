@@ -1,8 +1,7 @@
 ### May I become a volunteer to translate the script to my native language and how can I use translations?
 
 Yes you may, though always make sure to use the abbreviation for the language codes provided
-[here ( Column "ISO 639-1" )](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes)
-If you want to translate it into [Bulgarian](https://en.wikipedia.org/wiki/Bulgarian_language)
+[here ( Column "ISO 639-1" )][ref-lang-code]. If you want to translate it into [Bulgarian][ref-native]
 for example ( my [native](https://en.wikipedia.org/wiki/First_language) ) you must create a
 dedicated translation [Lua file here][ref-lang-dir], that corresponds to the code of your native
 language ( ex. [bg.lua][ref-bg] ). You must populate that file with a function returning your
@@ -47,3 +46,6 @@ Now, change the language used by the game ( cvar `gmod_language` ) to your nativ
 [ref-tab]: https://en.wikipedia.org/wiki/Tab_key
 [ref-newline]: https://en.wikipedia.org/wiki/Newline
 [ref-npp]: https://notepad-plus-plus.org/
+[ref-lang-code]: https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes
+[ref-native]: https://en.wikipedia.org/wiki/Bulgarian_language
+
