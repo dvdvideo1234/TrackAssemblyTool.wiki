@@ -1,4 +1,4 @@
-### Frequent pieces list access frame `ATTACK2` ( Def: Right mouse button )
+### Frequent pieces list access frame `ATTACK2` ( Def: Hit world. Right mouse button )
 ![AddonScriptAdd][ref-freequent]
 
 This frame is designed, so the user can access the most frequent pieces
