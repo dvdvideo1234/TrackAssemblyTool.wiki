@@ -1,20 +1,21 @@
 ### May I become a volunteer to translate the script to my native language and how can I use translations?
 
 Yes you may, though always make sure to use the abbreviation for the language codes provided
-[here ( Column "ISO 639-1" )][ref-lang-code]. If you want to translate it into [Bulgarian][ref-native]
-for example ( my [native](https://en.wikipedia.org/wiki/First_language) ) you must create a
-dedicated translation [Lua file here][ref-lang-dir], that corresponds to the code of your native
-language ( ex. [bg.lua][ref-bg] ). You must populate that file with a function returning your
-language translations related to the value of console variable [`gmod_language`][ref-var-lang]
-that stores the language code. The base menu translations can be found in the
-[primary language file][ref-en] when tracking the internal function. Duplicate the English
-translations file and replace the values with your native:
+[here ( Column "ISO 639-1" )][ref-lang-code]. If you want to translate it into [Bulgarian][ref-lang-bg]
+for example ( my [native][ref-native] ) you must create a dedicated translation [directory here][ref-lang-dir],
+that corresponds to the code of your native language ( ex. [bg][ref-bg] ). You must populate that directory
+with a [properties file][ref-localization] for the specified script containing language translations related
+to the value of console variable [`gmod_language`][ref-var-lang] that stores the language code. The base menu
+translations can be found in the [primary language file][ref-en] when tracking the internal function. Duplicate
+the English translations file and replace the values with your native:
 ```
-English  : tSet["tool."..sTool..".1" ] = "Assembles a prop-segmented track"
-Bulgarian: tSet["tool."..sTool..".1" ] = "Сглобява сегментно трасе от предмети"
+English  : tool.trackassembly.1=Assembles a prop-segmented track
+Bulgarian: tool.trackassembly.1=Сглобява сегментно трасе от предмети
 ```
 Make sure you use [UTF-8][ref-utf8-wiki] with [byte order mask][ref-utf8-wiki-bom] to
-save your translations characters correctly. ![UTF-8][ref-utf8-npp]
+save your translations characters correctly and always leave the first row empty. Second
+is actually a game bug and I admit it is pretty weird.
+![UTF-8][ref-utf8-npp]
 
 Please also, it is nice to keep the project convention and use two [spaces][ref-space] instead of
 a [tab][ref-tab] and [Linux line endings][ref-newline] **LF** with BOM ( ex. [Notepad++][ref-npp] ).
@@ -34,10 +35,10 @@ Now, change the language used by the game ( cvar `gmod_language` ) to your nativ
 [ref-cou-ru]: https://raw.githubusercontent.com/dvdvideo1234/ZeroBraineProjects/master/ExtractWireWiki/countries/ru.png
 [ref-cou-fr]: https://raw.githubusercontent.com/dvdvideo1234/ZeroBraineProjects/master/ExtractWireWiki/countries/fr.png
 [ref-cou-jp]: https://raw.githubusercontent.com/dvdvideo1234/ZeroBraineProjects/master/ExtractWireWiki/countries/jp.png
-[ref-bg]: https://github.com/dvdvideo1234/TrackAssemblyTool/blob/master/lua/trackassembly/lang/bg.lua
-[ref-lang-dir]: https://github.com/dvdvideo1234/TrackAssemblyTool/tree/master/lua/trackassembly/lang
+[ref-bg]: https://github.com/dvdvideo1234/TrackAssemblyTool/tree/master/resource/localization/bg
+[ref-lang-dir]: https://github.com/dvdvideo1234/TrackAssemblyTool/tree/master/resource/localization
 [ref-var-lang]: https://wiki.garrysmod.com/page/ConVars_In_Garrysmod
-[ref-en]: https://github.com/dvdvideo1234/TrackAssemblyTool/blob/master/lua/trackassembly/lang/en.lua
+[ref-en]: https://github.com/dvdvideo1234/TrackAssemblyTool/blob/master/resource/localization/en/trackassembly.properties
 [ref-utf8-npp]: https://raw.githubusercontent.com/dvdvideo1234/TrackAssemblyTool/master/data/trackassembly/tools/pictures/UTF-8.jpg
 [ref-utf8-npp-bom]: https://raw.githubusercontent.com/dvdvideo1234/TrackAssemblyTool/master/data/trackassembly/tools/pictures/BOM.jpg
 [ref-utf8-wiki]: https://en.wikipedia.org/wiki/UTF-8
@@ -47,5 +48,6 @@ Now, change the language used by the game ( cvar `gmod_language` ) to your nativ
 [ref-newline]: https://en.wikipedia.org/wiki/Newline
 [ref-npp]: https://notepad-plus-plus.org/
 [ref-lang-code]: https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes
-[ref-native]: https://en.wikipedia.org/wiki/Bulgarian_language
-
+[ref-lang-bg]: https://en.wikipedia.org/wiki/Bulgarian_language
+[ref-native]: https://en.wikipedia.org/wiki/First_language
+[ref-localization]: https://wiki.facepunch.com/gmod/Addon_Localization
