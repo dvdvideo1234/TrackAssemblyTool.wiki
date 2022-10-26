@@ -36,7 +36,7 @@ the list. You can see what each panel element is used for in the list below:
   * `(11)`: This displays the currently selected model from the cache for the
             current line `(10)` the user has clicked on.
 
-### External DSV databases panel `USE + ATTACK2` ( Def: E + Right mouse button )
+### External DSV databases panel `USE + ATTACK2` ( Def: Hit World. E + Right mouse button )
 ![AddonScriptAdd][ref-dsv-mgr]
 
 This frame is designed, so the user can access the external DSV databases list
