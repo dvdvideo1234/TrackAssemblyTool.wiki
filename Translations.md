@@ -18,7 +18,7 @@ is actually a game bug and I admit it is pretty weird.
 ![UTF-8][ref-utf8-npp]
 
 Please also, it is nice to keep the project convention and use two [spaces][ref-space] instead of
-a [tab][ref-tab] and [Linux line endings][ref-newline] **LF** with [BOM][ref-bom] ( ex. [Notepad++][ref-npp] ).
+a [tab][ref-tab] and [Linux line endings][ref-newline] **LF** with [BOM][ref-utf8-wiki-bom] ( ex. [Notepad++][ref-npp] ).
 
 ![LF-BOM][ref-utf8-npp-bom]
 Now, change the language used by the game ( cvar `gmod_language` ) to your native. Done!
@@ -51,4 +51,3 @@ Now, change the language used by the game ( cvar `gmod_language` ) to your nativ
 [ref-lang-bg]: https://en.wikipedia.org/wiki/Bulgarian_language
 [ref-native]: https://en.wikipedia.org/wiki/First_language
 [ref-localization]: https://wiki.facepunch.com/gmod/Addon_Localization
-[ref-bom]: https://en.wikipedia.org/wiki/Byte_order_mark
