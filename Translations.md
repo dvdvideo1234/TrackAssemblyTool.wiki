@@ -5,7 +5,7 @@ Yes you may, though always make sure to use the abbreviation for the language co
 for example ( my [native][ref-native] ) you must create a dedicated translation [directory here][ref-lang-dir],
 that corresponds to the code of your native language ( ex. [bg][ref-bg] ). You must populate that directory
 with a [properties file][ref-localization] for the specified script containing language translations related
-to the value of console variable [`gmod_language`][ref-var-lang] that stores the language code. The base menu
+to the value of the [console variable][ref-var] `gmod_language` that stores the language code. The base menu
 translations can be found in the [primary language file][ref-en] when tracking the internal function. Duplicate
 the English translations file and replace the values with your native:
 ```
@@ -37,7 +37,7 @@ Now, change the language used by the game ( cvar `gmod_language` ) to your nativ
 [ref-cou-jp]: https://raw.githubusercontent.com/dvdvideo1234/ZeroBraineProjects/master/ExtractWireWiki/countries/jp.png
 [ref-bg]: https://github.com/dvdvideo1234/TrackAssemblyTool/tree/master/resource/localization/bg
 [ref-lang-dir]: https://github.com/dvdvideo1234/TrackAssemblyTool/tree/master/resource/localization
-[ref-var-lang]: https://wiki.garrysmod.com/page/ConVars_In_Garrysmod
+[ref-var]: https://wiki.garrysmod.com/page/ConVars_In_Garrysmod
 [ref-en]: https://github.com/dvdvideo1234/TrackAssemblyTool/blob/master/resource/localization/en/trackassembly.properties
 [ref-utf8-npp]: https://raw.githubusercontent.com/dvdvideo1234/TrackAssemblyTool/master/data/trackassembly/tools/pictures/UTF-8.jpg
 [ref-utf8-npp-bom]: https://raw.githubusercontent.com/dvdvideo1234/TrackAssemblyTool/master/data/trackassembly/tools/pictures/BOM.jpg
