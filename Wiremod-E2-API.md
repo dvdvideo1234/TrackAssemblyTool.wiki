@@ -7,7 +7,6 @@ sure the piece is not going anywhere and it is not generating server collisions.
  
 ### Data types
 This list is derived from the Wiremod types wiki [located here][ref-e2-data].
-Here are all the icons for the data types of this addon summarized in the table below:
 
 ### API functions list
 For every table, there is a wrapper function that reads the desired data you want:
