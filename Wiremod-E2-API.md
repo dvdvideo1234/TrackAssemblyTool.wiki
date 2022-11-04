@@ -14,7 +14,7 @@ For every table, there is a wrapper function that reads the desired data you wan
 
 |                            Class methods                             | Out | Description |
 |----------------------------------------------------------------------|-----|-------------|
-|![image][ref-e]`:trackasmlibApplyPhysicalAnchor`(![image][ref-e],![image][ref-n],![image][ref-n],![image][ref-n],![image][ref-n])|![image][ref-e]|Anchors the track entity to a base entity with weld `0/1` and no-collide `0/1` no-collide-world `0/1` and force limit.|
+|![image][ref-e]:`trackasmlibApplyPhysicalAnchor`(![image][ref-e],![image][ref-n],![image][ref-n],![image][ref-n],![image][ref-n])|![image][ref-e]|Anchors the track entity to a base entity with weld `0/1` and no-collide `0/1` no-collide-world `0/1` and force limit.|
 |![image][ref-e]:trackasmlibApplyPhysicalSettings(![image][ref-n],![image][ref-n],![image][ref-n],![image][ref-s])|![image][ref-e]|Modifies track entity physical settings with phys-gun enabled, freeze, gravity toggle and surface material behavior|
 |![image][ref-e]:trackasmlibAttachAdditions(![image][ref-xxx])|![image][ref-n]|Attaches the track entity additions when available|
 |![image][ref-e]:trackasmlibAttachBodyGroups(![image][ref-s])|![image][ref-n]|Attaches track piece body-groups by providing selection code|
