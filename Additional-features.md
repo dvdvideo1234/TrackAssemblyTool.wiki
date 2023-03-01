@@ -42,7 +42,7 @@ the list. You can see what each panel element is used for in the list below:
 This frame is designed, so the user can access the external DSV databases list
 on the local machine the game instance is running on. It is a direct representation
 of the [DSV external database list located here][ref-dsv]. The elements are explained below what they do:
-  * `(1)`: This is the external [DSV plugable databases][ref-dsv-dir] tab. It contains all the
+  * `(1)`: This is the external [DSV pluggable databases][ref-dsv-dir] tab. It contains all the
            currently available external database information and if they are active or not.
   * `(2)`: This tab is dedicated to the `PIECES` table. It contains all the
            configuration buttons linked to the unique prefixes in `(1)`.
@@ -190,16 +190,16 @@ changed somehow to reduce the server lagging with `Connection problem 4000`. The
 bit until the stacking is completed so the players could not move or do anything until the process is
 finished. That's how this update was born which basically adds a TA complained tasks inside a queue list.
 This list is later looped by the server to see are there any tasks to be done and does them. When a player
-has already submitter a queue task, he must wait for the server to do all the player requests that came
+has already submitted a queue task, he must wait for the server to do all the player requests that came
 before him and cannot start another task as the items are registered per player so it will return that
-the server is busy because it is currently about to process his request. Every server-based task has
+the server is busy because it is currently about to process his request unless via `trackassembly_enmultask` the multitasking is enabled. Every server-based task has
 dedicated data place, player and arguments.
 
 ### Curved track generation
 
 This was a major tool update derived from pull request [`#23`][ref-pull-23]. Its major goal was to update TA,
 so the user could do things with TA that he/she couldn't be able to do before. By using the curving option,
-the user can create a server-based task that generates a curve passing trough a bunch of control points.
+the user can create a server-based task that generates a curve passing through a bunch of control points.
 This curve is later fitted with straight segments of the model which are automatically fitted along it.
 
 [![](https://img.youtube.com/vi/3Ws6Jh3JUew/1.jpg)](https://youtu.be/3Ws6Jh3JUew?t=201 "")
