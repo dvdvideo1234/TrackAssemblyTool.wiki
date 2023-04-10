@@ -9,8 +9,10 @@ any value in this list with the exception of the model, which is copied by selec
 the list. You can see what each panel element is used for in the list below:
   * `( 1)`: Database export button. It is used to export the client-side
             database as an external file. The file unique prefix starts
-            with `cl_` and the result data is [located here][ref-dsv-dir].
-            Keep in mind that the user has to set `trackassembly_exportdb 1` from this to work.
+            with `cl_` and the result data is [located here][ref-dsv-dir]. You can also
+            press `SHIFT` while issuing the export to generate auto-run configuration file for the
+            type selected or the holder if not selected Keep in mind that the user has
+            to set `trackassembly_exportdb 1` from this to work.
   * `( 2)`: This combo box contains a list of columns which a search can be made
             using the [Lua pattern](https://www.lua.org/pil/20.2.html) written in
             `(3)`. The result is displayed in the list view columns database below
