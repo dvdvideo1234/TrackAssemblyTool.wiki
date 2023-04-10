@@ -11,8 +11,8 @@ the list. You can see what each panel element is used for in the list below:
             database as an external file. The file unique prefix starts
             with `cl_` and the result data is [located here][ref-dsv-dir]. You can also
             press `SHIFT` while issuing the export to generate auto-run configuration file for the
-            type selected or the holder if not selected Keep in mind that the user has
-            to set `trackassembly_exportdb 1` from this to work.
+            type selected. When no line is chosen will use the type of the holder model.
+            Keep in mind that the user has to set `trackassembly_exportdb 1` from this to work.
   * `( 2)`: This combo box contains a list of columns which a search can be made
             using the [Lua pattern](https://www.lua.org/pil/20.2.html) written in
             `(3)`. The result is displayed in the list view columns database below
