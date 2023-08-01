@@ -62,19 +62,21 @@ of the [DSV external database list located here][ref-dsv]. The elements are expl
            configuration buttons linked to the unique prefixes in `(1)`
   * `(5)`: This is the title of the frame. It contains the user nickname and
            current tool version the client is running. You can check for the version here.
-  * `(6)`: This column stores the unique database prefix of the external database
-           sent to the system. They must be sequential and mandatory.
-  * `(7)`: This shows whenever a given database unique prefix is active or not. If
+  * `(6)`: This shows whenever a given database unique prefix is active or not. If
            it's active, then it is not commented in the file using the `#` token.
+  * `(7)`: This column stores the unique database prefix of the external database
+           sent to the system. They must be sequential and mandatory.
   * `(8)`: This is the current line `(9)` hint, which will display the origin file
            that is responsible for attaching the external database prefix given in `(6)`
   * `(9)`: This displays the current mouse hovered line from the DSV file for the
-           unique database prefix. With `ATTACK1` ( Def: Left mouse button ) you can remove lines
-           from the list and with `ATTACK2` ( Def: Right mouse button ) you can copy
-           the panel data from the list to use it anywhere. When holding
-           `SPEED` ( Def: SHIFT ), these settings will be applied directly to the
-           DSV list file, where `ATTACK1` deletes it and `ATTACK2` exports the current
-           list state into the file.
+           unique database prefix. You can right-click on it to show various option related
+           to its DSV management.
+  * `(10)`: This is the context menu being shown when the line `(9)` gets right-clicked.
+           It can copy various values from the line data. Either the cell value or the entire
+           line. `Enable/Disable` toggles the selected line where you can also create, remove or modify it.
+  * `(11)`: You can add your line information and hit enter to add it to the list.
+  * `(12)`: Click on this button to automatically read the DSV file and populate the list view with its content.
+  * `(13)`: Click on this button to export the current state of the list view to the DSV file list.
 
 ### Physgun snapping feature
 
