@@ -122,12 +122,12 @@ Here are the dedicated button functionalities and what they do:
 ```
 <>    : Mouse left click decrements the slider, right one increments it
 +/-   : Reverses the sign of the slider if its value is different than zero
-@M    : Stores the slider into the user clipboard
-@45   : Snaps the slider to 45 degrees magnitude. Zero snaps to positive
-@90   : Snaps the slider to 90 degrees magnitude. Zero snaps to positive
-@135  : Snaps the slider to 135 degrees magnitude. Zero snaps to positive
-@180  : Snaps the slider to 180 degrees magnitude. Zero snaps to positive
-@D    : Reset the slider value to the default one
+@M    : Stores the slider into the user clipboard. Left click to paste and right to copy
+@D    : Updates the slider value to the default. Left click to update and right to copy
+@45   : Snaps the slider to 45 degrees magnitude. Left click for negative and right for positive
+@90   : Snaps the slider to 90 degrees magnitude. Left click for negative and right for positive
+@135  : Snaps the slider to 135 degrees magnitude. Left click for negative and right for positive
+@180  : Snaps the slider to 180 degrees magnitude. Left click for negative and right for positive
 ```
 
 [![](http://img.youtube.com/vi/f14tG4MtP50/1.jpg)](http://www.youtube.com/watch?v=f14tG4MtP50 "")
