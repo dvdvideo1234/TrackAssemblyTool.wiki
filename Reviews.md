@@ -18,7 +18,7 @@ The track assembly matrix interpolation snap [has been chosen][ref-fp-87] to be 
 [![](https://img.youtube.com/vi/LOcPInCF5FU/2.jpg)](http://www.youtube.com/watch?v=LOcPInCF5FU "")
 [![](https://img.youtube.com/vi/LOcPInCF5FU/3.jpg)](http://www.youtube.com/watch?v=LOcPInCF5FU "")
 
-I would like to thank [SligWolf] and [Grocel][ref-pl-gr] for showing how you can generally use the tool
+I would like to thank [SligWolf][ref-pl-sw] and [Grocel][ref-pl-gr] for showing how you can generally use the tool
 to spawn and snap objects. I am glad that I've inspired you guys to make something this cool! Keep it up!
 
 [![](https://img.youtube.com/vi/Xm9RnrCAPb0/1.jpg)](http://www.youtube.com/watch?v=Xm9RnrCAPb0 "")
