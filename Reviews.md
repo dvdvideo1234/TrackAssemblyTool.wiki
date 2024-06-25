@@ -25,6 +25,10 @@ to spawn and snap objects. I am glad that I've inspired you guys to make somethi
 [![](https://img.youtube.com/vi/Xm9RnrCAPb0/2.jpg)](http://www.youtube.com/watch?v=Xm9RnrCAPb0 "")
 [![](https://img.youtube.com/vi/Xm9RnrCAPb0/3.jpg)](http://www.youtube.com/watch?v=Xm9RnrCAPb0 "")
 
+I would like to thank [Generally through Niep](https://space.bilibili.com/49862697?spm_id_from=333.788.0.0)
+for showing how you can use my tool with [@Mee][ref-gh-mee]'s infinite map base shown [here](https://www.bilibili.com/video/BV1Jz4y1T7wx/).
+
+[ref-gh-mee]: https://github.com/meetric1
 [ref-pl-sw]: https://steamcommunity.com/id/SligWolf
 [ref-pl-gr]: https://steamcommunity.com/id/Grocel
 [ref-fp-87]: https://web.archive.org/web/20190406220025/https://forum.facepunch.com/gmoddev/bugty/GMod-What-are-you-working-on-December-2018-87/1/
