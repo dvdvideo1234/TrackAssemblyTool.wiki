@@ -25,8 +25,13 @@ to spawn and snap objects. I am glad that I've inspired you guys to make somethi
 [![](https://img.youtube.com/vi/Xm9RnrCAPb0/2.jpg)](http://www.youtube.com/watch?v=Xm9RnrCAPb0 "")
 [![](https://img.youtube.com/vi/Xm9RnrCAPb0/3.jpg)](http://www.youtube.com/watch?v=Xm9RnrCAPb0 "")
 
-I would like to thank [Generally through Niep](https://space.bilibili.com/49862697?spm_id_from=333.788.0.0)
+I would like to thank [Generally through Niep](https://space.bilibili.com/49862697)
 for showing how you can use my tool with [@Mee][ref-gh-mee]'s infinite map base shown [here](https://www.bilibili.com/video/BV1Jz4y1T7wx/).
+
+I would like to thank [Shemingwan](https://space.bilibili.com/37767902)
+for showing how you can generally use my tool with vehicles shown [here](https://www.bilibili.com/video/BV1Ph4y1K7vi/).
+
+https://www.bilibili.com/video/BV1Ph4y1K7vi/?spm_id_from=333.788.recommend_more_video.14
 
 [ref-gh-mee]: https://github.com/meetric1
 [ref-pl-sw]: https://steamcommunity.com/id/SligWolf
