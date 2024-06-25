@@ -31,7 +31,9 @@ for showing how you can use my tool with [@Mee][ref-gh-mee]'s infinite map base 
 I would like to thank [Shemingwan](https://space.bilibili.com/37767902)
 for showing how you can generally use my tool with vehicles shown [here](https://www.bilibili.com/video/BV1Ph4y1K7vi/).
 
-https://www.bilibili.com/video/BV1Ph4y1K7vi/?spm_id_from=333.788.recommend_more_video.14
+Hello, I am the author of this tool. Could you please provide your Chinese translations so I can make them standard for everyone. You can attach a file in the tool's issue system here: https://github.com/dvdvideo1234/TrackAssemblyTool/issues or just e-mail to me.
+
+Than you in advance!
 
 [ref-gh-mee]: https://github.com/meetric1
 [ref-pl-sw]: https://steamcommunity.com/id/SligWolf
