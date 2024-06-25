@@ -35,6 +35,8 @@ Hello, I am the author of this tool. Could you please provide your Chinese trans
 
 Than you in advance!
 
+https://steamcommunity.com/sharedfiles/filedetails/?id=3029709945
+
 [ref-gh-mee]: https://github.com/meetric1
 [ref-pl-sw]: https://steamcommunity.com/id/SligWolf
 [ref-pl-gr]: https://steamcommunity.com/id/Grocel
