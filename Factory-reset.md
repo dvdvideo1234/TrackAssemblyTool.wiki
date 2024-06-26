@@ -65,6 +65,8 @@ trackassembly_maxfruse   = 50
 
 **Note: Actual string values are in [double-quotes](https://en.wikipedia.org/wiki/Quotation_mark)!**
 
+**Note: This same page can be opened from the GUI in-game when right-clicking the `factory reset` button from the tweak utilities panel**
+
 **Note: This will also disable the developer mode!**
 
 ### Deleting the external database
