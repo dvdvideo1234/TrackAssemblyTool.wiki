@@ -65,7 +65,7 @@ trackassembly_maxfruse   = 50
 
 **Note: Actual string values are in [double-quotes](https://en.wikipedia.org/wiki/Quotation_mark)!**
 
-**Note: Right-clicking the `factory reset` button of the tweak utilities panel will open this page**
+**Note: Right-clicking the `Apply factory settings` button of the tweak utilities panel will open this page**
 
 **Note: This will also disable the developer mode!**
 
