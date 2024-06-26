@@ -36,3 +36,5 @@ every setting has its pros and cons.
         Garbage collector ( `collect` different than `0` ) is called on every timer function call.
       * **Used**: When server has enough memory for the timers ***OR***<br>
         the record has to be deleted at the exact moment the life passes.
+
+**Note: Right-clicking the `Apply memory settings` button of the tweak utilities panel will open this page**
