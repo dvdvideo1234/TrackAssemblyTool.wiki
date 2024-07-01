@@ -29,12 +29,14 @@ Now, change the language used by the game ( cvar `gmod_language` ) to your nativ
 ![image][ref-cou-ru] [Deyan Dobromirov](https://www.facebook.com/profile.php?id=100000059826524)  
 ![image][ref-cou-fr] [Gedo789](https://github.com/Gedo789)  
 ![image][ref-cou-jp] [Petar Dimov](https://www.facebook.com/profile.php?id=100024029447115)
+![image][ref-cou-cn] [General Passing Neptune](https://steamcommunity.com/profiles/76561198424157615)
 
 [ref-cou-gb]: https://raw.githubusercontent.com/dvdvideo1234/ZeroBraineProjects/master/ExtractWireWiki/countries/gb.png
 [ref-cou-bg]: https://raw.githubusercontent.com/dvdvideo1234/ZeroBraineProjects/master/ExtractWireWiki/countries/bg.png
 [ref-cou-ru]: https://raw.githubusercontent.com/dvdvideo1234/ZeroBraineProjects/master/ExtractWireWiki/countries/ru.png
 [ref-cou-fr]: https://raw.githubusercontent.com/dvdvideo1234/ZeroBraineProjects/master/ExtractWireWiki/countries/fr.png
 [ref-cou-jp]: https://raw.githubusercontent.com/dvdvideo1234/ZeroBraineProjects/master/ExtractWireWiki/countries/jp.png
+[ref-cou-cn]: https://raw.githubusercontent.com/dvdvideo1234/ZeroBraineProjects/master/ExtractWireWiki/countries/cn.png
 [ref-bg]: https://github.com/dvdvideo1234/TrackAssemblyTool/tree/master/resource/localization/bg
 [ref-lang-dir]: https://github.com/dvdvideo1234/TrackAssemblyTool/tree/master/resource/localization
 [ref-var]: https://wiki.garrysmod.com/page/ConVars_In_Garrysmod
