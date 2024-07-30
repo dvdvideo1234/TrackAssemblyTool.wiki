@@ -26,7 +26,7 @@ to spawn and snap objects. I am glad that I've inspired you guys to make somethi
 [![](https://img.youtube.com/vi/Xm9RnrCAPb0/3.jpg)](http://www.youtube.com/watch?v=Xm9RnrCAPb0 "")
 
 I would like to thank [Generally through Niep](https://space.bilibili.com/49862697)
-for showing how you can use my tool with [@Mee][ref-gh-mee]'s infinite map base
+for showing how you can use my tool with [@Mee][ref-gh-mee]'s infinite map base and [doing the Chinese translations][ref-chn-tran]
 
 [![](https://i1.hdslb.com/bfs/archive/e663e292e78dd215fd43fd865d129fcd7c9a0133.jpg@120w_90h_1c.png)](https://www.bilibili.com/video/BV1Jz4y1T7wx/)
 
