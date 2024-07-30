@@ -26,19 +26,18 @@ to spawn and snap objects. I am glad that I've inspired you guys to make somethi
 [![](https://img.youtube.com/vi/Xm9RnrCAPb0/3.jpg)](http://www.youtube.com/watch?v=Xm9RnrCAPb0 "")
 
 I would like to thank [Generally through Niep](https://space.bilibili.com/49862697)
-for showing how you can use my tool with [@Mee][ref-gh-mee]'s infinite map base shown [here](https://www.bilibili.com/video/BV1Jz4y1T7wx/).
+for showing how you can use my tool with [@Mee][ref-gh-mee]'s infinite map base
+
+[![](https://i1.hdslb.com/bfs/archive/e663e292e78dd215fd43fd865d129fcd7c9a0133.jpg@120w_90h_1c.png)](https://www.bilibili.com/video/BV1Jz4y1T7wx/)
 
 I would like to thank [Shemingwan](https://space.bilibili.com/37767902)
 for showing how you can generally use my tool with vehicles
 
 [![](https://i2.hdslb.com/bfs/archive/c8d366b70f29cb18726b0bc615d1c351f2526724.jpg@120w_90h_1c.png)](https://www.bilibili.com/video/BV1Ph4y1K7vi/)
 
-<!-- Hello, I am the author of this tool. Could you please provide your Chinese translations so I can make them standard for everyone. You can attach a file in the tool's issue system here: https://github.com/dvdvideo1234/TrackAssemblyTool/issues or just e-mail to me. -->
+<!-- window.location.href = document.querySelector("meta[itemprop='image'").getAttribute("content") -->
 
-<!-- Than you in advance! -->
-
-<!-- https://steamcommunity.com/sharedfiles/filedetails/?id=3029709945 -->
-
+[ref-chn-tran]: https://steamcommunity.com/sharedfiles/filedetails/?id=3029709945
 [ref-gh-mee]: https://github.com/meetric1
 [ref-pl-sw]: https://steamcommunity.com/id/SligWolf
 [ref-pl-gr]: https://steamcommunity.com/id/Grocel
