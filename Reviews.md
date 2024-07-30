@@ -29,10 +29,14 @@ I would like to thank [Generally through Niep](https://space.bilibili.com/498626
 for showing how you can use my tool with [@Mee][ref-gh-mee]'s infinite map base and [doing the Chinese translations][ref-chn-tran]
 
 [![](https://i1.hdslb.com/bfs/archive/e663e292e78dd215fd43fd865d129fcd7c9a0133.jpg@120w_90h_1c.png)](https://www.bilibili.com/video/BV1Jz4y1T7wx/)
+[![](https://i1.hdslb.com/bfs/archive/e663e292e78dd215fd43fd865d129fcd7c9a0133.jpg@120w_90h_1c.png)](https://www.bilibili.com/video/BV1Jz4y1T7wx/)
+[![](https://i1.hdslb.com/bfs/archive/e663e292e78dd215fd43fd865d129fcd7c9a0133.jpg@120w_90h_1c.png)](https://www.bilibili.com/video/BV1Jz4y1T7wx/)
 
 I would like to thank [Shemingwan](https://space.bilibili.com/37767902)
 for showing how you can generally use my tool with vehicles
 
+[![](https://i2.hdslb.com/bfs/archive/c8d366b70f29cb18726b0bc615d1c351f2526724.jpg@120w_90h_1c.png)](https://www.bilibili.com/video/BV1Ph4y1K7vi/)
+[![](https://i2.hdslb.com/bfs/archive/c8d366b70f29cb18726b0bc615d1c351f2526724.jpg@120w_90h_1c.png)](https://www.bilibili.com/video/BV1Ph4y1K7vi/)
 [![](https://i2.hdslb.com/bfs/archive/c8d366b70f29cb18726b0bc615d1c351f2526724.jpg@120w_90h_1c.png)](https://www.bilibili.com/video/BV1Ph4y1K7vi/)
 
 <!-- window.location.href = document.querySelector("meta[itemprop='image'").getAttribute("content") -->
