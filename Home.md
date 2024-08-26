@@ -1,6 +1,6 @@
 These pages are designed to guide you through the gameplay using the `Trackassembly Tool`
 
-You can subscribe to it in the workshop here: [WORKSHOP](https://steamcommunity.com/sharedfiles/filedetails/?id=287012681)
+You can subscribe to it in [the workshop here](https://steamcommunity.com/sharedfiles/filedetails/?id=287012681).
 
 Basic usage and gameplay can be obtained by watching this video. It is quite old but gives a general idea of how the tool should be used and what the user can expect during the track building process.
 
