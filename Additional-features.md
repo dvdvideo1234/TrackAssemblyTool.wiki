@@ -7,7 +7,7 @@ populate this list rather than only one user in a single player game. Sorting th
 can be performed by clicking the top of the column where the name is displayed. You can copy
 any value in this list with the exception of the model, which is copied by selecting a line from
 the list. You can see what each panel element is used for in the list below:
-  1. Database export button.  
+  1. **Database export button.**  
 Left click is used to export the client-side
 generic database as an external file. The file unique prefix starts
 with `[generic]_` and the result data is [located here][ref-dsv-exp]. You can also
@@ -15,31 +15,27 @@ press `SHIFT` while issuing the export to generate auto-run configuration file f
 type selected. When no line is chosen the script will use the type of the holder model.
 Right click is used to open the [`external DSV manager`](https://github.com/dvdvideo1234/TrackAssemblyTool/wiki/Additional-features#external-dsv-databases-panel-use--attack2--def-hit-world-e--right-mouse-button-). 
 Keep in mind that the user has to set `trackassembly_exportdb 1` from this to work.
-  2. This combo box contains a list of columns which a search can be made
-using the [Lua pattern](https://www.lua.org/pil/20.2.html)  
-Written in
-`(3)`. The result is displayed in the list view columns database below
-`(5)`, `(6)`, `(7)` and `(8)` containing the matched records.
-  3. This text field accepts [Lua pattern](https://www.lua.org/pil/20.2.html) from the
-user input and when `ENTER` is pressed, searches in the list view column selected by
-`(3)` to match the pattern with. The result will populate the list view only with the
-matched data rows in `(5)`, `(6)`, `(7)` or `(8)`.
-  4. This is the title of the frame. It contains the user nickname and current
-tool version the client is running. You can check for the version here.
-  5. The `Used` column contains the amount of time in seconds the
-piece stays in the cache taken as a difference between cache read request and the
+  2. **This combo box contains a list of columns which a search can be made
+using the [Lua pattern](https://www.lua.org/pil/20.2.html)**  
+Written in `(3)`. The result is displayed in the list view columns database below `(5)`, `(6)`, `(7)` and `(8)` containing the matched records.
+  3. This text field accepts [Lua pattern](https://www.lua.org/pil/20.2.html) from the user input and when `ENTER` is pressed, searches in the list view column selected by `(3)` to match the pattern with. The result will populate the list view only with the matched data rows in `(5)`, `(6)`, `(7)` or `(8)`. 
+  4. **This is the title of the frame.**  
+It contains the user nickname and current tool version the client is running. You can check for the version here.
+  5. **The `Used` column**  
+Contains the amount of time in seconds the piece stays in the cache taken as a difference between cache read request and the
 panel open invoke request.
-  6. The `End` column contains the amount of active track ends available
-on the piece for snapping. This will be always larger than one.
-  7. The `Type` column contains the type under each piece persists in the
-cache and a grouping string that contains a bunch of models being under the same category.
-  8. The `Name` column contains the track piece name, usually auto-generated
-from the model or directly inserted into the database.
-  9. The tool hint for each row will display the actual track model path.
-  10. This is the current model quickly retrieved from the cache. Selecting this
-will switch the model `(9)` to be used in the track building process.
-  11. This displays the currently selected model from the cache for the
-current line `(10)` the user has clicked on.
+  6. **The `End` column**  
+Contains the amount of active track ends available on the piece for snapping. This will be always larger than one.
+  7. **The `Type` column**  
+Contains the type under each piece persists in the cache and a grouping string that contains a bunch of models being under the same category.
+  8. **The `Name` column**  
+Contains the track piece name, usually auto-generated from the model or directly inserted into the database.
+  9. **The tool hint for each row**   
+Will display the actual track model path.
+  10. **This is the current model**  
+Quickly retrieved from the cache. Selecting this will switch the model `(9)` to be used in the track building process.
+  11. **Model display**  
+This displays the currently selected model from the cache for the current line `(10)` the user has clicked on.
 
 ### External DSV databases panel `USE + ATTACK2` ( Def: Hit World. E + Right mouse button )
 ![AddonScriptAdd][ref-dsv-mgr]
