@@ -10,7 +10,7 @@ the list. You can see what each panel element is used for in the list below:
   1. **Database export button.**  
 Left click is used to export the client-side
 generic database as an external file. The file unique prefix starts
-with `[generic]_` and the result data is [located here][ref-dsv-exp]. You can also
+with `[generic]_` and the result data is [located here][ref-dir-exp]. You can also
 press `SHIFT` while issuing the export to generate auto-run configuration file for the
 type selected. When no line is chosen the script will use the type of the holder model.
 Right click is used to open the [`external DSV manager`](https://github.com/dvdvideo1234/TrackAssemblyTool/wiki/Additional-features#external-dsv-databases-panel-use--attack2--def-hit-world-e--right-mouse-button-). 
@@ -43,39 +43,34 @@ This displays the currently selected model from the cache for the current line `
 This frame is designed, so the user can access the external DSV databases list
 on the local machine the game instance is running on. It is a direct representation
 of the [DSV external database list located here][ref-dsv]. The elements are explained below what they do:
-  * `(1)`: This is the external [DSV pluggable databases][ref-dsv-dir] tab. It contains all the
-           currently available external database information and if they are active or not.
-  * `(2)`: This tab is dedicated to the `PIECES` table. It contains all the
-           configuration buttons linked to the unique prefixes in `(1)`.
-           In the dedicated table-related tabs you can see a bunch of buttons.
-           Press `ATTACK2` to open the external database menu from the current table.
-           If you want to know what this menu looks like, just watch the video.
+  1. **This is the external [DSV pluggable databases][ref-dsv-dir] tab**  
+It contains all the currently available external database information and if they are active or not.
+  2. **This tab is dedicated to the `PIECES` table**  
+It contains all the configuration buttons linked to the unique prefixes in `(1)`. In the dedicated table-related tabs you can see a bunch of buttons. Press `ATTACK2` to open the external database menu from the current table. If you want to know what this menu looks like, just watch the video.
           
 [![](https://img.youtube.com/vi/iXpKELCzgHU/1.jpg)](http://www.youtube.com/watch?v=iXpKELCzgHU "")
 [![](https://img.youtube.com/vi/iXpKELCzgHU/2.jpg)](http://www.youtube.com/watch?v=iXpKELCzgHU "")
 [![](https://img.youtube.com/vi/iXpKELCzgHU/3.jpg)](http://www.youtube.com/watch?v=iXpKELCzgHU "")
 
-  * `(3)`: This tab is dedicated to the `ADDITIONS` table. It contains all the
-           configuration buttons linked to the unique prefixes in `(1)`
-  * `(4)`: This tab is dedicated to the `PHYSPROPERTIES` table. It contains all the
-           configuration buttons linked to the unique prefixes in `(1)`
-  * `(5)`: This is the title of the frame. It contains the user nickname and
-           current tool version the client is running. You can check for the version here.
-  * `(6)`: This shows whenever a given database unique prefix is active or not. If
-           it's active, then it is not commented in the file using the `#` token.
-  * `(7)`: This column stores the unique database prefix of the external database
-           sent to the system. They must be sequential and mandatory.
-  * `(8)`: This is the current line `(9)` hint, which will display the origin file
-           that is responsible for attaching the external database prefix given in `(6)`
-  * `(9)`: This displays the current mouse hovered line from the DSV file for the
-           unique database prefix. You can right-click on it to show various option related
-           to its DSV management.
-  * `(10)`: This is the context menu being shown when the line `(9)` gets right-clicked.
-           It can copy various values from the line data. Either the cell value or the entire
-           line. `Enable/Disable` toggles the selected line where you can also create, remove or modify it.
-  * `(11)`: You can add your line information and hit enter to add it to the list.
-  * `(12)`: Click on this button to automatically read the DSV file and populate the list view with its content.
-  * `(13)`: Click on this button to export the current state of the list view to the DSV file list.
+  3. **This tab is dedicated to the `ADDITIONS` table**  
+It contains all the configuration buttons linked to the unique prefixes in `(1)`
+  4. **This tab is dedicated to the `PHYSPROPERTIES` table**  
+It contains all the configuration buttons linked to the unique prefixes in `(1)`
+  5. **This is the title of the frame**  
+It contains the user nickname and current tool version the client is running. You can check for the version here.
+  6. **This shows whenever a given database unique prefix is active or not**  
+If it's active, then it is not commented in the file using the `#` token.
+  7. **This column stores the unique database prefix**  
+They are for the external database sent to the system and must be sequential and mandatory.
+  8. **This is the current line hint for `(9)`**  
+It will display the origin file that is responsible for attaching the external database prefix given in `(6)`
+  9. **This displays the current mouse hovered line**  
+Derived from the DSV file for the unique database prefix. You can right-click on it to show various option related to its DSV management.
+  10. **This is the context menu being shown when the line `(9)` gets right-clicked** 
+It can copy various values from the line data. Either the cell value or the entire line. `Enable/Disable` toggles the selected line where you can also create, remove or modify it.
+  11. **You can add your line information and hit enter to add it to the list**  
+  12. **Click on this button to automatically read the DSV file and populate the list view with its content**  
+  13. **Click on this button to export the current state of the list view to the DSV file list**  
 
 ### Physgun snapping feature
 
@@ -246,6 +241,7 @@ the regular quarter-circled arc that most of the track packs use nowadays.
 [ref-bezier-com]: https://github.com/dvdvideo1234/TrackAssemblyTool/commit/c84399661a4b500a58e49a36a5e7b7c7058c678f
 [ref-pull-23]: https://github.com/dvdvideo1234/TrackAssemblyTool/pull/23
 [ref-dsv-dir]: https://github.com/dvdvideo1234/TrackAssemblyTool/tree/master/data/trackassembly/dsv
+[ref-dir-exp]: https://github.com/dvdvideo1234/TrackAssemblyTool/tree/master/data/trackassembly/exp
 [ref-translation]: https://en.wikipedia.org/wiki/Translation_(geometry)
 [ref-rotation]: https://en.wikipedia.org/wiki/Rotation_matrix
 [ref-matrix]: https://en.wikipedia.org/wiki/Transformation_matrix
