@@ -7,8 +7,7 @@ populate this list rather than only one user in a single player game. Sorting th
 can be performed by clicking the top of the column where the name is displayed. You can copy
 any value in this list with the exception of the model, which is copied by selecting a line from
 the list. You can see what each panel element is used for in the list below:
-  1. Database export button.
-
+  1. Database export button.  
 Left click is used to export the client-side
 generic database as an external file. The file unique prefix starts
 with `[generic]_` and the result data is [located here][ref-dsv-exp]. You can also
@@ -17,7 +16,8 @@ type selected. When no line is chosen the script will use the type of the holder
 Right click is used to open the [`external DSV manager`](https://github.com/dvdvideo1234/TrackAssemblyTool/wiki/Additional-features#external-dsv-databases-panel-use--attack2--def-hit-world-e--right-mouse-button-). 
 Keep in mind that the user has to set `trackassembly_exportdb 1` from this to work.
   2. This combo box contains a list of columns which a search can be made
-using the [Lua pattern](https://www.lua.org/pil/20.2.html) written in
+using the [Lua pattern](https://www.lua.org/pil/20.2.html)  
+Written in
 `(3)`. The result is displayed in the list view columns database below
 `(5)`, `(6)`, `(7)` and `(8)` containing the matched records.
   3. This text field accepts [Lua pattern](https://www.lua.org/pil/20.2.html) from the
