@@ -8,6 +8,7 @@ can be performed by clicking the top of the column where the name is displayed. 
 any value in this list with the exception of the model, which is copied by selecting a line from
 the list. You can see what each panel element is used for in the list below:
   1. Database export button.
+
 Left click is used to export the client-side
 generic database as an external file. The file unique prefix starts
 with `[generic]_` and the result data is [located here][ref-dsv-exp]. You can also
