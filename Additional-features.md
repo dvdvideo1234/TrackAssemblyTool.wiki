@@ -38,7 +38,7 @@ It is generally used to preform various tasks, but in this case it will copy and
 ### External DSV databases panel `USE + ATTACK2` ( Def: Hit World. E + Right mouse button )
 ![AddonScriptAdd][ref-dsv-mgr]
 
-This frame is designed, so the user can access the external [DSV pluggable databases][ref-dsv-dir] list on the local machine the game instance is running on. It is a direct representation of the [DSV external database list located here][ref-dsv]. It contains all the currently available external database information and if they are active or not. The elements are explained below what they do:
+This frame is designed, so the user can access the external [DSV pluggable databases][ref-dsv-dir] list on the local machine the game instance is running on. It is opened via right-clicking the [`ExportDB` button](https://github.com/dvdvideo1234/TrackAssemblyTool/wiki/Additional-features#frequent-pieces-list-access-frame-attack2--def-hit-world-right-mouse-button-) ( when `trackassembly_exportdb` is set to `1` ) and a direct representation of the [DSV external database list located here][ref-dsv]. It contains all the currently available external database information and if they are active or not. The elements are explained below what they do:
   1. **The active column**
 This shows whenever a given database unique prefix is active or not. If it's active, then it is not commented in the file using the `#` token.
   2. **This database prefix column**  
