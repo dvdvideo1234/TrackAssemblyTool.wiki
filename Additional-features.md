@@ -56,33 +56,22 @@ It is generally used to preform various tasks. Its task list will supports and i
    * Toggle the DSV source ON/OFF to activate it
    * Copy various values like the box data for example
    * Current selected line manipulation. Add, create, delete.
-   * Move the selected line up/down, top/botton
+   * Move the selected line up/down, top/bottom
    * Manage DSV attached table contents for each table present
   11. **Toggle manipulation**  
 This text entry is used when you need to toggle ON/OFF the modified/created line. Enter `V` for enable and everything else for disable.
-  12. **Toggle manipulation**  
+  12. **Unique prefix manipulation**  
+This text entry is used when you need to change the unique prefix for the modified/created line. It is mandatory and does not contain spaces.
+  13. **Unique prefix manipulation**  
+This text entry usually contains some custom `source` marker who or what has added the DSV. It is not mandatory and can be even empty.
+  12. **Import button**  
+Click on this button to automatically read the [DSV file][ref-dsv] and populate the list view with its contents
+  13. **Export button**  
+Click on this button to export the current state of the list view to the [DSV file list][ref-dsv]
 
-
-
-
-  2. **This tab is dedicated to the `PIECES` table**  
-It contains all the configuration buttons linked to the unique prefixes in `(1)`. In the dedicated table-related tabs you can see a bunch of buttons. Press `ATTACK2` to open the external database menu from the current table. If you want to know what this menu looks like, just watch the video.
-          
 [![](https://img.youtube.com/vi/iXpKELCzgHU/1.jpg)](http://www.youtube.com/watch?v=iXpKELCzgHU "")
 [![](https://img.youtube.com/vi/iXpKELCzgHU/2.jpg)](http://www.youtube.com/watch?v=iXpKELCzgHU "")
 [![](https://img.youtube.com/vi/iXpKELCzgHU/3.jpg)](http://www.youtube.com/watch?v=iXpKELCzgHU "")
-
-  3. **This tab is dedicated to the `ADDITIONS` table**  
-It contains all the configuration buttons linked to the unique prefixes in `(1)`
-  4. **This tab is dedicated to the `PHYSPROPERTIES` table**  
-
-It contains all the configuration buttons linked to the unique prefixes in `(1)`
-
-
-
-
-  12. **Click on this button to automatically read the DSV file and populate the list view with its content**  
-  13. **Click on this button to export the current state of the list view to the DSV file list**  
 
 ### Physgun snapping feature
 
