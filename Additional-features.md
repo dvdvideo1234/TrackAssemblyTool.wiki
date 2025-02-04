@@ -8,17 +8,13 @@ can be performed by clicking the top of the column where the name is displayed. 
 any value in this list with the exception of the model, which is copied by selecting a line from
 the list. You can see what each panel element is used for in the list below:
   1. **Database export button.**  
-Left click is used to export the client-side
-generic database as an external file. The file unique prefix starts
-with `[generic]_` and the result data is [located here][ref-dir-exp]. You can also
-press `SHIFT` while issuing the export to generate auto-run configuration file for the
-type selected. When no line is chosen the script will use the type of the holder model.
-Right click is used to open the [`external DSV manager`](https://github.com/dvdvideo1234/TrackAssemblyTool/wiki/Additional-features#external-dsv-databases-panel-use--attack2--def-hit-world-e--right-mouse-button-). 
+Left click is used to export the client-side generic database as an external file. The file unique prefix starts with `[generic]_` and the result data is [located here][ref-dir-exp]. You can also press `SHIFT` while issuing the export to generate auto-run configuration file for the
+type selected. When no line is chosen the script will use the type of the holder model. Right click is used to open the [`external DSV manager`](https://github.com/dvdvideo1234/TrackAssemblyTool/wiki/Additional-features#external-dsv-databases-panel-use--attack2--def-hit-world-e--right-mouse-button-). 
 Keep in mind that the user has to set `trackassembly_exportdb 1` from this to work.
-  2. **This combo box contains a list of columns which a search can be made
-using the [Lua pattern](https://www.lua.org/pil/20.2.html)**  
-Written in `(3)`. The result is displayed in the list view columns database below `(5)`, `(6)`, `(7)` and `(8)` containing the matched records.
-  3. This text field accepts [Lua pattern](https://www.lua.org/pil/20.2.html) from the user input and when `ENTER` is pressed, searches in the list view column selected by `(3)` to match the pattern with. The result will populate the list view only with the matched data rows in `(5)`, `(6)`, `(7)` or `(8)`. 
+  2. **This combo box contains a list of columns which a search can be made**  
+Using the [Lua pattern](https://www.lua.org/pil/20.2.html) written in `(3)`. The result is displayed in the list view columns database below `(5)`, `(6)`, `(7)` and `(8)` containing the matched records.
+  3. **The text field entry**
+Accepts [Lua pattern](https://www.lua.org/pil/20.2.html) from the user input and when `ENTER` is pressed, searches in the list view column selected by `(3)` to match the pattern with. The result will populate the list view only with the matched data rows in `(5)`, `(6)`, `(7)` or `(8)`. 
   4. **This is the title of the frame.**  
 It contains the user nickname and current tool version the client is running. You can check for the version here.
   5. **The `Used` column**  
@@ -31,20 +27,44 @@ Contains the type under each piece persists in the cache and a grouping string t
   8. **The `Name` column**  
 Contains the track piece name, usually auto-generated from the model or directly inserted into the database.
   9. **The tool hint for each row**   
-Will display the actual track model path.
+It will display the actual track model path.
   10. **This is the current model**  
 Quickly retrieved from the cache. Selecting this will switch the model `(9)` to be used in the track building process.
   11. **Model display**  
 This displays the currently selected model from the cache for the current line `(10)` the user has clicked on.
+  12. **The context menu**
+It is generally used to preform various tasks, but in this case it will copy and export data
 
 ### External DSV databases panel `USE + ATTACK2` ( Def: Hit World. E + Right mouse button )
 ![AddonScriptAdd][ref-dsv-mgr]
 
-This frame is designed, so the user can access the external DSV databases list
-on the local machine the game instance is running on. It is a direct representation
-of the [DSV external database list located here][ref-dsv]. The elements are explained below what they do:
-  1. **This is the external [DSV pluggable databases][ref-dsv-dir] tab**  
-It contains all the currently available external database information and if they are active or not.
+This frame is designed, so the user can access the external [DSV pluggable databases][ref-dsv-dir] list on the local machine the game instance is running on. It is a direct representation of the [DSV external database list located here][ref-dsv]. It contains all the currently available external database information and if they are active or not. The elements are explained below what they do:
+  1. **The active column**
+This shows whenever a given database unique prefix is active or not. If it's active, then it is not commented in the file using the `#` token.
+  2. **This database prefix column**  
+This stores the unique prefix key for every database attached. They are for the external database sent to the system and must be sequential and mandatory.
+  3. **This is the current line source**  
+It will display the origin file that is responsible for attaching the external database prefix given in `(2)`
+  4. **This is the title of the frame**  
+It contains the user nickname and current tool version the client is running. You can check for the version here.
+  5. **This is the current database**  
+Selecting this will mark it for further context manipulation
+  6. **This displays the current mouse hovered line**  
+Derived from the DSV file for the unique database prefix. You can right-click on it to open the context menu `(7)` and show various option related to its DSV management.
+  4. **This is the context menu being shown when the line `(6)` gets right-clicked**
+It is generally used to preform various tasks. Its task list will supports and is not limited to:
+   * Toggle the DSV source ON/OFF to activate it
+   * Copy various values like the box data for example
+   * Current selected line manipulation. Add, create, delete.
+   * Move the selected line up/down, top/botton
+   * Manage DSV attached table contents for each table present
+  11. **Toggle manipulation**  
+This text entry is used when you need to toggle ON/OFF the modified/created line. Enter `V` for enable and everything else for disable.
+  12. **Toggle manipulation**  
+
+
+
+
   2. **This tab is dedicated to the `PIECES` table**  
 It contains all the configuration buttons linked to the unique prefixes in `(1)`. In the dedicated table-related tabs you can see a bunch of buttons. Press `ATTACK2` to open the external database menu from the current table. If you want to know what this menu looks like, just watch the video.
           
@@ -55,20 +75,12 @@ It contains all the configuration buttons linked to the unique prefixes in `(1)`
   3. **This tab is dedicated to the `ADDITIONS` table**  
 It contains all the configuration buttons linked to the unique prefixes in `(1)`
   4. **This tab is dedicated to the `PHYSPROPERTIES` table**  
+
 It contains all the configuration buttons linked to the unique prefixes in `(1)`
-  5. **This is the title of the frame**  
-It contains the user nickname and current tool version the client is running. You can check for the version here.
-  6. **This shows whenever a given database unique prefix is active or not**  
-If it's active, then it is not commented in the file using the `#` token.
-  7. **This column stores the unique database prefix**  
-They are for the external database sent to the system and must be sequential and mandatory.
-  8. **This is the current line hint for `(9)`**  
-It will display the origin file that is responsible for attaching the external database prefix given in `(6)`
-  9. **This displays the current mouse hovered line**  
-Derived from the DSV file for the unique database prefix. You can right-click on it to show various option related to its DSV management.
-  10. **This is the context menu being shown when the line `(9)` gets right-clicked** 
-It can copy various values from the line data. Either the cell value or the entire line. `Enable/Disable` toggles the selected line where you can also create, remove or modify it.
-  11. **You can add your line information and hit enter to add it to the list**  
+
+
+
+
   12. **Click on this button to automatically read the DSV file and populate the list view with its content**  
   13. **Click on this button to export the current state of the list view to the DSV file list**  
 
