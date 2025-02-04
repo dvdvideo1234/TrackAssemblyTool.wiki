@@ -13,7 +13,7 @@ type selected. When no line is chosen the script will use the type of the holder
 Keep in mind that the user has to set `trackassembly_exportdb 1` from this to work.
   2. **This combo box contains a list of columns which a search can be made**  
 Using the [Lua pattern](https://www.lua.org/pil/20.2.html) written in `(3)`. The result is displayed in the list view columns database below `(5)`, `(6)`, `(7)` and `(8)` containing the matched records.
-  3. **The text field entry**
+  3. **The text field entry**  
 Accepts [Lua pattern](https://www.lua.org/pil/20.2.html) from the user input and when `ENTER` is pressed, searches in the list view column selected by `(3)` to match the pattern with. The result will populate the list view only with the matched data rows in `(5)`, `(6)`, `(7)` or `(8)`. 
   4. **This is the title of the frame.**  
 It contains the user nickname and current tool version the client is running. You can check for the version here.
@@ -32,14 +32,14 @@ It will display the actual track model path.
 Quickly retrieved from the cache. Selecting this will switch the model `(9)` to be used in the track building process.
   11. **Model display**  
 This displays the currently selected model from the cache for the current line `(10)` the user has clicked on.
-  12. **The context menu**
+  12. **The context menu**  
 It is generally used to preform various tasks, but in this case it will copy and export data
 
 ### External DSV databases panel `USE + ATTACK2` ( Def: Hit World. E + Right mouse button )
 ![AddonScriptAdd][ref-dsv-mgr]
 
 This frame is designed, so the user can access the external [DSV pluggable databases][ref-dsv-dir] list on the local machine the game instance is running on. It is opened via right-clicking the [`ExportDB` button](https://github.com/dvdvideo1234/TrackAssemblyTool/wiki/Additional-features#frequent-pieces-list-access-frame-attack2--def-hit-world-right-mouse-button-) ( when `trackassembly_exportdb` is set to `1` ) and a direct representation of the [DSV external database list located here][ref-dsv]. It contains all the currently available external database information and if they are active or not. The elements are explained below what they do:
-  1. **The active column**
+  1. **The active column**  
 This shows whenever a given database unique prefix is active or not. If it's active, then it is not commented in the file using the `#` token.
   2. **This database prefix column**  
 This stores the unique prefix key for every database attached. They are for the external database sent to the system and must be sequential and mandatory.
@@ -51,7 +51,7 @@ It contains the user nickname and current tool version the client is running. Yo
 Selecting this will mark it for further context manipulation
   6. **This displays the current mouse hovered line**  
 Derived from the DSV file for the unique database prefix. You can right-click on it to open the context menu `(7)` and show various option related to its DSV management.
-  4. **This is the context menu being shown when the line `(6)` gets right-clicked**
+  4. **This is the context menu being shown when the line `(6)` gets right-clicked**  
 It is generally used to preform various tasks. Its task list will supports and is not limited to:
      * Toggle the DSV source ON/OFF to activate it
      * Copy various values like the box data for example
