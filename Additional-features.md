@@ -53,20 +53,20 @@ Selecting this will mark it for further context manipulation
 Derived from the DSV file for the unique database prefix. You can right-click on it to open the context menu `(7)` and show various option related to its DSV management.
   4. **This is the context menu being shown when the line `(6)` gets right-clicked**
 It is generally used to preform various tasks. Its task list will supports and is not limited to:
-   * Toggle the DSV source ON/OFF to activate it
-   * Copy various values like the box data for example
-   * Current selected line manipulation. Add, create, delete.
-   * Move the selected line up/down, top/bottom
-   * Manage DSV attached table contents for each table present
-  11. **Toggle manipulation**  
+     * Toggle the DSV source ON/OFF to activate it
+     * Copy various values like the box data for example
+     * Current selected line manipulation. Add, create, delete.
+     * Move the selected line up/down, top/bottom
+     * Manage DSV attached table contents for each table present
+  8. **Toggle manipulation**  
 This text entry is used when you need to toggle ON/OFF the modified/created line. Enter `V` for enable and everything else for disable.
-  12. **Unique prefix manipulation**  
+  9. **Unique prefix manipulation**  
 This text entry is used when you need to change the unique prefix for the modified/created line. It is mandatory and does not contain spaces.
-  13. **Unique prefix manipulation**  
+  10. **Source manipulation**  
 This text entry usually contains some custom `source` marker who or what has added the DSV. It is not mandatory and can be even empty.
-  12. **Import button**  
+  11. **Import button**  
 Click on this button to automatically read the [DSV file][ref-dsv] and populate the list view with its contents
-  13. **Export button**  
+  12. **Export button**  
 Click on this button to export the current state of the list view to the [DSV file list][ref-dsv]
 
 [![](https://img.youtube.com/vi/iXpKELCzgHU/1.jpg)](http://www.youtube.com/watch?v=iXpKELCzgHU "")
