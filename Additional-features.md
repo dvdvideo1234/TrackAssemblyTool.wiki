@@ -193,8 +193,8 @@ finished. That's how this update was born which basically adds a TA complained t
 This list is later looped by the server to see are there any tasks to be done and does them. When a player
 has already submitted a queue task, he must wait for the server to do all the player requests that came
 before him and cannot start another task as the items are registered per player so it will return that
-the server is busy because it is currently about to process his request unless via `trackassembly_enmultask` the multitasking is enabled. Every server-based task has
-dedicated data place, player and arguments.
+the server is busy because it is currently about to process his request unless via `trackassembly_enmultask`
+the multitasking is enabled. Every server-based task has dedicated data place, player and arguments.
 
 ### Curved track generation
 
@@ -206,6 +206,18 @@ This curve is later fitted with straight segments of the model which are automat
 [![](https://img.youtube.com/vi/3Ws6Jh3JUew/1.jpg)](https://youtu.be/3Ws6Jh3JUew?t=201 "")
 [![](https://img.youtube.com/vi/3Ws6Jh3JUew/2.jpg)](https://youtu.be/3Ws6Jh3JUew?t=201 "")
 [![](https://img.youtube.com/vi/3Ws6Jh3JUew/3.jpg)](https://youtu.be/3Ws6Jh3JUew?t=201 "")
+
+### Apply super-elevation while curving
+
+This feature is used by all the interpolation curving modes. Is is located in the user utilities and
+controls the how much dynamic tilt is applied among the generated curve track for each segment. When
+the user places a node it automatically updates the previous node's normal vector by calculating how
+much the track is curving and tilts it relative to the line defined between the current ( `N` ) 
+node and the third one down the stack ( `N-2` )
+
+[![](https://img.youtube.com/vi/GfbE3Re117k/1.jpg)](https://youtu.be/GfbE3Re117k?t=0 "")
+[![](https://img.youtube.com/vi/GfbE3Re117k/2.jpg)](https://youtu.be/GfbE3Re117k?t=0 "")
+[![](https://img.youtube.com/vi/GfbE3Re117k/3.jpg)](https://youtu.be/GfbE3Re117k?t=0 "")
 
 ### Flip over normal position and angle
 
