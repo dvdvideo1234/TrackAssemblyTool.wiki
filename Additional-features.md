@@ -209,7 +209,7 @@ This curve is later fitted with straight segments of the model which are automat
 
 ### Apply super-elevation while curving
 
-This feature is used by all the interpolation curving modes. Is is located in the user utilities and
+This feature is used by all the interpolation curving modes. It is located in the user utilities and
 controls the how much dynamic tilt is applied among the generated curve track for each segment. When
 the user places a node it automatically updates the previous node's normal vector by calculating how
 much the track is curving and tilts it relative to the line defined between the current ( `N` ) 
