@@ -42,7 +42,7 @@ You can trigger these limits independently from one another. For example:
 
 *Note: If you want a server with many props and fewer tracks, then lower down the value of
 `maxasmtracks`. The default value is 1500 for `maxasmtracks` to rely on the props limit. Some
-tracks when spawned will trigger creation for additional props like the additions for example*
+tracks when spawned will trigger creation for [additional props][ref-add] like the Shinji's for example.*
 
 ### How can I control errors when the clients are flooding my server with rails, and stacking/spawning outside of the map bounds?
 Easy. Just set `trackassembly_bnderrmod` to one of the following values
@@ -57,3 +57,5 @@ Other values will be treated as `LOG`. But remember young samurai, this variable
 and because of that you can only access it via the single-player or set it in the `server.vdf` gmod
 start-up file. May the force be with you and your server !
 *<br>Note: The error is logged if the logs are enabled !*
+
+[ref-add]: https://github.com/dvdvideo1234/TrackAssemblyTool/wiki/Additional-features#dealing-with-track-pieces-additions
