@@ -69,7 +69,7 @@ To disable an addon from loading its pieces in the database, you can always comm
 hashtag `#` in front of the line definition that you want disabled. The addon registered multiple
 times will not be loaded on start-up until the user makes a review of the auto-load list for the
 repeating sequences for the given prefix. The adding is done using the function `RegisterDSV`.
-Beware that you need a lock file not to add the same addon on both client and server.
+Beware that you need a lock file not to add the same addon on both client and server during single-player.
 After this is ready you must add your pieces. You must create your own Lua file which generates
 the table data in `DSV` format ( tab delimited ). There is this `SynchronizeDSV`
 function, which does exactly that. It's always good to have the pieces table used for a locking file.
