@@ -21,6 +21,7 @@ Please also, it is nice to keep the project convention and use two [spaces][ref-
 a [tab][ref-tab] and [Linux line endings][ref-newline] **LF** with [BOM][ref-utf8-wiki-bom] ( ex. [Notepad++][ref-npp] ).
 
 ![LF-BOM][ref-utf8-npp-bom]
+
 Now, change the language used by the game ( cvar `gmod_language` ) to your native. Done!
 
 ### Translation credits. All the people helped by translating the script
