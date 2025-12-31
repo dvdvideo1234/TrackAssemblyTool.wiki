@@ -25,7 +25,7 @@ This is done using the console variables below:
   when `1` is written. The value is converted to boolean and cached automatically.
 
 ### How to enable the logging stream *for debug purposes*?
- 1. Open the console using the `` ` `` under the `ECS` key.
+ 1. Open [the console][ref-en-con] using the `` ` `` under the `ECS` key.
  2. Paste `trackassembly_logsmax 10000` and hit enter to set the maximum log lines in the file
  3. Paste `trackassembly_logfile 1` and hit enter to enable [this log file][ref-format-log] to stream into.
  4. Paste `trackassembly_devmode 1` and hit enter to enable the developer mode
@@ -34,7 +34,7 @@ This is done using the console variables below:
  8. Paste `trackassembly_devmode 0` and hit enter to disable the developer mode
 
 ### How to disable the logging stream *for faster execution*?
- 1. Open the console using the `` ` `` under the `ECS` key.
+ 1. Open [the console][ref-en-con] using the `` ` `` under the `ECS` key.
  2. Paste `trackassembly_logsmax 0` and hit enter to set the maximum log lines in the file
  3. Paste `trackassembly_logfile 0` and hit enter to disable [this log file][ref-format-log] to stream into.
  4. Paste `trackassembly_devmode 1` and hit enter to enable the developer mode
@@ -60,6 +60,7 @@ There are the types of logging settings, where the file `<suffix>` matches it wi
 
 These are [mine][ref-mine] if you want to take a look at how to create one.
 
+[ref-en-con]: https://steamcommunity.com/sharedfiles/filedetails/?id=627640216
 [ref-set]: https://github.com/dvdvideo1234/TrackAssemblyTool/tree/master/data/trackassembly/set
 [ref-mine]: https://github.com/dvdvideo1234/TrackAssemblyTool/blob/master/data/trackassembly/set/trackasmlib_slskip.txt
 [ref-format-log]: https://github.com/dvdvideo1234/TrackAssemblyTool/blob/master/data/trackassembly/trackasmlib_log.txt
