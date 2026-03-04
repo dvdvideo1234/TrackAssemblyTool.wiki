@@ -10,12 +10,12 @@ That way your custom track pieces are not divided and are inside the general dat
   8. [Excel 2010] `File` -> `Save As` -> Navigate to the `DSV` folder if you are not in there already
   9. [Excel 2010] File name: `*TRACKASSEMBLY_PIECES.txt`
   10. [Excel 2010] Save as type: `Text (Tab delimited)(*.txt)`
-  11. [Excel 2010] Replace it if you must (don't worry you can always generate it again ( points 2. and 3. )
-  12. [Excel 2010] It will prompt you that the file you are saving does contain features not compatible with `TAB Delimited` format
+  11. [Excel 2010] Replace it if you must (don't worry, you can always generate it again ( points 2. and 3. )
+  12. [Excel 2010] It will prompt you that the file you are saving does contain features not compatible with the `TAB Delimited` format
   13. [Excel 2010] Click `Yes` and close Excel
   14. [Excel 2010] It will want you to save it again, so just click `Don't Save`
   15. [Excel 2010] You are good to go
-If you have trouble with this step by step tutorial, maybe [this](https://www.youtube.com/watch?v=Pz0_RGwgfaY) will help
+If you have trouble with this step-by-step tutorial, maybe [this](https://www.youtube.com/watch?v=Pz0_RGwgfaY) will help
 
 [![](http://img.youtube.com/vi/Pz0_RGwgfaY/1.jpg)](http://www.youtube.com/watch?v=Pz0_RGwgfaY "")
 [![](http://img.youtube.com/vi/Pz0_RGwgfaY/2.jpg)](http://www.youtube.com/watch?v=Pz0_RGwgfaY "")
@@ -47,9 +47,8 @@ Let's call the `<database_prefix>` `MyStuff_` ( what's added ) and your addon na
       * The closing sequence for the definition is `]===]` `(3)` and it means that the definition ends.
       * Between `(1)` and `(2)` you must have the addon name (ex. [John Doe](https://www.imdb.com/title/tt0115320/)'s track pack).
       * Between `(2)` and `(3)` you must have an actual Lua function written as a string
-`function(m) ( do some stuff ) end`, where the `m` parameter is dynamically populated with the track piece model path. You must use that value to extract the category you need. Usually, this is one of the [sub-directories of the model](https://github.com/dvdvideo1234/TrackAssemblyTool/blob/master/data/trackassembly/dsv/Test_s_track_packTRACKASSEMBLY_CATEGORY.txt)
-      * This function usually returns two values. The first is an array of strings or a single string `p` that defines the path to the piece in the tool tree. The second one is the string `n` you can use to override the track piece name.
-    path or piece prefix/suffix
+`function(m) ( do some stuff ) end`, where the `m` parameter is dynamically populated with the track piece model path. You must use that value to extract the category you need. Usually, this is one of the [sub-directories of the model](https://github.com/dvdvideo1234/TrackAssemblyTool/blob/master/data/trackassembly/dsv/Test_s_track_packTRACKASSEMBLY_CATEGORY.txt) path or piece prefix/suffix.
+      * This function usually returns two values. The first is an array of strings or a single string `p` that defines the path to the piece in the tool tree. The second one is the string `n`, which you can use to override the track piece name.
   6. Open the file `dsv/MyStuff_TRACKASSEMBLY_ADDITIONS.txt`
     **This is optional**! If it does not exist, then just create it. This file holds definitions for what props must be spawned with the track pieces. These are like scenery, buttons, and stuff.
     A good example of an addon which uses [ADDITIONS](https://github.com/dvdvideo1234/TrackAssemblyTool/blob/master/data/trackassembly/dsv/shinji85_s_railstrackassembly_additions.txt) parameters is `Shinji's track pack`
@@ -58,10 +57,10 @@ Let's call the `<database_prefix>` `MyStuff_` ( what's added ) and your addon na
     This part is done if you need additional physical properties.
 
 *Note: After adding these models, the database can be exported again.
-This will generate export data, that can be located under `../data/trackassembly/exp/`
-If you want me to review your custom models/addon, please provide these inserts to me.
+This will generate export data that can be located under `../data/trackassembly/exp/`
+If you want me to review your custom models/addons, please provide these inserts to me.
 Whether it is for PIECES, ADDITIONS, PHYSPROPERTIES, these files will be generated with
-the instance prefix also `( cl_*.txt and sv_*.txt )`. **Please provide me the client-side file.***
+the instance prefix also `( cl_*.txt and sv_*.txt )`. **Please provide me with the client-side file.***
 
 ### How can I make a script that synchronizes the database of my track pack?
 You must add your addon to the auto-load pieces list located in `/data/trackassembly/set/trackasmlib_dsv.txt`
@@ -70,7 +69,7 @@ To disable an addon from loading its pieces in the database, you can always comm
 hashtag `#` in front of the line definition that you want disabled. The addon registered multiple
 times will not be loaded on start-up until the user makes a review of the auto-load list for the
 repeating sequences for the given prefix. The addition is done using the function `RegisterDSV`.
-Beware that you need a lock file not to add the same addon on both the client and server during single-player.
+Beware that you need a lock file not to add the same addon to both the client and server during single-player.
 After this is ready, you must add your pieces. You must create your own Lua file, which generates
 the table data in `DSV` format [`tab delimited`](https://en.wikipedia.org/wiki/Tab-separated_values). There is this `SynchronizeDSV`
 function, which does exactly that. It's always good to have the pieces table used for a locking file.
