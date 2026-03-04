@@ -47,7 +47,8 @@ Let's call the `<database_prefix>` `MyStuff_` ( what's added ) and your addon na
       * The closing sequence for the definition is `]===]` `(3)` and it means that the definition ends.
       * Between `(1)` and `(2)` you must have the addon name (ex. [John Doe](https://www.imdb.com/title/tt0115320/)'s track pack).
       * Between `(2)` and `(3)` you must have an actual Lua function written as a string
-`function(m) ( do some stuff ) end`, where the `m` parameter is dynamically populated with the track piece model path. You must use that value to extract the category you need. Usually, this is one of the [sub-directories of the model](https://github.com/dvdvideo1234/TrackAssemblyTool/blob/master/data/trackassembly/dsv/Test_s_track_packTRACKASSEMBLY_CATEGORY.txt). This function usually returns two values. The first is an array of strings or a single string that defines the path to the piece in the tool tree. The second one is the string you can use to override the track piece name.
+`function(m) ( do some stuff ) end`, where the `m` parameter is dynamically populated with the track piece model path. You must use that value to extract the category you need. Usually, this is one of the [sub-directories of the model](https://github.com/dvdvideo1234/TrackAssemblyTool/blob/master/data/trackassembly/dsv/Test_s_track_packTRACKASSEMBLY_CATEGORY.txt)
+      * This function usually returns two values. The first is an array of strings or a single string `p` that defines the path to the piece in the tool tree. The second one is the string `n` you can use to override the track piece name.
     path or piece prefix/suffix
   6. Open the file `dsv/MyStuff_TRACKASSEMBLY_ADDITIONS.txt`
     **This is optional**! If it does not exist, then just create it. This file holds definitions of what props must be spawned with the track pieces. These are like scenery, buttons, and stuff.
