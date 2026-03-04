@@ -27,33 +27,33 @@ The track pack creators use this method to add their custom track models in the 
 via [Lua script](https://github.com/dvdvideo1234/TrackAssemblyTool/wiki/Database-extension#how-can-i-make-a-script-which-synchronizes-the-database-of-my-track-pack).
 Let's call the `<database_prefix>` `MyStuff_` ( what's added ) and your addon name `John Doe's track pack` ( who has added it a.k.a the data exporter )
   1. Navigate to `..common/GarrysMod/garrysmod/data/trackassembly`
-  2. Open the file `trackasmlib_dsv.txt`. If it does not exist then just create it.
-      * You can always comment an addon to prevent it from loading its pieces to the database via `#`
-        a hashtag symbol in front of the line which you want disabled.
+  2. Open the file `trackasmlib_dsv.txt`. If it does not exist, then just create it.
+      * You can always comment out an addon to prevent it from loading its pieces to the database via `#`
+        a hashtag symbol in front of the line that you want disabled.
   3. Inside the file, you just have to add the content `<database_prefix>[TAB symbol]<data_exporter>`
       * For the example above you will have `MyStuff_[-->]John Doe's track pack`
       * The second value is **optional**, but you will need a tab symbol to separate these
         two if you put it there. If you don't put it, you need only the prefix
   4. Open the file `dsv/MyStuff_TRACKASSEMBLY_PIECES.txt`
-    If it does not exist then just create it. This file is mandatory. Now insert
+    If it does not exist, then just create it. This file is mandatory. Now insert
     [your track piece models](https://github.com/dvdvideo1234/TrackAssemblyTool/blob/master/data/trackassembly/dsv/Test_s_track_packTRACKASSEMBLY_PIECES.txt)
     and they will be loaded during the tool initialization
   5. Open the file `dsv/MyStuff_TRACKASSEMBLY_CATEGORY.txt`. If it does not exist then just create it.
     **This is optional!** It is done when you want to use classification categories for your database
-    The format contains open definition delimiter, closing one and a separator.
+    The format contains an open definition delimiter, a closing one, and a separator.
     Between these, you must have your addon name and a function defined as a string.
       * The token opening the definition is `[===[` `(1)`
       * The token used for delimiter is `===` `(2)`.
       * The closing sequence for the definition is `]===]` `(3)` and it means that the definition ends.
       * Between `(1)` and `(2)` you must have the addon name (ex. [John Doe](https://www.imdb.com/title/tt0115320/)'s track pack).
       * Between `(2)` and `(3)` you must have an actual Lua function written as a string
-    `function(m) ( do some stuff ) end`, where the `m` parameter is dynamically populated with the track piece model path. You must use that value to extract the category you need. Usually, this is one of the [sub-directories of the model](https://github.com/dvdvideo1234/TrackAssemblyTool/blob/master/data/trackassembly/dsv/Test_s_track_packTRACKASSEMBLY_CATEGORY.txt)
+`function(m) ( do some stuff ) end`, where the `m` parameter is dynamically populated with the track piece model path. You must use that value to extract the category you need. Usually, this is one of the [sub-directories of the model](https://github.com/dvdvideo1234/TrackAssemblyTool/blob/master/data/trackassembly/dsv/Test_s_track_packTRACKASSEMBLY_CATEGORY.txt). This function usually returns two values. The first is an array of strings or a single string that defines the path to the piece in the tool tree. The second one is the string you can use to override the track piece name.
     path or piece prefix/suffix
   6. Open the file `dsv/MyStuff_TRACKASSEMBLY_ADDITIONS.txt`
-    **This is optional**! If it does not exist then just create it. This file holds definitions of what props must be spawned with the track pieces. These are like scenery, buttons, and stuff.
+    **This is optional**! If it does not exist, then just create it. This file holds definitions of what props must be spawned with the track pieces. These are like scenery, buttons, and stuff.
     A good example of an addon which uses [ADDITIONS](https://github.com/dvdvideo1234/TrackAssemblyTool/blob/master/data/trackassembly/dsv/cl_TRACKASSEMBLY_ADDITIONS.txt) parameters is `Shinji's track pack`
   7. Open the file `dsv/MyStuff_TRACKASSEMBLY_PHYSPROPERTIES.txt`
-    **This is optional**! If it does not exist then just create it.
+    **This is optional**! If it does not exist, then just create it.
     This part is done if you need additional physical properties.
 
 *Note: After adding these models, the database can be exported again.
