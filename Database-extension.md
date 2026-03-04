@@ -51,10 +51,10 @@ Let's call the `<database_prefix>` `MyStuff_` ( what's added ) and your addon na
       * This function usually returns two values. The first is an array of strings or a single string `p` that defines the path to the piece in the tool tree. The second one is the string `n` you can use to override the track piece name.
     path or piece prefix/suffix
   6. Open the file `dsv/MyStuff_TRACKASSEMBLY_ADDITIONS.txt`
-    **This is optional**! If it does not exist, then just create it. This file holds definitions of what props must be spawned with the track pieces. These are like scenery, buttons, and stuff.
-    A good example of an addon which uses [ADDITIONS](https://github.com/dvdvideo1234/TrackAssemblyTool/blob/master/data/trackassembly/dsv/cl_TRACKASSEMBLY_ADDITIONS.txt) parameters is `Shinji's track pack`
+    **This is optional**! If it does not exist, then just create it. This file holds definitions for what props must be spawned with the track pieces. These are like scenery, buttons, and stuff.
+    A good example of an addon which uses [ADDITIONS](https://github.com/dvdvideo1234/TrackAssemblyTool/blob/master/data/trackassembly/dsv/shinji85_s_railstrackassembly_additions.txt) parameters is `Shinji's track pack`
   7. Open the file `dsv/MyStuff_TRACKASSEMBLY_PHYSPROPERTIES.txt`
-    **This is optional**! If it does not exist, then just create it.
+    **This is optional**! If it does not exist, then create it.
     This part is done if you need additional physical properties.
 
 *Note: After adding these models, the database can be exported again.
@@ -63,22 +63,22 @@ If you want me to review your custom models/addon, please provide these inserts 
 Whether it is for PIECES, ADDITIONS, PHYSPROPERTIES, these files will be generated with
 the instance prefix also `( cl_*.txt and sv_*.txt )`. **Please provide me the client side file.***
 
-### How can I make a script which synchronizes the database of my track pack?
+### How can I make a script that synchronizes the database of my track pack?
 You must add your addon to the auto-load pieces list located in `/data/trackassembly/set/trackasmlib_dsv.txt`
 This registers your `*.txt` files for automatic database insertion during tool script initialization.
 To disable an addon from loading its pieces in the database, you can always comment it via a
 hashtag `#` in front of the line definition that you want disabled. The addon registered multiple
 times will not be loaded on start-up until the user makes a review of the auto-load list for the
-repeating sequences for the given prefix. The adding is done using the function `RegisterDSV`.
-Beware that you need a lock file not to add the same addon on both client and server during single-player.
-After this is ready you must add your pieces. You must create your own Lua file which generates
-the table data in `DSV` format ( tab delimited ). There is this `SynchronizeDSV`
+repeating sequences for the given prefix. The addition is done using the function `RegisterDSV`.
+Beware that you need a lock file not to add the same addon on both the client and server during single-player.
+After this is ready you must add your pieces. You must create your own Lua file, which generates
+the table data in `DSV` format ['tab delimited'](https://en.wikipedia.org/wiki/Tab-separated_values). There is this `SynchronizeDSV`
 function, which does exactly that. It's always good to have the pieces table used for a locking file.
 If you want to use categories for your custom pieces list, you must use the `ExportCategory` function.
-Every question you may have for creating such script is explained in the example below,
+Every question you may have for creating such a script is explained in the example below,
 where you have to call it on auto-run. For example: `your_addon/lua/autorun/your_script.lua`
 [like this](https://github.com/dvdvideo1234/TrackAssemblyTool/blob/master/data/trackassembly/set/z_autorun_%5Btrackassembly%5D.txt).
-After you test your script and it does work with TA you can add it to your track pack,
-upload it to the workshop without any hassle as it is `*.lua` file and it will not be rejected.
-*Note: When all your script goes according to the plan you will have this:*
+After you test your script and it does work with TA, you can add it to your track pack,
+upload it to the workshop without any hassle, as it is a `*.lua` file, and it will not be rejected.
+*Note: When all your script goes according to the plan, you will have this:*
 ![AddonScriptAdd](https://raw.githubusercontent.com/dvdvideo1234/TrackAssemblyTool/master/data/trackassembly/tools/pictures/track_addon.jpg)
