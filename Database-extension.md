@@ -61,7 +61,7 @@ Let's call the `<database_prefix>` `MyStuff_` ( what's added ) and your addon na
 This will generate export data, that can be located under `../data/trackassembly/exp/`
 If you want me to review your custom models/addon, please provide these inserts to me.
 Whether it is for PIECES, ADDITIONS, PHYSPROPERTIES, these files will be generated with
-the instance prefix also `( cl_*.txt and sv_*.txt )`. **Please provide me the client side file.***
+the instance prefix also `( cl_*.txt and sv_*.txt )`. **Please provide me the client-side file.***
 
 ### How can I make a script that synchronizes the database of my track pack?
 You must add your addon to the auto-load pieces list located in `/data/trackassembly/set/trackasmlib_dsv.txt`
@@ -71,8 +71,8 @@ hashtag `#` in front of the line definition that you want disabled. The addon re
 times will not be loaded on start-up until the user makes a review of the auto-load list for the
 repeating sequences for the given prefix. The addition is done using the function `RegisterDSV`.
 Beware that you need a lock file not to add the same addon on both the client and server during single-player.
-After this is ready you must add your pieces. You must create your own Lua file, which generates
-the table data in `DSV` format ['tab delimited'](https://en.wikipedia.org/wiki/Tab-separated_values). There is this `SynchronizeDSV`
+After this is ready, you must add your pieces. You must create your own Lua file, which generates
+the table data in `DSV` format [`tab delimited`](https://en.wikipedia.org/wiki/Tab-separated_values). There is this `SynchronizeDSV`
 function, which does exactly that. It's always good to have the pieces table used for a locking file.
 If you want to use categories for your custom pieces list, you must use the `ExportCategory` function.
 Every question you may have for creating such a script is explained in the example below,
