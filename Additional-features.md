@@ -80,16 +80,16 @@ Click on this button to export the current state of the list view to the [DSV fi
 The default editor was set to Luapad, however, the user may prefer something else. That's why the following panel was
 created, which helps the user see which editor is available, installed, and potentially be used for editing DSV
 file contents. The default editor is controlled by the convar `trackassembly_texteditid`. When its value is set to zero,
-it means that no editor has been selected yet, and when editing, it will open this here panel to choose one for you.
-You can always open this panel at any time via IN_SPEED (Default SHIFT) while clicking on the context menu for editing a given table.
+it means that no editor has been selected yet, and when editing, it will open this panel here to choose one for you.
+You can always open this panel via [`IN_SPEED (Default SHIFT)`][ref-in-enum] by clicking the context menu when editing a table.
 Here is the description of the elements by columns and what they do:
   1. **Selection status** The first column will store the status of the editor and whether it is currently enabled and used as the default
-one. You can select only one default editor at a time. Selecting two editors is not possible, as the previous one will be deselected.
+one. You can select only one default editor at a time. You cannot select two editors, as the previous one will be deselected.
   2. **Installed status** This column stores the install status of the addon that supports the given editor. If the addon linked
 to this editor is not installed, the activation checkbox (1) will be greyed out and cannot be interacted with.
   3. **Source link** This button is used to guide you to the addon that includes the given editor. Its name will display the
 addon that includes the content editor in question. Left-click will open the dedicated addon page, right-click will copy the
-page URL into the clipboard. Pressing IN_SPEED (Default SHIFT) will use the development links instead of the install links
+page URL into the clipboard. Pressing [`IN_SPEED (Default SHIFT)`][ref-in-enum] will use the development links instead of the install links
 for both cases. Development links are used if you need to see the source code of the editor
 
 ### Physgun snapping feature
@@ -134,10 +134,10 @@ This panel also includes a snap increment/decrement, where the angular amount is
 convar `trackassembly_incsnpang` and the linear amount is controlled by `trackassembly_incsnplin`
 Here are the dedicated button functionalities and what they do:
 ```
-<>    : Mouse left click decrements the slider, right click increments it
+<>    : Mouse left-click decrements the slider; right-click increments it
 +/-   : Reverses the sign of the slider if its value is different than zero
 @M    : Stores the slider into the user's clipboard. Left-click to paste and right-click to copy
-@D    : Updates the slider value to the default. Left-click to update and right to copy
+@D    : Updates the slider value to the default. Left-click to update and right-click to copy
 @45   : Snaps the slider to 45 degrees magnitude. Left-click for negative and right-click for positive
 @90   : Snaps the slider to 90 degrees magnitude. Left-click for negative and right-click for positive
 @135  : Snaps the slider to 135 degrees magnitude. Left-click for negative and right-click for positive
@@ -180,7 +180,7 @@ and use a radial menu for working mode selection. You can see it in action below
 Sometimes the user cannot predict where exactly the physics gun snapped piece will go when adjusting the
 additional position and angle offsets. That's why some kind of extended drawing was needed. The hook
 `DRAW_PHYSGUN` automatically draws the spawn structure while extracting the position and angle from the
-table to precisely show where the piece position will go and what angle will be used when snapping.
+table to precisely show where the piece will go and what angle will be used when snapping.
 When the user has enabled ghosting via `trackassembly_ghostcnt`, the hook will draw an additional ghost
 stack filled with only one single prop client-side to assist the user in the 3D space.
 
@@ -284,4 +284,6 @@ the regular quarter-circle arc that most of the track packs use nowadays.
 [ref-dsv-mgr]: https://raw.githubusercontent.com/dvdvideo1234/TrackAssemblyTool/master/data/trackassembly/tools/pictures/dsv_manager.jpg
 [ref-freequent]: https://raw.githubusercontent.com/dvdvideo1234/TrackAssemblyTool/master/data/trackassembly/tools/pictures/frequent_pieces.jpg
 [ref-dsv-editor]: https://github.com/dvdvideo1234/TrackAssemblyTool/blob/work-spiral/data/trackassembly/tools/pictures/dsv_editor.jpg
+[ref-in-enum]: https://wiki.facepunch.com/gmod/Enums/KEY
+
 
