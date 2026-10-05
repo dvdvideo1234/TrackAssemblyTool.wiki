@@ -87,7 +87,7 @@ Here is the description of the elements by columns and what they do:
   1. **Selection status** The first column will store the status of the editor and whether it is currently enabled and used as the default
 one. You can select only one default editor at a time. You cannot select two editors, as the previous one will be deselected.
   2. **Installed status** This column stores the installation status of the addon that supports the given editor. If the addon linked
-to this editor is not installed, the activation checkbox (1) will be greyed out and cannot be interacted with.
+to this editor is not installed, the activation checkbox `(1)` will be greyed out and cannot be interacted with.
   3. **Source link** This button is used to guide you to the addon that includes the given editor. Its name will display the
 addon that includes the content editor in question. Left-click will open the dedicated addon page, right-click will copy the
 page URL into the clipboard. Pressing [`KEY_LSHIFT (Default SHIFT)`][ref-in-enum] will use the development links instead of the install links
