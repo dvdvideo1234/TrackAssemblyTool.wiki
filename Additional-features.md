@@ -41,7 +41,7 @@ It is generally used to perform various tasks, but in this case, it will copy an
 
 This frame is designed so that the user can access the external [DSV pluggable databases][ref-dsv-dir] list on the local machine the game instance is running on. It is opened via right-clicking the [`ExportDB` button](https://github.com/dvdvideo1234/TrackAssemblyTool/wiki/Additional-features#frequent-pieces-list-access-frame-attack2--def-hit-world-right-mouse-button-) ( when `trackassembly_exportdb` is set to `1` ) and is a direct representation of the [DSV external database list located here][ref-dsv]. It contains all the currently available external database information and whether they are active or not. To close it, just click the form `[X]` like in a normal window button or use the shortcut `[ALT + E]`. The elements are explained below, along with what they do:
   1. **The active column**  
-This shows whether a given database unique prefix is active or not. If it's active, then it is not commented in the file using the `#` token.
+This shows whether a given database unique prefix is active or not. If it's active, then it is not commented out in the file using the `#` token.
   2. **This database prefix column**  
 This stores the unique prefix key for every attached database. They are for the external database sent to the system and must be sequential and mandatory.
   3. **This is the current line source**  
@@ -51,7 +51,7 @@ It contains the user nickname and the current tool version the client is running
   5. **This is the current database**  
 Selecting this will mark it for further context manipulation
   6. **This displays the current mouse-hovered line**  
-Derived from the DSV file for the unique database prefix. You can right-click on it to open the context menu `(7)` and show various option related to its DSV management.
+Derived from the DSV file for the unique database prefix. You can right-click on it to open the context menu `(7)` and show various options related to its DSV management.
   4. **This is the context menu being shown when the line `(6)` gets right-clicked**  
 It is generally used to perform various tasks. Its task list includes, but is not limited to:
      * Toggle the DSV source ON/OFF to activate it
@@ -82,6 +82,7 @@ created, which helps the user see which editor is available, installed, and pote
 file contents. The default editor is controlled by the convar `trackassembly_texteditid`. When its value is set to zero,
 it means that no editor has been selected yet, and when editing, it will open this panel here to choose one for you.
 You can always open this panel via [`KEY_LSHIFT (Default SHIFT)`][ref-in-enum] by clicking the context menu when editing a table.
+To close it, just click the form `[X]` like in a normal window button or use the shortcut `[ALT + E]`.
 Here is the description of the elements by columns and what they do:
   1. **Selection status** The first column will store the status of the editor and whether it is currently enabled and used as the default
 one. You can select only one default editor at a time. You cannot select two editors, as the previous one will be deselected.
