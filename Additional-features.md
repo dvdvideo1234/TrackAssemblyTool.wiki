@@ -3,23 +3,23 @@
 
 This frame is designed so that the user can access the most frequent pieces
 on the server every time they are needed. In multiplayer, many users will
-populate this list rather than only one user in a single player game. Sorting the list
+populate this list rather than only one user in a single-player game. Sorting the list
 can be performed by clicking the top of the column where the name is displayed. You can copy
 any value in this list except for the model, which is copied by selecting a line from
 the list. To close it, just click the form `[X]` like in a normal window button or use the shortcut `[ALT + E]`.
 You can see what each panel element is used for in the list below:
   1. **Database export button.**  
-Left click is used to export the client-side generic database as an external file. The file unique prefix starts with `[generic]_` and the result data is [located here][ref-dir-exp]. You can also press `SHIFT` while issuing the export to generate an auto-run configuration file for the
-type selected. When no line is chosen, the script will use the type of the holder model. Right click is used to open the [`external DSV manager`](https://github.com/dvdvideo1234/TrackAssemblyTool/wiki/Additional-features#external-dsv-databases-panel-use--attack2--def-hit-world-e--right-mouse-button-). 
-Keep in mind that the user has to set `trackassembly_exportdb 1` from this to work.
+Left-click is used to export the client-side generic database as an external file. The file's unique prefix starts with `[generic]_` and the result data is [located here][ref-dir-exp]. You can also press `SHIFT` while issuing the export to generate an auto-run configuration file for the
+type selected. When no line is chosen, the script will use the type of the holder model. Right-click is used to open the [`external DSV manager`](https://github.com/dvdvideo1234/TrackAssemblyTool/wiki/Additional-features#external-dsv-databases-panel-use--attack2--def-hit-world-e--right-mouse-button-). 
+Keep in mind that the user has to set `trackassembly_exportdb 1` for this to work.
   2. **This combo box contains a list of columns for which a search can be made**  
 Using the [Lua pattern](https://www.lua.org/pil/20.2.html) written in `(3)`. The result is displayed in the list view columns database below `(5)`, `(6)`, `(7)` and `(8)` containing the matched records.
   3. **The text field entry**  
-Accepts [Lua pattern](https://www.lua.org/pil/20.2.html) from the user input and when `ENTER` is pressed, searches in the list view column selected by `(3)` to match the pattern with. The result will populate the list view only with the matched data rows in `(5)`, `(6)`, `(7)` or `(8)`. 
+Accepts [Lua pattern](https://www.lua.org/pil/20.2.html) from the user input, and when `ENTER` is pressed, searches in the list view column selected by `(3)` to match the pattern. The result will populate the list view only with the matched data rows in `(5)`, `(6)`, `(7)` or `(8)`. 
   4. **This is the title of the frame.**  
 It contains the user nickname and the current tool version the client is running. You can check for the version here.
   5. **The `Used` column**  
-Contains the amount of time in seconds the piece stays in the cache, taken as a difference between the cache read request and the
+Contains the amount of time, in seconds, the piece stays in the cache, taken as the difference between the cache read request and the
 panel open invoke request.
   6. **The `End` column**  
 Contains the number of active track ends available on the piece for snapping. This will always be larger than zero.
@@ -39,33 +39,32 @@ It is generally used to perform various tasks, but in this case, it will copy an
 ### External DSV databases panel. Right-click the `ExportDB` button.
 ![AddonScriptAdd][ref-dsv-mgr]
 
-This frame is designed so that the user can access the external [DSV pluggable databases][ref-dsv-dir] list on the local machine the game instance is running on. It is opened via right-clicking the [`ExportDB` button](https://github.com/dvdvideo1234/TrackAssemblyTool/wiki/Additional-features#frequent-pieces-list-access-frame-attack2--def-hit-world-right-mouse-button-) ( when `trackassembly_exportdb` is set to `1` ) and a direct representation of the [DSV external database list located here][ref-dsv]. It contains all the currently available external database information and if they are active or not.
-To close it, just click the form `[X]` like in a normal window button or use the shortcut `[ALT + E]`. The elements are explained below, what they do:
+This frame is designed so that the user can access the external [DSV pluggable databases][ref-dsv-dir] list on the local machine the game instance is running on. It is opened via right-clicking the [`ExportDB` button](https://github.com/dvdvideo1234/TrackAssemblyTool/wiki/Additional-features#frequent-pieces-list-access-frame-attack2--def-hit-world-right-mouse-button-) ( when `trackassembly_exportdb` is set to `1` ) and is a direct representation of the [DSV external database list located here][ref-dsv]. It contains all the currently available external database information and whether they are active or not. To close it, just click the form `[X]` like in a normal window button or use the shortcut `[ALT + E]`. The elements are explained below, along with what they do:
   1. **The active column**  
 This shows whether a given database unique prefix is active or not. If it's active, then it is not commented in the file using the `#` token.
   2. **This database prefix column**  
-This stores the unique prefix key for every database attached. They are for the external database sent to the system and must be sequential and mandatory.
+This stores the unique prefix key for every attached database. They are for the external database sent to the system and must be sequential and mandatory.
   3. **This is the current line source**  
 It will display the origin file that is responsible for attaching the external database prefix given in `(2)`
   4. **This is the title of the frame**  
 It contains the user nickname and the current tool version the client is running. You can check for the version here.
   5. **This is the current database**  
 Selecting this will mark it for further context manipulation
-  6. **This displays the current mouse hovered line**  
+  6. **This displays the current mouse-hovered line**  
 Derived from the DSV file for the unique database prefix. You can right-click on it to open the context menu `(7)` and show various option related to its DSV management.
   4. **This is the context menu being shown when the line `(6)` gets right-clicked**  
-It is generally used to perform various tasks. Its task list will support and is not limited to:
+It is generally used to perform various tasks. Its task list includes, but is not limited to:
      * Toggle the DSV source ON/OFF to activate it
      * Copy various values, like the box data, for example
      * Current selected line manipulation. Add, create, delete.
      * Move the selected line up/down, top/bottom
      * Manage the DSV attached table contents for each table present
   8. **Toggle manipulation**  
-This text entry is used when you need to toggle ON/OFF the modified/created line. Enter `V` for enable and everything else for disable.
+This text entry is used when you need to toggle ON/OFF the modified/created line. Enter `V` to enable and everything else to disable.
   9. **Unique prefix manipulation**  
 This text entry is used when you need to change the unique prefix for the modified/created line. It is mandatory and does not contain spaces.
   10. **Source manipulation**  
-This text entry usually contains some custom `source` marker who or what has added the DSV. It is not mandatory and can even be empty.
+This text entry usually contains some custom `source` marker indicating who or what has added the DSV. It is not mandatory and can even be empty.
   11. **Import button**  
 Click on this button to automatically read the [DSV file][ref-dsv] and populate the list view with its contents
   12. **Export button**  
@@ -74,6 +73,24 @@ Click on this button to export the current state of the list view to the [DSV fi
 [![](https://img.youtube.com/vi/iXpKELCzgHU/1.jpg)](http://www.youtube.com/watch?v=iXpKELCzgHU "")
 [![](https://img.youtube.com/vi/iXpKELCzgHU/2.jpg)](http://www.youtube.com/watch?v=iXpKELCzgHU "")
 [![](https://img.youtube.com/vi/iXpKELCzgHU/3.jpg)](http://www.youtube.com/watch?v=iXpKELCzgHU "")
+
+### Choosing a desired DSV editor
+![DSVEditor][ref-dsv-editor]
+
+The default editor was set to Luapad, however, the user may prefer something else. That's why the following panel was
+created, which helps the user see which editor is available, installed, and potentially be used for editing DSV
+file contents. The default editor is controlled by the convar `trackassembly_texteditid`. When its value is set to zero,
+it means that no editor has been selected yet, and when editing, it will open this here panel to choose one for you.
+You can always open this panel at any time via IN_SPEED (Default SHIFT) while clicking on the context menu for editing a given table.
+Here is the description of the elements by columns and what they do:
+  1. **Selection status** The first column will store the status of the editor and whether it is currently enabled and used as the default
+one. You can select only one default editor at a time. Selecting two editors is not possible, as the previous one will be deselected.
+  2. **Installed status** This column stores the install status of the addon that supports the given editor. If the addon linked
+to this editor is not installed, the activation checkbox (1) will be greyed out and cannot be interacted with.
+  3. **Source link** This button is used to guide you to the addon that includes the given editor. Its name will display the
+addon that includes the content editor in question. Left-click will open the dedicated addon page, right-click will copy the
+page URL into the clipboard. Pressing IN_SPEED (Default SHIFT) will use the development links instead of the install links
+for both cases. Development links are used if you need to see the source code of the editor
 
 ### Physgun snapping feature
 
@@ -89,7 +106,7 @@ You can see it in action here:
 ### Ray intersection snapping feature
 
 When building a track layout, the user cannot place the curve piece precisely to obtain a smooth
-transition between two snapped pieces. For `45` or `90` degree curves eye-balling the track is very
+transition between two snapped pieces. For `45` or `90` degree curves, eyeballing the track is very
 hard because the user is looking at a projection of a 3D world over a flat 2D screen. This sometimes
 results in bad depth perception and makes it hard to connect two segments by freezing them in place. That's
 why a script was made to do just that. You can see it in action here:
@@ -98,18 +115,18 @@ why a script was made to do just that. You can see it in action here:
 [![](http://img.youtube.com/vi/1rsDHU79J50/2.jpg)](http://www.youtube.com/watch?v=1rsDHU79J50 "")
 [![](http://img.youtube.com/vi/1rsDHU79J50/3.jpg)](http://www.youtube.com/watch?v=1rsDHU79J50 "")
 
-### Dealing with track pieces additions
+### Dealing with track piece additions
 
 Additions are generally entities that have to be created and attached to the track piece spawned.
 They are often used as track needles, switching levers, and additional scenery. This is not to be mistaken
-with the [bodygroups](https://developer.valvesoftware.com/wiki/$bodygroup), which are visuals for an entity.
-A good example foran  additions database is `Shinji's track pack` and his switchers:
+for the [bodygroups](https://developer.valvesoftware.com/wiki/$bodygroup), which are visuals for an entity.
+A good example for an additions database is `Shinji's track pack` and his switchers:
 
 [![](http://img.youtube.com/vi/jKGBUNDMN6A/1.jpg)](http://www.youtube.com/watch?v=jKGBUNDMN6A "")
 [![](http://img.youtube.com/vi/jKGBUNDMN6A/2.jpg)](http://www.youtube.com/watch?v=jKGBUNDMN6A "")
 [![](http://img.youtube.com/vi/jKGBUNDMN6A/3.jpg)](http://www.youtube.com/watch?v=jKGBUNDMN6A "")
 
-### Button controlled slider panels
+### Button-controlled slider panels
 
 These items are introduced in the tool's major update derived from [merge request matrix POA][ref-pull-9].
 Their main purpose is for the user to be able to interact with the slider faster.
@@ -117,14 +134,14 @@ This panel also includes a snap increment/decrement, where the angular amount is
 convar `trackassembly_incsnpang` and the linear amount is controlled by `trackassembly_incsnplin`
 Here are the dedicated button functionalities and what they do:
 ```
-<>    : Mouse left click decrements the slider, right one increments it
+<>    : Mouse left click decrements the slider, right click increments it
 +/-   : Reverses the sign of the slider if its value is different than zero
-@M    : Stores the slider into the user's clipboard. Left click to paste and right to copy
-@D    : Updates the slider value to the default. Left click to update and right to copy
-@45   : Snaps the slider to 45 degrees magnitude. Left click for negative and right for positive
-@90   : Snaps the slider to 90 degrees magnitude. Left click for negative and right for positive
-@135  : Snaps the slider to 135 degrees magnitude. Left click for negative and right for positive
-@180  : Snaps the slider to 180 degrees magnitude. Left click for negative and right for positive
+@M    : Stores the slider into the user's clipboard. Left-click to paste and right-click to copy
+@D    : Updates the slider value to the default. Left-click to update and right to copy
+@45   : Snaps the slider to 45 degrees magnitude. Left-click for negative and right-click for positive
+@90   : Snaps the slider to 90 degrees magnitude. Left-click for negative and right-click for positive
+@135  : Snaps the slider to 135 degrees magnitude. Left-click for negative and right-click for positive
+@180  : Snaps the slider to 180 degrees magnitude. Left-click for negative and right-click for positive
 ```
 
 [![](http://img.youtube.com/vi/f14tG4MtP50/1.jpg)](http://www.youtube.com/watch?v=f14tG4MtP50 "")
@@ -133,9 +150,9 @@ Here are the dedicated button functionalities and what they do:
 
 ### Matrix-based interpolation snap and dynamic translations
 
-The matrix class in Garry's mod gives astonishing functionality related to [translation][ref-translation] and
+The matrix class in Garry's Mod gives astonishing functionality related to [translation][ref-translation] and
 [rotation][ref-rotation]. They can be represented in this case by a matrix, and so transforming a matrix
-is done by multiplying the source matrix by the rotation/translation matrix. In this case, when snapping the tool solves the
+is done by multiplying the source matrix by the rotation/translation matrix. In this case, when snapping, the tool solves the
 [matrix equation for the new basis][ref-matrix] `Spawn * Holder = Trace` where `Spawn`, `Holder` and `Trace` are matrices
 with dimensions `4x4`. The spawn matrix `Spawn` then becomes equal to `Spawn = Trace * Holder⁻¹`. When the equation is solved
 by the Gmod Lua API, the translation and rotation can be easily extracted. If you are searching for how to translate the script
@@ -151,7 +168,7 @@ The working mode switch drop-down menu is used quite often by the player during 
 the user must [open the spawn menu](https://wiki.garrysmod.com/page/Opening_The_Spawnmenu) and click on the working mode
 selection drop-down menu, then choose the working mode he/she needs. The radial menu is designed to be a micro-optimization
 of that process. By enabling it via a [console variable](https://github.com/dvdvideo1234/TrackAssemblyTool/wiki/Convar-tweaks)
-`trackassembly_enradmenu`, the payer can press its action key ( Currently [Mouse-3 `MOUSE_MIDDLE`](https://wiki.garrysmod.com/page/Enums/MOUSE) )
+`trackassembly_enradmenu`, the player can press its action key ( Currently [Mouse-3 `MOUSE_MIDDLE`](https://wiki.garrysmod.com/page/Enums/MOUSE) )
 and use a radial menu for working mode selection. You can see it in action below:
 
 [![](http://img.youtube.com/vi/fSQF3XCi2Ak/1.jpg)](http://www.youtube.com/watch?v=fSQF3XCi2Ak "")
@@ -164,7 +181,7 @@ Sometimes the user cannot predict where exactly the physics gun snapped piece wi
 additional position and angle offsets. That's why some kind of extended drawing was needed. The hook
 `DRAW_PHYSGUN` automatically draws the spawn structure while extracting the position and angle from the
 table to precisely show where the piece position will go and what angle will be used when snapping.
-When the user has enabled the ghosting via `trackassembly_ghostcnt`, the hook will draw an additional ghost
+When the user has enabled ghosting via `trackassembly_ghostcnt`, the hook will draw an additional ghost
 stack filled with only one single prop client-side to assist the user in the 3D space.
 
 [![](http://img.youtube.com/vi/pl12yIDPm3M/1.jpg)](http://www.youtube.com/watch?v=pl12yIDPm3M "")
@@ -174,7 +191,7 @@ stack filled with only one single prop client-side to assist the user in the 3D 
 ### Context menu for entity direct value export and manipulation
 
 The bodygroup/skin manipulation feature needed an upgrade, so the context menu was developed. Among these features,
-I decided to slip on some others, which are decent to be controlled via the right-click. The option
+I decided to slip in some others, which are decent to be controlled via the right-click. The option
 related to the track assembly tool can be located using the name of the tool, depending on the current game
 language. From there, the user can pick various options for value exports like the model, bodygroup/skin, and mass.
 It also manipulates physgun-ignore, freeze, gravity, and attached constraints. That way, the user has additional
@@ -187,14 +204,14 @@ control over a single track piece.
 ### Server-based tasks for spawning/snapping
 
 There was a huge problem when TA was attempting to stack many pieces in a single frame. This needed to be
-changed somehow to reduce the server lagging with `Connection problem 4000`. The server had to stall for a
-bit until the stacking is completed, so the players could not move or do anything until the process is
-finished. That's how this update was born, which basically adds a TA complained tasks inside a queue list.
+changed somehow to reduce the server lag with `Connection problem 4000`. The server had to stall for a
+bit until the stacking was completed, so the players could not move or do anything until the process was
+finished. That's how this update was born, which basically adds TA-compliant tasks inside a queue list.
 This list is later looped by the server to see if there are any tasks to be done and does them. When a player
 has already submitted a queue task, he must wait for the server to do all the player requests that came
-before him, and cannot start another task, as the items are registered per player so it will return that
+before him, and cannot start another task, as the items are registered per player, so it will return that
 the server is busy because it is currently about to process his request, unless via `trackassembly_enmultask`
-the multitasking is enabled. Every server-based task has a dedicated data place, player and arguments.
+the multitasking is enabled. Every server-based task has a dedicated data place, player, and arguments.
 
 ### Curved track generation
 
@@ -246,7 +263,7 @@ user preferences, and the second ones are only the server admins can manipulate.
 This feature is derived from [the following commit][ref-bezier-com]. This adds [Brazier][ref-bezier] curving to
 produce smoother turns when cornering. The curve will use the control points as weighted stretch
 marks when it generates the track, so your trains can enter and exit the curve more smoothly than
-the regular quarter-circled arc that most of the track packs use nowadays.
+the regular quarter-circle arc that most of the track packs use nowadays.
 
 [![](https://img.youtube.com/vi/_qcol4_-_ZQ/1.jpg)](https://youtu.be/_qcol4_-_ZQ "")
 [![](https://img.youtube.com/vi/_qcol4_-_ZQ/2.jpg)](https://youtu.be/_qcol4_-_ZQ "")
@@ -266,3 +283,5 @@ the regular quarter-circled arc that most of the track packs use nowadays.
 [ref-dsv]: https://github.com/dvdvideo1234/TrackAssemblyTool/blob/master/data/trackassembly/set/trackasmlib_dsv.txt
 [ref-dsv-mgr]: https://raw.githubusercontent.com/dvdvideo1234/TrackAssemblyTool/master/data/trackassembly/tools/pictures/dsv_manager.jpg
 [ref-freequent]: https://raw.githubusercontent.com/dvdvideo1234/TrackAssemblyTool/master/data/trackassembly/tools/pictures/frequent_pieces.jpg
+[ref-dsv-editor]: https://github.com/dvdvideo1234/TrackAssemblyTool/blob/work-spiral/data/trackassembly/tools/pictures/dsv_editor.jpg
+
